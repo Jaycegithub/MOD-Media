@@ -446,16 +446,20 @@ TOTOP = """<style>.mm-pbar{position:fixed;top:0;left:0;height:3px;width:0;z-inde
 @media(max-width:640px){.mm-totop{bottom:84px}}</style>
 <div class="mm-pbar" aria-hidden="true"></div><button class="mm-totop" type="button" aria-label="Back to top">↑</button>
 <script>(function(){var b=document.querySelector('.mm-pbar'),t=document.querySelector('.mm-totop');function u(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight,y=h.scrollTop||document.body.scrollTop;b.style.width=(m>0?y/m*100:0)+'%';t.classList.toggle('show',y>800)}addEventListener('scroll',u,{passive:true});u();t.addEventListener('click',function(){scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
-var ids=['services','brands','try','finder','gallery','faq'],secs=ids.map(function(i){return document.getElementById(i)});
+if(!document.getElementById('quote'))document.querySelectorAll('a[href="#quote"]').forEach(function(a){a.setAttribute('href','/#quote')});
+var nav=document.querySelectorAll('.mm-header .elementor-nav-menu--main a.elementor-item');
+if(document.getElementById('finder')){var ids=['markets','gallery','faq'],secs=ids.map(function(i){return document.getElementById(i)});
 function spy(){var cur=-1;secs.forEach(function(x,k){if(x&&x.getBoundingClientRect().top<160)cur=k});
-document.querySelectorAll('.mm-header .elementor-nav-menu--main a.elementor-item').forEach(function(a){var h=(a.getAttribute('href')||'').split('#')[1];a.classList.toggle('mm-active',cur>-1&&h===ids[cur]);a.classList.remove('elementor-item-active')})}
-addEventListener('scroll',spy,{passive:true});addEventListener('load',spy);spy();})();</script>"""
+nav.forEach(function(a){var h=(a.getAttribute('href')||'').split('#')[1];a.classList.toggle('mm-active',cur>-1&&h===ids[cur]);a.classList.remove('elementor-item-active')})}
+addEventListener('scroll',spy,{passive:true});addEventListener('load',spy);spy();}
+else nav.forEach(function(a){var li=a.closest('li');if(li&&(li.classList.contains('current-menu-item')||li.classList.contains('current-menu-ancestor')||li.classList.contains('current-menu-parent')))a.classList.add('mm-active')});
+})();</script>"""
 FOOTER = [con([
     con([
         con([LOGO(), H("Family-owned mobile LED billboard truck advertising company based in Dallas–Fort Worth, running campaigns across Texas and nationwide.",
                        'p', 'small', 'muted', mt=18, _element_width="initial", _element_custom_width=px(300))]),
-        fcol("Campaigns", [("Daily Campaigns", "/#services"), ("Weekly Campaigns", "/#services"), ("Monthly Campaigns", "/#services"), ("Multi-City &amp; Agency", "/#services")]),
-        fcol("Cities", [("Dallas–Fort Worth", "/#markets"), ("Houston", "/#markets"), ("Austin", "/#markets"), ("San Antonio", "/#markets"), ("Nationwide", "/#markets")]),
+        fcol("Campaigns", [("All campaigns", "/campaigns/"), ("Daily Campaigns", "/campaigns/daily/"), ("Weekly Campaigns", "/campaigns/weekly/"), ("Monthly Campaigns", "/campaigns/monthly/"), ("Multi-City &amp; Agency", "/campaigns/multi-city-agency/"), ("Our Work", "/#gallery"), ("FAQ", "/#faq")]),
+        fcol("Cities", [("Dallas", "/mobile-billboards-dallas/"), ("Fort Worth", "/mobile-billboards-fort-worth/"), ("Arlington", "/mobile-billboards-arlington/"), ("Frisco &amp; Plano", "/mobile-billboards-frisco-plano/"), ("Rockwall &amp; Rowlett", "/mobile-billboards-rockwall-rowlett/"), ("Houston", "/mobile-billboards-houston/"), ("Austin", "/mobile-billboards-austin/"), ("San Antonio", "/mobile-billboards-san-antonio/")]),
         fcol("Contact", [("(469) 279-2511", "tel:+14692792511"), ("info@modmediaads.com", "mailto:info@modmediaads.com"), ("181 County Line Road<br>Rockwall, TX 75032", "")]),
     ], container_type="grid", grid_columns_grid=CU("1.4fr 1fr 1fr 1fr"), grid_columns_grid_tablet=CU("1fr 1fr"), grid_columns_grid_mobile=CU("1fr"),
        grid_rows_grid={"unit": "fr", "size": 1, "sizes": []}, grid_gaps=gap(30)),

@@ -193,6 +193,11 @@ h1.elementor-heading-title,h2.elementor-heading-title,h3.elementor-heading-title
 .elementor .e-con.mm-ledframe::before,.elementor .e-con.mm-ledframe::after{width:auto!important;height:auto!important;right:auto!important;inset:auto;opacity:1!important;mix-blend-mode:normal!important;display:block}
 .elementor .e-con.mm-ledframe::before{top:-13px!important;left:24px!important;bottom:auto!important}
 .elementor .e-con.mm-ledframe::after{bottom:-12px!important;left:50%!important;top:auto!important}
+/* header dropdown menus */
+.mm-header .elementor-nav-menu--main .sub-menu{min-width:240px!important;padding:8px!important;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:#0B1020!important;box-shadow:0 24px 60px -20px rgba(0,0,0,.8)}
+.mm-header .elementor-nav-menu--main .sub-menu a.elementor-sub-item{border-radius:9px;padding:11px 14px!important;font:500 15px/1.3 Inter,system-ui,sans-serif!important;color:#C8D1E6!important;background:transparent!important}
+.mm-header .elementor-nav-menu--main .sub-menu a.elementor-sub-item:hover,.mm-header .elementor-nav-menu--main .sub-menu a.elementor-sub-item.elementor-item-active{background:rgba(46,230,240,.1)!important;color:#EEF2FB!important}
+.mm-header .elementor-nav-menu--main .sub-arrow{margin-left:4px;font-size:10px;opacity:.7}
 /* end hero */
 .mm-crumbs .rank-math-breadcrumb p{margin:0;font:500 13px/1.4 Inter,system-ui,sans-serif;color:#9AA6C2}
 .mm-crumbs .rank-math-breadcrumb a{color:#9AA6C2;text-decoration:none}
