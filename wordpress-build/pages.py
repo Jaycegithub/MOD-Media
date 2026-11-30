@@ -70,8 +70,8 @@ def campaign(c):
 
 
 def city(c):
-    hr = hero(c["eb"], c["h1"], c["intro"], c["hero_img"])
-    hr["elements"][0]["elements"].insert(0, crumbs())
+    hr = hero(c["eb"], c["h1"], c["intro"], c["hero_img"], style="blur")
+    hr["elements"][1]["elements"].insert(0, crumbs())
     n = c["name"]
     return [
         hr, fresh(STRIP),

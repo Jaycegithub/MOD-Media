@@ -15,20 +15,30 @@ def fresh(el):
 STRIP, REVIEWS, QUOTE = B.HOME[1], B.HOME[9], B.HOME[13]
 PH = "#9AA6C2"  # placeholder text reads as muted
 
-def hero(eb, title, sub, image_key):
+def hero(eb, title, sub, image_key, style="led"):
+    """Split hero. The photo is always shown whole. style='led': photo inside an LED-screen frame (campaign pages).
+    style='blur': a blurred copy of the photo fills the hero behind the sharp photo (city pages)."""
     left = con([
         eyebrow(eb, mb=22),
         H(title, 'h1', 'hero_h1', 'text', _element_width='initial', _element_custom_width=px(620)),
         H(sub, 'p', None, '#C8D1E6', mt=24, **custom_type('Inter', 400, 19, 1.65), _element_width='initial', _element_custom_width=CU('60ch')),
         row([button("Get Campaign Pricing →", "#quote"), button("Call or Text (469) 279-2511", "tel:+14692792511", 'ghost')],
             g=14, wrap=True, margin=box(34, 0, 0, 0)),
-    ])
-    pic = Wd("image", image=img(image_key), image_size="large", css_classes="mm-hphoto", align="right", align_mobile="left",
+    ], css_classes="mm-htext")
+    pic = Wd("image", image=img(image_key), image_size="large", css_classes="mm-hphoto", align="center",
              _title="Hero photo (whole photo, never cropped)")
-    return con([left, pic], content_width="boxed", _title="Hero", css_classes="mm-hero", container_type="grid",
+    kids = [left]
+    if style == "led":
+        kids.append(con([pic], css_classes="mm-ledframe", _title="LED screen frame"))
+    else:
+        kids.insert(0, Wd("image", image=img(image_key), image_size="medium_large", css_classes="mm-hbg",
+                          _title="Blurred backdrop (decorative)", _attributes="aria-hidden|true"))
+        kids.append(pic)
+    return con(kids, content_width="boxed", _title="Hero", css_classes="mm-hero " + ("mm-hero-led" if style == "led" else "mm-hero-blur"),
+               container_type="grid",
                grid_columns_grid=CU("1.05fr .95fr"), grid_columns_grid_tablet=CU("1fr"), grid_columns_grid_mobile=CU("1fr"),
                grid_rows_grid={"unit": "fr", "size": 1, "sizes": []}, grid_gaps=gap(56), grid_align_items="center",
-               padding=box(90, 20, 70, 20), padding_mobile=box(76, 20, 64, 20), overflow="hidden",
+               padding=box(90, 20, 80, 20), padding_mobile=box(76, 20, 64, 20), overflow="hidden",
                background_background="classic", background_color="#06080F")
 
 def chips(items):
@@ -210,8 +220,8 @@ CAMPAIGN = [
 # ---------------- CITY PAGE TEMPLATE ----------------
 city_hero = hero("Mobile billboards in [City], TX", "[H1: e.g. Mobile Billboard Truck Advertising in [City]]",
                  "[Intro, 2–3 sentences (40–60 words): why [City] works for LED truck campaigns, with one real local detail.]",
-                 'mod-media-dallas-skyline-reunion-tower-led-truck')
-city_hero["elements"][0]["elements"].insert(0, crumbs())
+                 'mod-media-dallas-skyline-reunion-tower-led-truck', style="blur")
+city_hero["elements"][1]["elements"].insert(0, crumbs())
 CITY = [
     city_hero,
     fresh(STRIP),
