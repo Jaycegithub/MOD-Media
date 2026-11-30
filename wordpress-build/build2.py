@@ -376,7 +376,6 @@ fields = [
     F("phone", "text", "Phone", "(214) 555-0123", "true", "50"),
     F("email", "email", "Email", "you@business.com", "true", "50"),
     F("message", "text", "Your ad message (optional)", "What should your ad say?"),
-    F("budget", "select", "Budget (optional)", opts="Not sure yet\nUnder $500\n$500 – $1,500\n$1,500 – $5,000\n$5,000+"),
 ]
 form = Wd("form", form_name="Campaign Pricing Request", form_fields=fields, css_classes="mm-qform",
           show_labels="true", input_size="md", mark_required="", button_text="Request pricing", button_size="md",
