@@ -23,8 +23,8 @@ def hero(eb, title, sub, image_key):
         row([button("Get Campaign Pricing →", "#quote"), button("Call or Text (469) 279-2511", "tel:+14692792511", 'ghost')],
             g=14, wrap=True, margin=box(34, 0, 0, 0)),
     ])
-    pic = Wd("image", image=img(image_key), image_size="large", css_classes="mm-gfig", height=px(420), height_mobile=px(260),
-             _border_border="solid", _border_width=box(1), _border_color=LINE, _border_radius=box(20), _title="Hero photo")
+    pic = Wd("image", image=img(image_key), image_size="large", css_classes="mm-hphoto", align="right", align_mobile="left",
+             _title="Hero photo (whole photo, never cropped)")
     return con([left, pic], content_width="boxed", _title="Hero", css_classes="mm-hero", container_type="grid",
                grid_columns_grid=CU("1.05fr .95fr"), grid_columns_grid_tablet=CU("1fr"), grid_columns_grid_mobile=CU("1fr"),
                grid_rows_grid={"unit": "fr", "size": 1, "sizes": []}, grid_gaps=gap(56), grid_align_items="center",
@@ -208,18 +208,10 @@ CAMPAIGN = [
 ]
 
 # ---------------- CITY PAGE TEMPLATE ----------------
-city_hero = con([
-    crumbs(),
-    eyebrow("Mobile billboards in [City], TX"),
-    H("[H1: e.g. Mobile Billboard Truck Advertising in [City]]", 'h1', 'hero_h1', 'text', _element_width='initial', _element_custom_width=px(720)),
-    H("[Intro, 2–3 sentences (40–60 words): why [City] works for LED truck campaigns, with one real local detail.]", 'p', None, '#C8D1E6', mt=24,
-      **custom_type('Inter', 400, 19, 1.65), _element_width='initial', _element_custom_width=CU('60ch')),
-    row([button("Get Campaign Pricing →", "#quote"), button("Call or Text (469) 279-2511", "tel:+14692792511", 'ghost')],
-        g=14, wrap=True, margin=box(34, 0, 0, 0)),
-], content_width="boxed", _title="City hero", css_classes="mm-feat", min_height=px(560), flex_justify_content="center",
-   flex_align_items="flex-start", padding=box(90, 20, 80, 20), overflow="hidden", background_background="classic",
-   background_image=img('mod-media-dallas-skyline-reunion-tower-led-truck'), background_position="center center",
-   background_size="cover", background_color="#06080F")
+city_hero = hero("Mobile billboards in [City], TX", "[H1: e.g. Mobile Billboard Truck Advertising in [City]]",
+                 "[Intro, 2–3 sentences (40–60 words): why [City] works for LED truck campaigns, with one real local detail.]",
+                 'mod-media-dallas-skyline-reunion-tower-led-truck')
+city_hero["elements"][0]["elements"].insert(0, crumbs())
 CITY = [
     city_hero,
     fresh(STRIP),

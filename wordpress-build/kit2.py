@@ -169,7 +169,11 @@ h1.elementor-heading-title,h2.elementor-heading-title,h3.elementor-heading-title
 .mm-prose blockquote{margin:24px 0;padding:4px 0 4px 18px;border-left:3px solid #2EE6F0;color:#EEF2FB}
 .mm-prose img{border-radius:16px}
 /* breadcrumbs */
-.mm-crumbs{margin-bottom:18px}
+.elementor .elementor-widget.mm-crumbs{margin-bottom:16px!important}
+/* hero photo: whole photo, never cropped */
+.mm-hphoto img{width:auto!important;max-width:100%!important;height:auto!important;max-height:600px;display:inline-block;border-radius:20px;border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 80px -30px rgba(0,0,0,.8)}
+@media(max-width:1000px){.mm-hphoto img{max-height:520px}}
+@media(max-width:640px){.mm-hphoto img{max-height:440px}}
 .mm-crumbs .rank-math-breadcrumb p{margin:0;font:500 13px/1.4 Inter,system-ui,sans-serif;color:#9AA6C2}
 .mm-crumbs .rank-math-breadcrumb a{color:#9AA6C2;text-decoration:none}
 .mm-crumbs .rank-math-breadcrumb a:hover{color:#EEF2FB}

@@ -1,42 +1,42 @@
 {
  "campaigns": {
   "id": 80,
-  "modified": "2026-11-30T02:22:05",
+  "modified": "2026-11-30T02:32:48",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/campaigns/"
  },
  "daily": {
   "id": 81,
-  "modified": "2026-11-30T02:22:09",
+  "modified": "2026-11-30T02:32:50",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/campaigns/daily/"
  },
  "weekly": {
   "id": 82,
-  "modified": "2026-11-30T02:22:12",
+  "modified": "2026-11-30T02:32:53",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/campaigns/weekly/"
  },
  "monthly": {
   "id": 83,
-  "modified": "2026-11-30T02:22:15",
+  "modified": "2026-11-30T02:32:56",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/campaigns/monthly/"
  },
  "dallas": {
   "id": 84,
-  "modified": "2026-11-30T02:23:18",
+  "modified": "2026-11-30T02:32:58",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/mobile-billboards-dallas/"
  },
  "multi": {
   "id": 90,
-  "modified": "2026-11-30T02:22:20",
+  "modified": "2026-11-30T02:33:02",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/campaigns/multi-city-agency/"
  },
  "fortworth": {
   "id": 91,
-  "modified": "2026-11-30T02:23:21",
+  "modified": "2026-11-30T02:33:05",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/mobile-billboards-fort-worth/"
  },
  "arlington": {
   "id": 92,
-  "modified": "2026-11-30T02:23:24",
+  "modified": "2026-11-30T02:33:07",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/mobile-billboards-arlington/"
  }
 }

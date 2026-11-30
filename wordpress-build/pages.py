@@ -70,18 +70,8 @@ def campaign(c):
 
 
 def city(c):
-    cr = crumbs(); cr["settings"]["_margin"] = box(0, 0, 16, 0)
-    hr = con([
-        cr, eyebrow(c["eb"]),
-        H(c["h1"], 'h1', 'hero_h1', 'text', _element_width='initial', _element_custom_width=px(720)),
-        H(c["intro"], 'p', None, '#C8D1E6', mt=24, **custom_type('Inter', 400, 19, 1.65), _element_width='initial', _element_custom_width=CU('60ch')),
-        row([button("Get Campaign Pricing →", "#quote"), button("Call or Text (469) 279-2511", "tel:+14692792511", 'ghost')], g=14, wrap=True, margin=box(34, 0, 0, 0)),
-    ], content_width="boxed", _title="City hero", css_classes="mm-feat", min_height=px(560), flex_justify_content="center",
-       flex_align_items="flex-start", padding=box(90, 20, 80, 20), overflow="hidden", background_background="classic",
-       background_image=img(c["hero_img"]), background_position="center center", background_size="cover", background_color="#06080F",
-       background_overlay_background="gradient", background_overlay_color="#06080FF2", background_overlay_color_stop=px(0, '%'),
-       background_overlay_color_b="#06080F33", background_overlay_color_b_stop=px(85, '%'), background_overlay_gradient_angle=px(90, 'deg'),
-       background_overlay_opacity=px(1, ''))
+    hr = hero(c["eb"], c["h1"], c["intro"], c["hero_img"])
+    hr["elements"][0]["elements"].insert(0, crumbs())
     n = c["name"]
     return [
         hr, fresh(STRIP),
