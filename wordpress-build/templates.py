@@ -314,6 +314,26 @@ POST = [
        border_border="solid", border_width=box(1, 0, 0, 0), border_color=LINE),
 ]
 
+
+def fix_spacing(els):
+    """A section that follows a section with a different background always gets full top padding
+    (and a section followed by a different background gets full bottom padding)."""
+    def bg(e):
+        s = e.get("settings", {})
+        return (s.get("__globals__") or {}).get("background_color") or s.get("background_color") or "#06080F"
+    def pad(e, side):
+        p = e.get("settings", {}).get("padding") or {}
+        return str(p.get(side, "")) == "0"
+    for i, e in enumerate(els):
+        s = e.setdefault("settings", {})
+        if "mm-strip" in str(s.get("css_classes", "")) or s.get("_title") == "Brand strip": continue
+        if i and bg(els[i - 1]) != bg(e) and pad(e, "top"):
+            s["padding"] = dict(s["padding"], top="110"); pm = dict(s.get("padding_mobile") or s["padding"]); pm["top"] = "76"; s["padding_mobile"] = pm
+        if i + 1 < len(els) and bg(els[i + 1]) != bg(e) and pad(e, "bottom"):
+            s["padding"] = dict(s["padding"], bottom="110"); pm = dict(s.get("padding_mobile") or s["padding"]); pm["bottom"] = "76"; s["padding_mobile"] = pm
+    return els
+
+fix_spacing(CAMPAIGN); fix_spacing(CITY)
 B.mark(CAMPAIGN); B.mark(CITY); B.mark(POST)
 json.dump({"campaign": CAMPAIGN, "city": CITY, "post": POST}, open('templates.json', 'w'))
 print({k: len(json.dumps(v)) // 1024 for k, v in {"campaign": CAMPAIGN, "city": CITY, "post": POST}.items()}, 'KB')

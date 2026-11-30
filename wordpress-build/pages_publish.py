@@ -22,7 +22,7 @@ for k in ["campaigns"] + [x for x in P if x != "campaigns"]:
     if s >= 300: print(k, s, str(r)[:300]); continue
     t, d, kw = p["seo"]
     s2, r2 = req('POST', '/rankmath/v1/updateMeta', {"objectID": r["id"], "objectType": "post",
-                 "meta": {"rank_math_title": t, "rank_math_description": d, "rank_math_focus_keyword": kw}})
+                 "meta": {"rank_math_title": t, "rank_math_description": d, "rank_math_focus_keyword": kw, **({"rank_math_robots": p["robots"]} if p.get("robots") else {})}})
     s3, r3 = req('GET', f"/wp/v2/pages/{r['id']}?context=edit&_fields=modified_gmt,link")
     st[k] = {"id": r["id"], "modified": r3["modified_gmt"], "link": r3["link"]}; save()
     print(k, s, r["id"], r3["link"], 'seo', s2)

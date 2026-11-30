@@ -553,6 +553,188 @@ SANANTONIO = dict(
           SCREEN_FAQ,
           ("Can I run San Antonio together with Austin or Houston?", "Yes. We can move a truck between cities or run trucks in several cities at once. See <a href='/campaigns/multi-city-agency/'>multi-city campaigns</a>.")])
 
+# ===================== OUR WORK / ABOUT / GET PRICING / THANK YOU / FAQ =====================
+import re as _re, html as _html
+
+def page_hero(eb, h1, intro, image_key, buttons=True):
+    hr = hero(eb, h1, intro, image_key)
+    hr["elements"][0]["elements"].insert(0, crumbs())
+    if not buttons: hr["elements"][0]["elements"].pop()
+    return hr
+
+def wfig(key, cap):
+    return Wd("image", image=img(key), image_size="large", link_to="file", open_lightbox="yes", caption_source="custom", caption=cap,
+              css_classes="mm-wfig", _title=cap)
+
+WORK = [("mod-media-khaite-led-truck-new-york", "KHAITE · New York City"), ("mod-media-led-truck-game-night-arlington", "Game night · Arlington"),
+        ("mod-media-jackson-hewitt-led-truck-sunset", "Jackson Hewitt"), ("mod-media-khaite-led-billboard-truck-campaign", "KHAITE campaign"),
+        ("mod-media-grimaldis-led-truck-game-day", "Grimaldi's · Game day"), ("mod-media-led-truck-dallas-skyline-sunset", "Dallas at sunset"),
+        ("mod-media-buckley-apartments-led-truck", "The Buckley"), ("mod-media-khaite-led-screen-closeup", "KHAITE · On the LED screen"),
+        ("mod-media-atlas-led-truck-night", "Night campaign"), ("mod-media-dallas-skyline-reunion-tower-led-truck", "Reunion Tower · Dallas"),
+        ("mod-media-frisco-legacy-aerial", "Frisco"), ("mod-media-led-truck-night-campaign-texas", "Night campaign · Texas"),
+        ("mod-media-led-billboard-truck-fleet", "Our fleet")]
+BRAND_NAMES = ["HP", "Choctaw Casinos &amp; Resorts", "Jackson Hewitt Tax Service", "Academy Sports + Outdoors", "NFL", "KHAITE", "Intuit",
+               "Fiesta Food Marts", "Cricket Wireless", "Big 12 Conference", "JD Sports", "Wild Planet"]
+
+OUR_WORK = [
+    page_hero("Our work · Real campaigns", "Our Work: Real LED Truck Campaigns",
+              "Real MOD Media trucks running real campaigns, from game nights in Arlington to luxury fashion in New York City. Every photo on this page is from a campaign we've put on the road.",
+              'mod-media-khaite-led-truck-new-york'),
+    fresh(STRIP),
+    section("gallery", [*sec_head("Campaign gallery", "LED truck advertising examples",
+                                  "Click any photo to see it full size. Every photo is shown whole, the way it was taken."),
+        con([wfig(k, c) for k, c in WORK], content_width="full", css_classes="mm-masonry", _title="Masonry gallery")], title="Gallery"),
+    section("brands-named", [two_col(
+        con([eyebrow("Who we've worked with"), h2("National brands and local businesses", 18, 600),
+             text_block(["MOD Media trucks have carried campaigns for national retailers, technology companies, professional and college sports, luxury fashion and consumer brands, as well as restaurants, apartment communities and local businesses across Dallas–Fort Worth.",
+                         "Whether it's one game-day truck in Arlington or a campaign in New York City, every client gets a dedicated truck that shows only their ads and a plan for where and when it drives. See how it works on our <a href='/campaigns/'>campaigns</a> page."])]),
+        con([H("Brands that have run campaigns with MOD Media", 'h3', 'card_h3', 'text', mb=14), chips(BRAND_NAMES)]), "1fr 1fr")],
+        bg='bg_alt', title="Brands named"),
+    fresh(BRANDWALL), fresh(REVIEWS),
+    section("next", [*sec_head("Your campaign next", "Put your brand on the road"),
+        grid([link_card(*CAMPS[k]) for k in ("daily", "weekly", "monthly", "multi")], 4, 2, 1, 18)], title="Campaign types"),
+    fresh(QUOTE),
+]
+
+ABOUT = [
+    page_hero("About MOD Media", "About MOD Media",
+              "MOD Media is a family-owned mobile LED billboard truck company based in Rockwall, Texas. We put brands on the road across Dallas–Fort Worth, Texas and nationwide, with the personal service of a family business.",
+              'mod-media-led-billboard-truck-fleet'),
+    fresh(STRIP),
+    section("story", [two_col(
+        con([eyebrow("Our story"), h2("A family business built on getting brands seen", 18, 600),
+             text_block(["MOD Media Ads, LLC was established in 2022 in Rockwall, Texas, as a family-owned business with a simple idea: advertising should go to the people, instead of waiting for them to drive past. Our first LED truck campaigns hit the road in May 2023.",
+                         "Since then, our trucks have carried campaigns for national brands including HP, Intuit, the NFL and KHAITE, as well as restaurants, apartment communities and local businesses across Dallas–Fort Worth. We've run campaigns from game nights in Arlington to the streets of New York City.",
+                         "Today we run <a href='/campaigns/daily/'>daily</a>, <a href='/campaigns/weekly/'>weekly</a> and <a href='/campaigns/monthly/'>monthly</a> campaigns, plus <a href='/campaigns/multi-city-agency/'>multi-city campaigns</a> for brands and agencies. Every campaign gets a dedicated truck that shows only the client's ads, and a plan for where and when it drives."])]),
+        glance("MOD Media at a glance", [("Established:", "2022, in Rockwall, Texas"), ("On the road since:", "May 2023"), ("Ownership:", "family-owned"),
+                                         ("Based at:", "181 County Line Road, Rockwall, TX 75032"), ("Serving:", "Dallas–Fort Worth, Texas and nationwide"),
+                                         ("Screens:", SCREENS)]))], title="Our story"),
+    section("values", [*sec_head("What we believe", "Trust, integrity and personal service",
+                                 "The values we started with are the ones we run every campaign by."),
+        grid([info_card("Trust", "You're putting your brand in our hands. We do what we say: the truck runs when and where we planned, and you get photos of your ad on the road.", "Value 1"),
+              info_card("Integrity", "Straight answers and honest advice. We'll tell you which campaign length fits your goal, even when that means a shorter campaign.", "Value 2"),
+              info_card("Personal service", "You deal with a family business, not a call center. One point of contact plans your campaign with you from the first call to the last day.", "Value 3")], 3, 1, 1, 18)],
+        bg='bg_alt', title="Values"),
+    con([eyebrow("Our promise"), h2("With MOD Media, you're not just seen. You're remembered.", 18, 720),
+         button("Plan your campaign →", "#quote", mt=28)],
+        content_width="boxed", _title="Promise", css_classes="mm-feat", min_height=px(420), flex_justify_content="center",
+        flex_align_items="flex-start", padding=box(80, 20), overflow="hidden", background_background="classic",
+        background_image=img('mod-media-khaite-led-screen-closeup'), background_position="center center", background_size="cover", background_color="#000000"),
+    section("brands-named", [*sec_head("Brands we've worked with", "Twelve brands that have put campaigns on our trucks",
+                                       "From national retailers and tech companies to professional sports and luxury fashion."),
+        chips(BRAND_NAMES)], pt=110, title="Brands named"),
+    fresh(BRANDWALL),
+    section("where", [*sec_head("Where we work", "Based in Rockwall. Campaigns wherever your audience is.",
+                                "Dallas–Fort Worth is our home market, and our trucks travel for campaigns across Texas and nationwide."),
+        link_chips(CITY_LINKS)], title="Where we work"),
+    fresh(REVIEWS),
+    fresh(QUOTE),
+]
+
+def quote_form_only():
+    q = fresh(QUOTE)
+    def find(e):
+        if e.get("widgetType") == "form": return e
+        for c in e.get("elements", []):
+            r = find(c)
+            if r: return r
+    return copy.deepcopy(find(q))
+
+import copy
+_form = quote_form_only()
+GET_PRICING = [
+    con([con([crumbs(), eyebrow("Get pricing", mb=22),
+              H("Get Campaign Pricing", 'h1', 'hero_h1', 'text', _element_width='initial', _element_custom_width=px(560)),
+              H("Tell us about your campaign and we'll send a plan and an exact quote. Every campaign is priced to fit, so we quote rather than list prices.",
+                'p', None, '#C8D1E6', mt=24, **custom_type('Inter', 400, 19, 1.65), _element_width='initial', _element_custom_width=CU('52ch')),
+              H("What to include", 'h3', 'card_h3', 'text', mt=30, mb=10),
+              bullets(["The campaign length you have in mind: a day, a week or a month", "Your cities or areas, and your dates",
+                       "Who you want to reach, and any events you're timing around", "Your ad message, if you have one ready"]),
+              row([button("Call (469) 279-2511", "tel:+14692792511", 'ghost'), button("Text us", "sms:+14692792511", 'ghost')], g=14, wrap=True, margin=box(26, 0, 0, 0))]),
+         _form],
+        content_width="boxed", _title="Pricing hero with form", _element_id="quote", css_classes="mm-hero mm-hero-led", container_type="grid",
+        grid_columns_grid=CU(".95fr 1.05fr"), grid_columns_grid_tablet=CU("1fr"), grid_columns_grid_mobile=CU("1fr"),
+        grid_rows_grid={"unit": "fr", "size": 1, "sizes": []}, grid_gaps=gap(56), grid_align_items="start",
+        padding=box(90, 20, 90, 20), padding_mobile=box(76, 20, 64, 20), overflow="hidden", background_background="classic", background_color="#06080F"),
+    section("next-steps", [*sec_head("What happens next", "From your request to your truck on the road"),
+        grid([step("01", "We review your request", "We look at your goal, dates, areas and audience, and call or email if we need anything else."),
+              step("02", "You get a plan and a quote", "We send a campaign plan with the right length, where and when the truck drives, and exact pricing."),
+              step("03", "We get your ad ready", "Once you approve, send your artwork or your message and we format it for the LED screens."),
+              step("04", "Your truck hits the road", "Your dedicated truck runs on the agreed dates, and you get photos of your ad on the road.")], 4, 2, 1, 18)],
+        bg='bg_alt', title="Next steps"),
+    section("faq", [*sec_head("Questions", "Quote questions"),
+        faq([("How fast will I get a quote?", "We review every request personally and reply as quickly as we can. If your campaign is urgent, call or text (469) 279-2511 so we can check availability right away."),
+             ("What details should I include?", "The campaign length you have in mind, your cities or areas, your dates, the audience you want to reach and any events you're timing around. If you already have an ad message, add it too."),
+             ("Why don't you list prices?", "Every campaign is different: the length, the dates, the number of trucks and the travel distance all change the price. We quote each campaign so you get an exact price, not a rough range."),
+             ("Is there a minimum campaign length?", "No. You can book a single day. More days and more trucks lower the price per day."),
+             ("Can I get one quote for several cities?", "Yes. Tell us every city and date and we'll quote the whole campaign together. See <a href='/campaigns/multi-city-agency/'>multi-city campaigns</a>."),
+             ("Do I need my ad ready before I ask for a quote?", "No. Many clients ask for pricing first. Once you approve the plan, send your artwork, or your message and we'll format it for the screens.")])],
+        title="FAQ"),
+    fresh(REVIEWS),
+]
+
+THANK_YOU = [
+    con([eyebrow("Request received", mb=22),
+         H("Thanks. We got your request.", 'h1', 'hero_h1', 'text', _element_width='initial', _element_custom_width=px(720)),
+         H("We'll review your goals, dates and areas and get back to you with a campaign plan and pricing. If your campaign is urgent, call or text us now.",
+           'p', None, '#C8D1E6', mt=24, **custom_type('Inter', 400, 19, 1.65), _element_width='initial', _element_custom_width=CU('56ch')),
+         row([button("Call (469) 279-2511", "tel:+14692792511"), button("Text us", "sms:+14692792511", 'ghost')], g=14, wrap=True, margin=box(34, 0, 0, 0))],
+        content_width="boxed", _title="Thank you", css_classes="mm-hero", min_height=px(520), flex_justify_content="center", flex_align_items="flex-start",
+        padding=box(100, 20, 90, 20), overflow="hidden", background_background="classic", background_color="#06080F"),
+    section("while", [*sec_head("While you wait", "See what a MOD Media campaign looks like"),
+        grid([link_card("Real campaigns", "Our Work", "Photos of real MOD Media campaigns, from Arlington to New York City.", "/our-work/", "See our work →"),
+              link_card("Campaign types", "Daily, weekly or monthly", "How each campaign length works, and who it suits.", "/campaigns/", "Compare campaigns →"),
+              link_card("Questions", "FAQ", "Screens, hours, your ad, permits and reporting.", "/faq/", "Read the FAQ →")], 3, 1, 1, 18)],
+        bg='bg_alt', title="While you wait"),
+]
+
+FAQ_GROUPS = [
+    ("cost", "Cost and booking", [
+        ("How much does it cost to rent a mobile billboard truck in Dallas?", "We don't list prices because every campaign is quoted to fit. The price depends on the campaign length, the dates, how many trucks you need and, outside Dallas–Fort Worth, the travel distance. <a href='/get-pricing/'>Request a quote</a> and we'll send exact pricing."),
+        ("Is a longer campaign cheaper per day?", "Yes. More days lower the price per day, so a <a href='/campaigns/weekly/'>weekly</a> or <a href='/campaigns/monthly/'>monthly</a> campaign costs less per day than booking single days. More trucks lower it too."),
+        ("Is there a minimum campaign length?", "No. You can book a single day, in Dallas–Fort Worth or anywhere else we travel."),
+        ("How far ahead should I book?", "As early as you can, especially for game days, holidays, festivals and big conventions, when trucks are in demand. For short-notice campaigns, call or text (469) 279-2511 and we'll check availability.")]),
+    ("truck", "The truck and the screens", [
+        ("What is a mobile LED billboard truck?", "A truck fitted with large, high-resolution LED screens that drives your ad through the areas where your audience lives, works and gathers, or parks it at an event or store. It's out-of-home advertising that goes to the people."),
+        ("How big are the screens?", f"The screens are {SCREENS}, so your ad is visible to traffic and people beside and behind the truck."),
+        ("How many hours does the truck run each day?", "Each campaign day includes 8 hours of activation. We plan those hours around your audience, for example the morning commute, lunchtime or the hours before a game."),
+        ("Can the truck run at night?", "Yes. The LED screens are bright enough for daylight and stand out even more after dark, which suits nightlife areas, evening events and night games.")]),
+    ("your-ad", "Your ad", [
+        ("What kind of ad can I show?", "Static images, animation or video. You can run one ad or rotate several."),
+        ("Can I change my ad during the campaign?", "Yes. The screens are digital, so you can update your ad, rotate versions or change the offer during the campaign."),
+        ("Do you help with the ad?", "Yes. Send finished artwork, or send your message, logo and offer, and we'll format it for the LED screens before your campaign starts. You can also <a href='/#try'>try your ad on a truck</a> on our homepage."),
+        ("What makes a good LED truck ad?", "Keep the headline under 7 words, use strong contrast, show your brand early and give one clear next step: a phone number, a short web address or a QR code.")]),
+    ("where", "Where the truck drives", [
+        ("Can I choose where the truck goes?", "Yes. Every campaign gets a custom plan for where and when the truck drives: business districts, neighborhoods, events or busy corridors, timed to when your audience is out."),
+        ("Can the truck park at my event or business?", "Yes. The truck can drive the surrounding area or park at a set location for part or all of the day. Parking on private property needs the owner's or organizer's permission."),
+        ("Do you run campaigns outside Dallas?", "Yes. We're based in Rockwall, in Dallas–Fort Worth, and run campaigns across Texas, including <a href='/mobile-billboards-houston/'>Houston</a>, <a href='/mobile-billboards-austin/'>Austin</a> and <a href='/mobile-billboards-san-antonio/'>San Antonio</a>, and in other states. Travel fees can apply depending on distance."),
+        ("Can I run campaigns in several cities at once?", "Yes. We can move a truck between cities or run trucks in several cities on the same dates. See <a href='/campaigns/multi-city-agency/'>multi-city campaigns</a>.")]),
+    ("rules", "Permits and rules", [
+        ("Do I need a permit for a mobile billboard truck?", "You don't need to arrange anything for the truck itself: MOD Media operates the truck and plans where it drives and parks. If you want the truck parked at a venue, an event or on private property, the owner's or organizer's permission is needed, and we'll help you plan for it."),
+        ("Can I run political ads?", "Yes. Political ads in Texas need a disclosure of who paid for them. Include it in your artwork, and we'll make sure it's large enough to read on the screen."),
+        ("What about stadiums and big events?", "On event days, venues and cities manage traffic and parking around stadiums and festival sites, and some streets close. We plan where the truck drives around those arrangements, and only park on private property with permission.")]),
+    ("results", "Results and tracking", [
+        ("How do I track my results?", "You'll get campaign photos of your ad on the road. On request, we also provide an impressions report. Adding a QR code, short web address or promo code to your ad makes responses easy to count."),
+        ("What's in the impressions report?", "Reports are measured by the Mobilytics platform, which counts every unique phone within 50 yards of your truck. They include impressions by city and by hour, time in each area, daily impressions on longer campaigns and a GPS map of where the truck drove."),
+        ("How effective are mobile billboards?", "A truck reaches people where they already are, shows only your ads and is hard to miss. Results vary with the area, the time of day and the events your truck drives past, so we don't promise a fixed number; the report shows what your campaign delivered."),
+        ("Do you work with advertising agencies?", "Yes. We regularly support media and advertising agencies adding mobile billboards to their clients' campaigns, with reports on request.")]),
+]
+def _plain(s): return _html.unescape(_re.sub(r'<[^>]+>', '', s))
+FAQ_LD = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+    {"@type": "Question", "name": _plain(q), "acceptedAnswer": {"@type": "Answer", "text": _plain(a)}} for _, _, qs in FAQ_GROUPS for q, a in qs]})
+def faq_nf(qs):
+    w = faq(qs); w["settings"]["faq_schema"] = ""; return w
+FAQ_PAGE = [
+    page_hero("FAQ · Mobile billboard trucks", "Mobile Billboard Truck Questions, Answered",
+              "Straight answers about cost, the trucks and screens, your ad, where the truck drives, permits and results. Can't find your question? Call or text (469) 279-2511.",
+              'mod-media-khaite-led-screen-closeup'),
+    section("topics", [link_chips([(t, "#" + a) for a, t, _ in FAQ_GROUPS])], pt=40, pb=0, title="Topics"),
+    *[section(a, [*sec_head(f"{i + 1:02d}", t), faq_nf(qs)], bg=('bg_alt' if i % 2 else 'bg_main'), pt=(70 if i else 60), pb=70, title=t)
+      for i, (a, t, qs) in enumerate(FAQ_GROUPS)],
+    con([Wd("html", html=f'<script type="application/ld+json">{FAQ_LD}</script>', _title="FAQ structured data")], _title="FAQ structured data", padding=box(0)),
+    fresh(QUOTE),
+]
+
 PAGES = {
     "campaigns": dict(title="Campaigns", slug="campaigns", parent=None, data=HUB,
                       seo=("Mobile Billboard Truck Campaigns: Daily, Weekly, Monthly | MOD Media",
@@ -606,8 +788,27 @@ PAGES = {
                        seo=("Mobile Billboard Advertising San Antonio | MOD Media",
                             "LED billboard trucks in San Antonio: the River Walk, the Pearl, the Alamodome and Spurs game nights. No minimum length.",
                             "mobile billboard San Antonio")),
+    "ourwork": dict(title="Our Work", slug="our-work", parent=None, data=OUR_WORK,
+                    seo=("LED Truck Advertising Examples | MOD Media",
+                         "Real MOD Media LED truck campaigns: KHAITE in New York, game nights in Arlington, Jackson Hewitt and more. See our mobile billboard work.",
+                         "LED truck advertising examples")),
+    "about": dict(title="About", slug="about", parent=None, data=ABOUT,
+                  seo=("About MOD Media | Mobile LED Billboard Trucks, Texas",
+                       "MOD Media is a family-owned mobile LED billboard truck company in Rockwall, Texas, established in 2022. Campaigns across DFW, Texas and nationwide.",
+                       "MOD Media Dallas")),
+    "getpricing": dict(title="Get Pricing", slug="get-pricing", parent=None, data=GET_PRICING,
+                       seo=("Mobile Billboard Truck Quote | MOD Media",
+                            "Request pricing for a mobile LED billboard truck campaign in Dallas–Fort Worth, Texas or nationwide. Tell us your dates and areas for an exact quote.",
+                            "mobile billboard truck rental")),
+    "thankyou": dict(title="Thank You", slug="thank-you", parent=None, data=THANK_YOU, robots=["noindex", "follow"],
+                     seo=("Thank You | MOD Media", "Thanks for your request. MOD Media will be in touch with your campaign plan and pricing.", "")),
+    "faq": dict(title="FAQ", slug="faq", parent=None, data=FAQ_PAGE,
+                seo=("Mobile Billboard Truck FAQ | MOD Media",
+                     "Answers about mobile billboard trucks: cost, screens, hours, your ad, where the truck drives, permits and impressions reports.",
+                     "mobile billboard questions")),
 }
-for p in PAGES.values(): mark(p["data"])
+from templates import fix_spacing
+for p in PAGES.values(): fix_spacing(p["data"]); mark(p["data"])
 json.dump(PAGES, open('pages_built.json', 'w'))
 for k, p in PAGES.items():
     words = len(" ".join(str(x) for x in [json.dumps(p["data"])]).split())

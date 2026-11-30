@@ -380,7 +380,7 @@ fields = [
 ]
 form = Wd("form", form_name="Campaign Pricing Request", form_fields=fields, css_classes="mm-qform",
           show_labels="true", input_size="md", mark_required="", button_text="Request pricing", button_size="md",
-          button_width="", button_align="end", submit_actions=["save-to-database", "email"], step_type="progress_bar",
+          button_width="", button_align="end", submit_actions=["save-to-database", "email", "redirect"], redirect_to="https://healthy-mediumaquamarine-elk-60.hostingersite.com/thank-you/", step_type="progress_bar",
           email_subject="New campaign pricing request from the MOD Media website", email_content="[all-fields]",
           custom_messages="yes", success_message="Request received. We'll send your campaign plan and pricing soon.",
           error_message="Something went wrong. Please call or text (469) 279-2511.",
@@ -414,7 +414,7 @@ LOGO = lambda w=200: Wd("image", image=img('mod-media-logo-newest'), image_size=
                         link={"url": "/", "is_external": "", "nofollow": ""}, align="left", _title="Logo", _flex_size="none")
 HEADER = [con([
     LOGO(),
-    Wd("nav-menu", menu="main-menu", layout="horizontal", align_items="center", pointer="none",
+    Wd("nav-menu", menu="main-menu", layout="horizontal", submenu_icon={"value": "fas fa-angle-down", "library": "fa-solid"}, align_items="center", pointer="none",
        dropdown="tablet", toggle="burger", full_width="stretch", text_align="aside",
        color_menu_item="#9AA6C2", color_menu_item_hover="#EEF2FB", pointer_color_menu_item_hover="#2EE6F0",
        color_menu_item_active="#9AA6C2",
@@ -446,7 +446,8 @@ TOTOP = """<style>.mm-pbar{position:fixed;top:0;left:0;height:3px;width:0;z-inde
 @media(max-width:640px){.mm-totop{bottom:84px}}</style>
 <div class="mm-pbar" aria-hidden="true"></div><button class="mm-totop" type="button" aria-label="Back to top">↑</button>
 <script>(function(){var b=document.querySelector('.mm-pbar'),t=document.querySelector('.mm-totop');function u(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight,y=h.scrollTop||document.body.scrollTop;b.style.width=(m>0?y/m*100:0)+'%';t.classList.toggle('show',y>800)}addEventListener('scroll',u,{passive:true});u();t.addEventListener('click',function(){scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
-if(!document.getElementById('quote'))document.querySelectorAll('a[href="#quote"]').forEach(function(a){a.setAttribute('href','/#quote')});
+if(!document.getElementById('quote'))document.querySelectorAll('a[href="#quote"]').forEach(function(a){a.setAttribute('href','/get-pricing/')});
+document.querySelectorAll('.mm-header .elementor-menu-toggle').forEach(function(t){t.addEventListener('click',function(){setTimeout(function(){document.body.classList.toggle('mm-menu-open',!!document.querySelector('.mm-header .elementor-menu-toggle.elementor-active'))},0)})});
 var nav=document.querySelectorAll('.mm-header .elementor-nav-menu--main a.elementor-item');
 if(document.getElementById('finder')){var ids=['markets','gallery','faq'],secs=ids.map(function(i){return document.getElementById(i)});
 function spy(){var cur=-1;secs.forEach(function(x,k){if(x&&x.getBoundingClientRect().top<160)cur=k});
@@ -458,10 +459,11 @@ FOOTER = [con([
     con([
         con([LOGO(), H("Family-owned mobile LED billboard truck advertising company based in Dallas–Fort Worth, running campaigns across Texas and nationwide.",
                        'p', 'small', 'muted', mt=18, _element_width="initial", _element_custom_width=px(300))]),
-        fcol("Campaigns", [("All campaigns", "/campaigns/"), ("Daily Campaigns", "/campaigns/daily/"), ("Weekly Campaigns", "/campaigns/weekly/"), ("Monthly Campaigns", "/campaigns/monthly/"), ("Multi-City &amp; Agency", "/campaigns/multi-city-agency/"), ("Our Work", "/#gallery"), ("FAQ", "/#faq")]),
+        fcol("Campaigns", [("All campaigns", "/campaigns/"), ("Daily Campaigns", "/campaigns/daily/"), ("Weekly Campaigns", "/campaigns/weekly/"), ("Monthly Campaigns", "/campaigns/monthly/"), ("Multi-City &amp; Agency", "/campaigns/multi-city-agency/")]),
         fcol("Cities", [("Dallas", "/mobile-billboards-dallas/"), ("Fort Worth", "/mobile-billboards-fort-worth/"), ("Arlington", "/mobile-billboards-arlington/"), ("Frisco &amp; Plano", "/mobile-billboards-frisco-plano/"), ("Rockwall &amp; Rowlett", "/mobile-billboards-rockwall-rowlett/"), ("Houston", "/mobile-billboards-houston/"), ("Austin", "/mobile-billboards-austin/"), ("San Antonio", "/mobile-billboards-san-antonio/")]),
+        fcol("Company", [("Our Work", "/our-work/"), ("About", "/about/"), ("FAQ", "/faq/"), ("Get Pricing", "/get-pricing/")]),
         fcol("Contact", [("(469) 279-2511", "tel:+14692792511"), ("info@modmediaads.com", "mailto:info@modmediaads.com"), ("181 County Line Road<br>Rockwall, TX 75032", "")]),
-    ], container_type="grid", grid_columns_grid=CU("1.4fr 1fr 1fr 1fr"), grid_columns_grid_tablet=CU("1fr 1fr"), grid_columns_grid_mobile=CU("1fr"),
+    ], container_type="grid", grid_columns_grid=CU("1.3fr 1fr 1fr .8fr 1fr"), grid_columns_grid_tablet=CU("1fr 1fr 1fr"), grid_columns_grid_mobile=CU("1fr"),
        grid_rows_grid={"unit": "fr", "size": 1, "sizes": []}, grid_gaps=gap(30)),
     row([H("© 2026 MOD Media", 'div', None, 'muted', **custom_type('Inter', 400, 13, 1.65)),
          H("Website by Jayce Cabangcala · hirejayce.com", 'div', None, 'muted', **custom_type('Inter', 400, 13, 1.65))],
