@@ -54,6 +54,14 @@ def custom_type(fam, w, size, lh, ls=None, tt=None, pre='typography'):
     if tt: d[f"{pre}_text_transform"] = tt
     return d
 
+
+def vid(key, caption, label):
+    """Silent looping video that only loads when scrolled into view (whole frame, never cropped)."""
+    v, p = M[key]["url"], M[key + "-poster"]["url"]
+    html = (f'<figure class="mm-video"><video muted loop playsinline preload="none" poster="{p}" aria-label="{label}" data-mmv>'
+            f'<source src="{v}" type="video/mp4"></video><figcaption>{caption}</figcaption></figure>')
+    return Wd("html", html=html, _title="Video: " + label)
+
 def eyebrow(t, mb=18): return H(t, 'div', 'accent', 'primary', mb=mb, css_classes='mm-eyebrow')
 def h2(t, mb, w=760): return H(t, 'h2', 'section_h2', 'text', mb=mb, _element_width='initial', _element_custom_width=px(w))
 def lede(t, mb=56, w=681, color='muted', typo='lede', mt=0):
@@ -222,6 +230,10 @@ def gfig(key, cap, w, h, wm='100%', hm=312):
               _border_color=LINE, _border_radius=box(16), image_border_radius=box(0))
 COLW = "((100% - 70px) / 6)"
 span = lambda n: f"calc({COLW} * {n} + {14 * (n - 1)}px)"
+HOME.append(section("in-action", [*sec_head("See it in action", "Real trucks. Real streets. Real campaigns.",
+    "Dallas, New York City, game nights and grand openings: a few of the campaigns we've put on the road."),
+    vid("mod-media-led-truck-highlights", "MOD Media campaigns in Dallas–Fort Worth and New York City", "MOD Media LED billboard truck highlights")],
+    bg='bg_alt', title="See it in action"))
 HOME.append(section("gallery", [
     *sec_head("See what we've been up to", "Real campaigns. Real streets.", "Click any photo to see it full size."),
     row([gfig('mod-media-khaite-led-billboard-truck-campaign', "Khaite", span(4), 352),
@@ -236,7 +248,7 @@ HOME.append(section("gallery", [
     row([gfig('mod-media-led-truck-dallas-skyline-sunset', "Dallas at sunset", span(3), 352),
          gfig('mod-media-led-billboard-truck-fleet', "Our fleet", span(3), 352)], g=14, align='stretch',
         flex_direction_mobile="column", margin=box(14, 0, 0, 0)),
-], pt=0, title="Our work"))
+], title="Our work"))
 
 # ---- WHO WE HELP ---------------------------------------------------
 inds = ["National brands", "Media &amp; ad agencies", "Retail &amp; consumer goods", "Tech &amp; finance", "Sports &amp; entertainment",
@@ -445,6 +457,7 @@ TOTOP = """<style>.mm-pbar{position:fixed;top:0;left:0;height:3px;width:0;z-inde
 @media(max-width:640px){.mm-totop{bottom:84px}}</style>
 <div class="mm-pbar" aria-hidden="true"></div><button class="mm-totop" type="button" aria-label="Back to top">↑</button>
 <script>(function(){var b=document.querySelector('.mm-pbar'),t=document.querySelector('.mm-totop');function u(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight,y=h.scrollTop||document.body.scrollTop;b.style.width=(m>0?y/m*100:0)+'%';t.classList.toggle('show',y>800)}addEventListener('scroll',u,{passive:true});u();t.addEventListener('click',function(){scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;document.querySelectorAll('video[data-mmv]').forEach(function(v){if(rm){v.controls=true;return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){v.controls=true})}else v.pause()})},{threshold:.25});io.observe(v)});
 if(!document.getElementById('quote'))document.querySelectorAll('a[href="#quote"]').forEach(function(a){a.setAttribute('href','/get-pricing/')});
 document.querySelectorAll('.mm-header .elementor-menu-toggle').forEach(function(t){t.addEventListener('click',function(){setTimeout(function(){document.body.classList.toggle('mm-menu-open',!!document.querySelector('.mm-header .elementor-menu-toggle.elementor-active'))},0)})});
 var nav=document.querySelectorAll('.mm-header .elementor-nav-menu--main a.elementor-item');
@@ -461,7 +474,7 @@ FOOTER = [con([
         fcol("Campaigns", [("All campaigns", "/campaigns/"), ("Daily Campaigns", "/campaigns/daily/"), ("Weekly Campaigns", "/campaigns/weekly/"), ("Monthly Campaigns", "/campaigns/monthly/"), ("Multi-City &amp; Agency", "/campaigns/multi-city-agency/")]),
         fcol("Cities", [("Dallas", "/mobile-billboards-dallas/"), ("Fort Worth", "/mobile-billboards-fort-worth/"), ("Arlington", "/mobile-billboards-arlington/"), ("Frisco &amp; Plano", "/mobile-billboards-frisco-plano/"), ("Rockwall &amp; Rowlett", "/mobile-billboards-rockwall-rowlett/"), ("Houston", "/mobile-billboards-houston/"), ("Austin", "/mobile-billboards-austin/"), ("San Antonio", "/mobile-billboards-san-antonio/")]),
         fcol("Company", [("Our Work", "/our-work/"), ("About", "/about/"), ("FAQ", "/faq/"), ("Get Pricing", "/get-pricing/")]),
-        fcol("Contact", [("(469) 279-2511", "tel:+14692792511"), ("info@modmediaads.com", "mailto:info@modmediaads.com"), ("181 County Line Road<br>Rockwall, TX 75032", "")]),
+        fcol("Contact", [("(469) 279-2511", "tel:+14692792511"), ("info@modmediaads.com", "mailto:info@modmediaads.com"), ("Instagram @modmediaadsllc", "https://www.instagram.com/modmediaadsllc/"), ("181 County Line Road<br>Rockwall, TX 75032", "")]),
     ], container_type="grid", grid_columns_grid=CU("1.3fr 1fr 1fr .8fr 1fr"), grid_columns_grid_tablet=CU("1fr 1fr 1fr"), grid_columns_grid_mobile=CU("1fr"),
        grid_rows_grid={"unit": "fr", "size": 1, "sizes": []}, grid_gaps=gap(30)),
     row([H("© 2026 MOD Media", 'div', None, 'muted', **custom_type('Inter', 400, 13, 1.65)),

@@ -23,7 +23,18 @@ Instructions from Jamie Kempf (MOD Media). Every page, template, email and sprea
   - More days and more trucks lower the price per day.
   - Travel fees can apply outside Dallas–Fort Worth, depending on distance.
 
-## 3. Facts Jamie confirmed
+## 3. No MOD Media web address or phone number in videos and photos
+- **Jamie's instruction (Dec 2, 2026):** don't show MOD Media's web address or phone number on the videos.
+- **What's removed:**
+  - "ModMediaDFW.com", "ModMediaAds.com" and 469.279.2511 printed on the trucks
+  - website and phone watermarks on photos
+- **What stays:** phone numbers and websites inside clients' own ads, such as ALPA's.
+- **How it was done:**
+  - The drone shots where the trucks show the contact details were cut from the highlight reel.
+  - The watermark text was erased from the Dallas sunset photo, keeping the MOD logo.
+- **Also excluded:** clips where a client's ad shows a price ("$1,500", "$149", "Get $100", "Play $5 Get $50") are left out or trimmed, following the no-prices rule.
+
+## 4. Facts Jamie confirmed
 - **Screens:** 1920 × 1080 on each side, 1200 × 1080 on the rear.
 - **Hours:** one campaign day is 8 hours of activation.
 - **Reports:** Mobilytics impressions reports are not automatic. They're available when the client asks.
@@ -32,6 +43,6 @@ Instructions from Jamie Kempf (MOD Media). Every page, template, email and sprea
 - **Outside DFW:** no minimum campaign length.
 - **Quote requests:** go to info@modmediaads.com.
 
-## 4. Brands and competitor
+## 5. Brands and competitor
 - **Brands to feature:** HP, Choctaw Casinos, Jackson Hewitt Tax Service, Academy Sports + Outdoors, NFL, KHAITE, Intuit, Fiesta Food Marts, Cricket Wireless, Big 12 Conference, JD Sports, Wild Planet.
 - **Competitor:** LuxMedia (theluxtruck.com) is the biggest competitor in DFW. Jamie is fine with copying its keywords and approach.

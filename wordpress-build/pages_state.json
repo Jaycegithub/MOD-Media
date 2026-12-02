@@ -1,92 +1,92 @@
 {
  "campaigns": {
   "id": 80,
-  "modified": "2026-11-30T06:23:39",
+  "modified": "2026-12-02T01:52:43",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/campaigns/"
  },
  "daily": {
   "id": 81,
-  "modified": "2026-11-30T06:23:42",
+  "modified": "2026-12-02T01:52:45",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/campaigns/daily/"
  },
  "weekly": {
   "id": 82,
-  "modified": "2026-11-30T06:23:46",
+  "modified": "2026-12-02T01:52:48",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/campaigns/weekly/"
  },
  "monthly": {
   "id": 83,
-  "modified": "2026-11-30T06:23:50",
+  "modified": "2026-12-02T01:52:51",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/campaigns/monthly/"
  },
  "dallas": {
   "id": 84,
-  "modified": "2026-11-30T06:23:53",
+  "modified": "2026-12-02T01:52:54",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/mobile-billboards-dallas/"
  },
  "multi": {
   "id": 90,
-  "modified": "2026-11-30T06:23:57",
+  "modified": "2026-12-02T01:52:57",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/campaigns/multi-city-agency/"
  },
  "fortworth": {
   "id": 91,
-  "modified": "2026-11-30T06:24:00",
+  "modified": "2026-12-02T01:53:00",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/mobile-billboards-fort-worth/"
  },
  "arlington": {
   "id": 92,
-  "modified": "2026-11-30T06:24:04",
+  "modified": "2026-12-02T01:53:04",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/mobile-billboards-arlington/"
  },
  "frisco": {
   "id": 96,
-  "modified": "2026-11-30T06:29:59",
+  "modified": "2026-12-02T01:53:07",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/mobile-billboards-frisco-plano/"
  },
  "rockwall": {
   "id": 97,
-  "modified": "2026-11-30T06:30:04",
+  "modified": "2026-12-02T01:53:10",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/mobile-billboards-rockwall-rowlett/"
  },
  "houston": {
   "id": 98,
-  "modified": "2026-11-30T06:24:12",
+  "modified": "2026-12-02T01:53:13",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/mobile-billboards-houston/"
  },
  "austin": {
   "id": 99,
-  "modified": "2026-11-30T06:24:16",
+  "modified": "2026-12-02T01:53:16",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/mobile-billboards-austin/"
  },
  "sanantonio": {
   "id": 100,
-  "modified": "2026-11-30T06:30:07",
+  "modified": "2026-12-02T01:53:19",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/mobile-billboards-san-antonio/"
  },
  "ourwork": {
   "id": 122,
-  "modified": "2026-11-30T06:24:22",
+  "modified": "2026-12-02T01:53:22",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/our-work/"
  },
  "about": {
   "id": 123,
-  "modified": "2026-11-30T06:24:26",
+  "modified": "2026-12-02T01:53:24",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/about/"
  },
  "getpricing": {
   "id": 124,
-  "modified": "2026-11-30T06:24:30",
+  "modified": "2026-12-02T01:53:27",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/get-pricing/"
  },
  "thankyou": {
   "id": 125,
-  "modified": "2026-11-30T06:24:32",
+  "modified": "2026-12-02T01:53:29",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/thank-you/"
  },
  "faq": {
   "id": 126,
-  "modified": "2026-11-30T06:24:33",
+  "modified": "2026-12-02T01:53:30",
   "link": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/faq/"
  }
 }

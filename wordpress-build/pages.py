@@ -3,7 +3,7 @@ import json
 import templates as T
 from templates import (hero, crumbs, fresh, STRIP, BRANDWALL, REVIEWS, QUOTE, two_col, glance, text_block, info_card, grid,
                        chips, faq, photo_row, link_chips, link_card, bullets, CITY_LINKS, COMPARE, BENEFITS, DESIGN_TIPS, TRACKING)
-from build2 import H, Wd, con, row, section, sec_head, eyebrow, h2, button, custom_type, px, CU, box, gap, img, LINE, svc, step, mark
+from build2 import vid, H, Wd, con, row, section, sec_head, eyebrow, h2, button, custom_type, px, CU, box, gap, img, LINE, svc, step, mark
 
 CAMPS = {"daily": ("Launches &amp; events", "Daily Campaigns", "One high-impact day for a launch, opening, event or game day.", "/campaigns/daily/", "See daily campaigns →"),
          "weekly": ("Promotions &amp; sales", "Weekly Campaigns", "Repeat exposure across the week so your message sticks.", "/campaigns/weekly/", "See weekly campaigns →"),
@@ -27,6 +27,8 @@ def campaign(c):
             glance("At a glance", [("Length:", c["length"]), ("Activation time:", "8 hours per campaign day"), ("LED screens:", SCREENS),
                                    ("Where:", "Dallas–Fort Worth, Texas and nationwide"), ("Your ad:", "static, animated or video, changeable during the campaign"),
                                    ("Reporting:", "campaign photos, plus impressions and a GPS map on request")]))], title="Overview"),
+        *([section("on-the-road", [*sec_head("See it on the road", c["video"][1], c["video"][2]), vid(c["video"][0], c["video"][3], c["video"][1])],
+                   bg='bg_alt', title="Video")] if c.get("video") else []),
         section("included", [*sec_head("What's included", c["inc_h2"], "Every MOD Media campaign comes with the same essentials, whatever the length."),
             grid([svc("Included", "Dedicated LED truck", "Your truck shows only your ads, so you get 100% share of voice for the whole campaign.", "every campaign", "Get pricing →"),
                   svc("Included", "A plan for where it drives", "We plan where and when the truck drives around your audience: districts, events and busy corridors.", "every campaign", "Get pricing →"),
@@ -80,6 +82,8 @@ def city(c):
             con([Wd("image", image=img(c["why_img"]), image_size="large", css_classes="mm-gfig", height=px(300), height_mobile=px(240),
                     _border_border="solid", _border_width=box(1), _border_color=LINE, _border_radius=box(20)),
                  glance(f"{n} at a glance", c["glance"])], flex_gap=gap(18)))], title="Why this city"),
+        *([section("on-the-road", [*sec_head("See it on the road", c["video"][1], c["video"][2]), vid(c["video"][0], c["video"][3], c["video"][1])],
+                   title="Video")] if c.get("video") else []),
         section("areas", [*sec_head("Where your brand is seen", c["areas_h2"], c["areas_lede"]),
             grid([info_card(t, b, tag) for t, tag, b in c["areas"]], 3, 2, 1, 18)], bg='bg_alt', title="Areas and venues"),
         section("events", [*sec_head("Event calendar", c["events_h2"], c["events_lede"]),
@@ -107,6 +111,7 @@ def city(c):
 QUOTE_LINK = "<a href='#quote'>Request a quote</a>"
 
 DAILY = dict(
+    video=('mod-media-led-truck-game-night-crowd', 'A game-night crowd, one dedicated truck', 'Fans walk right past the screen on their way in: exactly the moment a one-day campaign is built for.', 'Game night: fans walking past a MOD Media LED truck'),
     eb="Daily campaigns · Mobile LED billboard trucks", h1="LED Billboard Truck Rental for a Day", hero_img='mod-media-led-truck-game-night-arlington',
     intro="Rent a dedicated LED billboard truck for one high-impact day in Dallas–Fort Worth. You get 8 hours of activation, a plan built around your launch, event or game day, and a truck that shows only your ads.",
     ov_h2="What a one-day LED billboard truck campaign is", length="one day (8 hours of activation)",
@@ -139,6 +144,7 @@ DAILY = dict(
     related=["weekly", "monthly", "dallas"])
 
 WEEKLY = dict(
+    video=('mod-media-led-truck-dallas-skyline', 'One truck, several ads, all week', 'Digital screens let you rotate several ads or update your offer as the week goes on.', 'A MOD Media truck rotating client ads in front of the Dallas skyline'),
     eb="Weekly campaigns · Mobile LED billboard trucks", h1="Weekly Mobile Billboard Campaigns", hero_img='mod-media-led-truck-dallas-skyline-sunset',
     intro="Keep your message on the road all week. A weekly mobile billboard campaign gives your brand a dedicated LED truck across Dallas–Fort Worth, with the repeat exposure that turns a passing glance into recognition.",
     ov_h2="What a weekly mobile billboard campaign is", length="a full week, 8 hours of activation each day",
@@ -171,6 +177,7 @@ WEEKLY = dict(
     related=["daily", "monthly", "dallas"])
 
 MONTHLY = dict(
+    video=('mod-media-khaite-led-truck-new-york-city', 'A brand campaign on the streets of New York', 'Luxury fashion house KHAITE put its campaign on our LED trucks in New York City.', 'KHAITE campaign on MOD Media LED trucks in New York City'),
     eb="Monthly campaigns · Mobile LED billboard trucks", h1="Monthly Mobile Billboard Advertising", hero_img='mod-media-khaite-led-billboard-truck-campaign',
     intro="Own the streets for a month or longer. Monthly mobile billboard advertising gives your brand a dedicated LED truck, a plan for where and when it drives, and the steady presence that builds lasting awareness in Dallas–Fort Worth and beyond.",
     ov_h2="What monthly mobile billboard advertising is", length="a month or longer, 8 hours of activation each day",
@@ -203,6 +210,7 @@ MONTHLY = dict(
     related=["daily", "weekly", "multi"])
 
 DALLAS = dict(
+    video=('mod-media-led-truck-dallas-skyline', 'A MOD Media truck in Dallas', 'Rotating client ads in front of the Downtown Dallas skyline.', 'A MOD Media truck rotating client ads in front of the Dallas skyline'),
     name="Dallas", eb="Billboard truck · Dallas, TX", h1="Mobile Billboard Truck Advertising in Dallas",
     hero_img='mod-media-dallas-skyline-reunion-tower-led-truck', why_img='mod-media-led-truck-dallas-skyline-sunset',
     intro="Put your brand on a dedicated LED billboard truck in Dallas. From Downtown and Uptown to Deep Ellum and game nights at the American Airlines Center, MOD Media plans where and when your truck drives so your ad reaches Dallas at the right moment.",
@@ -258,6 +266,7 @@ HUB = [
 ]
 
 MULTI = dict(
+    video=('mod-media-khaite-led-truck-new-york-city', 'From Dallas–Fort Worth to New York City', "Our trucks carried KHAITE's campaign through the streets of New York.", 'KHAITE campaign on MOD Media LED trucks in New York City'),
     eb="Multi-city &amp; agency · Mobile LED billboard trucks", h1="Multi-City and Agency Mobile Billboard Campaigns", hero_img='mod-media-led-billboard-truck-fleet',
     intro="Run digital billboard trucks in more than one city, or add mobile billboards to your client's media plan. MOD Media coordinates multi-city campaigns across Texas and nationwide, with one point of contact and reports on request.",
     ov_h2="Mobile billboard campaigns in more than one city", length="any length, in one city or several",
@@ -328,6 +337,7 @@ FORTWORTH = dict(
           ("Can I run one campaign across Dallas and Fort Worth?", "Yes. One truck can split its time between Dallas and Fort Worth, or we can run trucks in both cities on the same dates. See <a href='/mobile-billboards-dallas/'>Dallas campaigns</a> and <a href='/campaigns/multi-city-agency/'>multi-city campaigns</a>.")])
 
 ARLINGTON = dict(
+    video=('mod-media-led-truck-game-night-crowd', 'Game night, up close', 'Fans walk past the truck on their way into the game.', 'Game night: fans walking past a MOD Media LED truck'),
     name="Arlington", eb="LED truck advertising · Arlington, TX", h1="LED Truck Advertising in Arlington",
     hero_img='mod-media-led-truck-game-night-arlington', why_img='mod-media-grimaldis-led-truck-game-day',
     intro="Reach game-day crowds with a dedicated LED billboard truck in Arlington. Around AT&amp;T Stadium, Globe Life Field and Texas Live!, MOD Media plans where and when your truck drives so your ad is seen by fans as they arrive.",
@@ -572,7 +582,9 @@ WORK = [("mod-media-khaite-led-truck-new-york", "KHAITE · New York City"), ("mo
         ("mod-media-buckley-apartments-led-truck", "The Buckley"), ("mod-media-khaite-led-screen-closeup", "KHAITE · On the LED screen"),
         ("mod-media-atlas-led-truck-night", "Night campaign"), ("mod-media-dallas-skyline-reunion-tower-led-truck", "Reunion Tower · Dallas"),
         ("mod-media-frisco-legacy-aerial", "Frisco"), ("mod-media-led-truck-night-campaign-texas", "Night campaign · Texas"),
-        ("mod-media-led-billboard-truck-fleet", "Our fleet")]
+        ("mod-media-led-truck-american-airlines-center-dallas", "American Airlines Center · Dallas"), ("mod-media-breckyn-apartments-led-truck", "Breckyn apartments"),
+        ("mod-media-jackson-hewitt-led-truck-night", "Jackson Hewitt · Night"), ("mod-media-atlas-led-truck-night-dallas", "Atlas · Night"),
+        ("mod-media-khaite-led-truck-soho-new-york", "KHAITE · SoHo, New York"), ("mod-media-led-billboard-truck-fleet", "Our fleet")]
 BRAND_NAMES = ["HP", "Choctaw Casinos &amp; Resorts", "Jackson Hewitt Tax Service", "Academy Sports + Outdoors", "NFL", "KHAITE", "Intuit",
                "Fiesta Food Marts", "Cricket Wireless", "Big 12 Conference", "JD Sports", "Wild Planet"]
 
@@ -581,6 +593,9 @@ OUR_WORK = [
               "Real MOD Media trucks running real campaigns, from game nights in Arlington to luxury fashion in New York City. Every photo on this page is from a campaign we've put on the road.",
               'mod-media-khaite-led-truck-new-york'),
     fresh(STRIP),
+    section("in-action", [*sec_head("See it in action", "Real trucks. Real streets. Real campaigns."),
+        vid("mod-media-led-truck-highlights", "MOD Media campaigns in Dallas–Fort Worth and New York City", "MOD Media LED billboard truck highlights")],
+        title="See it in action"),
     section("gallery", [*sec_head("Campaign gallery", "LED truck advertising examples",
                                   "Click any photo to see it full size. Every photo is shown whole, the way it was taken."),
         con([wfig(k, c) for k, c in WORK], content_width="full", css_classes="mm-masonry", _title="Masonry gallery")], title="Gallery"),

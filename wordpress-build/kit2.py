@@ -249,6 +249,10 @@ body.mm-menu-open{overflow:hidden}
 .mm-wfig img{width:100%!important;height:auto!important;display:block;transition:transform .6s ease;cursor:zoom-in}
 .mm-wfig:hover img{transform:scale(1.03)}
 .mm-wfig .widget-image-caption{position:absolute!important;left:12px;bottom:12px;margin:0!important;font:600 11px/1 Inter,system-ui,sans-serif!important;letter-spacing:.1em!important;text-transform:uppercase!important;padding:8px 10px!important;border-radius:999px;background:rgba(6,8,15,.75)!important;backdrop-filter:blur(6px);color:#EEF2FB!important;text-align:left!important}
+/* videos: whole frame, rounded, never cropped */
+.elementor .mm-video{margin:0 auto!important;max-width:1040px;width:100%}
+.mm-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0A0F1E;border-radius:20px;border:1px solid rgba(255,255,255,.1);box-shadow:0 40px 90px -30px rgba(0,0,0,.85),0 0 60px -20px rgba(46,230,240,.25)}
+.mm-video figcaption{margin-top:14px;text-align:center;font:500 13px/1.5 Inter,system-ui,sans-serif;color:#9AA6C2}
 /* end hero */
 .mm-crumbs .rank-math-breadcrumb p{margin:0;font:500 13px/1.4 Inter,system-ui,sans-serif;color:#9AA6C2}
 .mm-crumbs .rank-math-breadcrumb a{color:#9AA6C2;text-decoration:none}

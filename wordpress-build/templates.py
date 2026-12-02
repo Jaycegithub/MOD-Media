@@ -12,7 +12,9 @@ def fresh(el):
         for c in x.get("elements", []): walk(c)
     walk(e); return e
 
-STRIP, REVIEWS, QUOTE = B.HOME[1], B.HOME[9], B.HOME[13]
+def home_section(anchor):
+    return next(e for e in B.HOME if e['settings'].get('_element_id') == anchor)
+STRIP, REVIEWS, QUOTE = home_section('trusted'), home_section('results'), home_section('quote')
 PH = "#9AA6C2"  # placeholder text reads as muted
 
 def hero(eb, title, sub, image_key, style="led"):
@@ -73,7 +75,7 @@ def link_card(tag, title, body, url, cta):
     return c
 
 # ---------------- shared building blocks for long-form pages ----------------
-BRANDWALL = B.HOME[3]
+BRANDWALL = home_section('brands')
 
 def crumbs():
     return Wd("shortcode", shortcode="[rank_math_breadcrumb]", css_classes="mm-crumbs", _title="Breadcrumbs")
