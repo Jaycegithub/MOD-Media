@@ -266,6 +266,10 @@ body.mm-menu-open{overflow:hidden}
 .mm-empty{max-width:780px;padding:30px 32px;border:1px dashed rgba(46,230,240,.35);border-radius:18px;background:rgba(46,230,240,.04)}
 .mm-empty p{margin:0}.mm-empty a{color:#2EE6F0;text-decoration:none}
 .e-con:has(.elementor-post) .mm-empty{display:none}
+/* footer social icons */
+.mm-social .elementor-social-icon{border:1px solid rgba(255,255,255,.12);transition:background .2s,border-color .2s,transform .2s}
+.mm-social .elementor-social-icon:hover{background:#2EE6F0!important;border-color:#2EE6F0;transform:translateY(-2px)}
+.mm-social .elementor-social-icon:hover i,.mm-social .elementor-social-icon:hover svg{color:#031317!important;fill:#031317!important}
 /* end hero */
 .mm-crumbs .rank-math-breadcrumb p{margin:0;font:500 13px/1.4 Inter,system-ui,sans-serif;color:#9AA6C2}
 .mm-crumbs .rank-math-breadcrumb a{color:#9AA6C2;text-decoration:none}
