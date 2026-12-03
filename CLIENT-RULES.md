@@ -42,6 +42,10 @@ Instructions from Jamie Kempf (MOD Media). Every page, template, email and sprea
 - **Fort Worth and Arlington:** both served, each about 15–20 minutes from Dallas.
 - **Outside DFW:** no minimum campaign length.
 - **Quote requests:** go to info@modmediaads.com.
+- **Reply time:** Jamie replies to quote requests within the day.
+- **Sound:** the trucks can play sound with the ads.
+- **Social media:** Facebook (facebook.com/profile.php?id=100088542497714) and Instagram (@modmediaadsllc).
+- **Approved (Dec 3):** the page list, the Dec 14 launch date, and the permit and stadium answers on the Dallas, Fort Worth and Arlington pages.
 
 ## 5. Brands and competitor
 - **Brands to feature:** HP, Choctaw Casinos, Jackson Hewitt Tax Service, Academy Sports + Outdoors, NFL, KHAITE, Intuit, Fiesta Food Marts, Cricket Wireless, Big 12 Conference, JD Sports, Wild Planet.

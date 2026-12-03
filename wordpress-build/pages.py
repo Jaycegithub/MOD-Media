@@ -678,7 +678,7 @@ GET_PRICING = [
               step("04", "Your truck hits the road", "Your dedicated truck runs on the agreed dates, and you get photos of your ad on the road.")], 4, 2, 1, 18)],
         bg='bg_alt', title="Next steps"),
     section("faq", [*sec_head("Questions", "Quote questions"),
-        faq([("How fast will I get a quote?", "We review every request personally and reply as quickly as we can. If your campaign is urgent, call or text (469) 279-2511 so we can check availability right away."),
+        faq([("How fast will I get a quote?", "Within the day. We review every request personally and reply the same day. If your campaign is urgent, call or text (469) 279-2511 so we can check availability right away."),
              ("What details should I include?", "The campaign length you have in mind, your cities or areas, your dates, the audience you want to reach and any events you're timing around. If you already have an ad message, add it too."),
              ("Why don't you list prices?", "Every campaign is different: the length, the dates, the number of trucks and the travel distance all change the price. We quote each campaign so you get an exact price, not a rough range."),
              ("Is there a minimum campaign length?", "No. You can book a single day. More days and more trucks lower the price per day."),
@@ -691,7 +691,7 @@ GET_PRICING = [
 THANK_YOU = [
     con([eyebrow("Request received", mb=22),
          H("Thanks. We got your request.", 'h1', 'hero_h1', 'text', _element_width='initial', _element_custom_width=px(720)),
-         H("We'll review your goals, dates and areas and get back to you with a campaign plan and pricing. If your campaign is urgent, call or text us now.",
+         H("We'll review your goals, dates and areas and get back to you within the day with a campaign plan and pricing. If your campaign is urgent, call or text us now.",
            'p', None, '#C8D1E6', mt=24, **custom_type('Inter', 400, 19, 1.65), _element_width='initial', _element_custom_width=CU('56ch')),
          row([button("Call (469) 279-2511", "tel:+14692792511"), button("Text us", "sms:+14692792511", 'ghost')], g=14, wrap=True, margin=box(34, 0, 0, 0))],
         content_width="boxed", _title="Thank you", css_classes="mm-hero", min_height=px(520), flex_justify_content="center", flex_align_items="flex-start",
@@ -718,6 +718,7 @@ FAQ_GROUPS = [
         ("What kind of ad can I show?", "Static images, animation or video. You can run one ad or rotate several."),
         ("Can I change my ad during the campaign?", "Yes. The screens are digital, so you can update your ad, rotate versions or change the offer during the campaign."),
         ("Do you help with the ad?", "Yes. Send finished artwork, or send your message, logo and offer, and we'll format it for the LED screens before your campaign starts. You can also <a href='/#try'>try your ad on a truck</a> on our homepage."),
+        ("Can the truck play sound with my ad?", "Yes. The trucks can play audio with your ad, such as music or a voiceover. Tell us if your ad has sound and we'll plan when and where it plays."),
         ("What makes a good LED truck ad?", "Keep the headline under 7 words, use strong contrast, show your brand early and give one clear next step: a phone number, a short web address or a QR code.")]),
     ("where", "Where the truck drives", [
         ("Can I choose where the truck goes?", "Yes. Every campaign gets a custom plan for where and when the truck drives: business districts, neighborhoods, events or busy corridors, timed to when your audience is out."),
@@ -748,6 +749,96 @@ FAQ_PAGE = [
       for i, (a, t, qs) in enumerate(FAQ_GROUPS)],
     con([Wd("html", html=f'<script type="application/ld+json">{FAQ_LD}</script>', _title="FAQ structured data")], _title="FAQ structured data", padding=box(0)),
     fresh(QUOTE),
+]
+
+# ===================== BLOG / PRIVACY POLICY / TERMS =====================
+def simple_hero(eb, h1, intro):
+    return con([crumbs(), eyebrow(eb, mb=22),
+                H(h1, 'h1', 'hero_h1', 'text', _element_width='initial', _element_custom_width=px(760)),
+                H(intro, 'p', None, '#C8D1E6', mt=24, **custom_type('Inter', 400, 19, 1.65), _element_width='initial', _element_custom_width=CU('60ch'))],
+               content_width="boxed", _title="Page header", css_classes="mm-hero", padding=box(90, 20, 70, 20), padding_mobile=box(76, 20, 56, 20),
+               overflow="hidden", background_background="classic", background_color="#06080F")
+
+def prose(html):
+    return section("content", [Wd("text-editor", editor=html, text_color="#C8D1E6", css_classes="mm-prose mm-legal",
+                                  **custom_type('Inter', 400, 17, 1.75), _element_width="initial", _element_custom_width=px(780))],
+                   pt=20, title="Content")
+
+BLOG = [
+    simple_hero("MOD Media blog", "MOD Media Blog: Mobile Billboard Advertising Tips",
+                "Practical guides on planning LED truck campaigns, designing ads for a moving screen and getting the most from mobile billboards in Dallas–Fort Worth and across Texas."),
+    section("posts", [Wd("posts", _skin="cards", posts_post_type="post", posts_per_page=9, cards_columns="3", cards_columns_tablet="2", cards_columns_mobile="1",
+                         cards_thumbnail_size_size="medium_large", cards_item_ratio={"unit": "px", "size": 0.62, "sizes": []}, cards_show_excerpt="yes",
+                         cards_excerpt_length=22, cards_meta_data=["date"], cards_read_more_text="Read the article →", cards_show_badge="",
+                         cards_show_avatar="", pagination_type="numbers", css_classes="mm-posts",
+                         nothing_found_message="New articles are on the way. In the meantime, our FAQ answers the most common questions about mobile billboard trucks.",
+                         _title="Blog posts"),
+                      Wd("text-editor", editor="<p><strong>New articles are on the way.</strong> Our first guides, on what changes the price of a mobile billboard campaign and how to plan an LED truck campaign for an event, are coming soon. In the meantime, the <a href='/faq/'>FAQ</a> answers the most common questions.</p>",
+                         css_classes="mm-empty", text_color="#C8D1E6", **custom_type('Inter', 400, 18, 1.6), _title="Shown until the first post is published")],
+                     pt=20, title="Posts"),
+    section("start-here", [*sec_head("Start here", "Popular guides on the site"),
+        grid([link_card("Questions", "Mobile billboard FAQ", "Cost, screens, hours, your ad, permits and reports, answered.", "/faq/", "Read the FAQ →"),
+              link_card("Campaign types", "Daily, weekly or monthly?", "How each campaign length works and who it suits.", "/campaigns/", "Compare campaigns →"),
+              link_card("Real campaigns", "Our Work", "Photos and videos of real MOD Media campaigns.", "/our-work/", "See our work →")], 3, 1, 1, 18)],
+        bg='bg_alt', title="Start here"),
+    fresh(QUOTE),
+]
+
+PRIVACY = [
+    simple_hero("Privacy", "Privacy Policy", "How MOD Media collects, uses and protects the information you share with us on this website."),
+    prose("""<p><em>Last updated: December 2026</em></p>
+<p>This Privacy Policy explains how MOD Media Ads, LLC (&ldquo;MOD Media&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) handles information collected through this website. If you have questions, contact us using the details at the end of this page.</p>
+<h2>Information we collect</h2>
+<p><strong>Information you give us.</strong> When you request pricing or contact us, we collect the details you enter in the form: your name, business name, phone number, email address, the campaign type, area and start date you choose, and any message you write.</p>
+<p><strong>Information collected automatically.</strong> Like most websites, our site and our hosting provider record basic technical information such as your browser type, device, the pages you visit and your approximate location based on your IP address. We may use analytics tools, such as Google Analytics, to understand how visitors use the site and to count quote requests, calls and texts.</p>
+<h2>How we use your information</h2>
+<ul><li>To reply to your request, prepare a campaign plan and send you a quote.</li>
+<li>To plan and run a campaign you book with us, and to send campaign photos and reports you ask for.</li>
+<li>To improve this website and understand which pages are useful.</li>
+<li>To keep the site secure and prevent spam or misuse.</li></ul>
+<p>We do not sell your personal information.</p>
+<h2>How your information is shared</h2>
+<p>We share information only with service providers that help us run the website and our business, such as our website host, email provider and analytics provider, and only as needed for them to provide their service. We may also share information if the law requires it.</p>
+<h2>Cookies and analytics</h2>
+<p>The site uses cookies and similar technologies that are needed for it to work, and analytics cookies that help us understand how the site is used. You can block or delete cookies in your browser settings; the site will still work, although some features may be affected. To opt out of Google Analytics, you can use Google's opt-out browser add-on.</p>
+<h2>How long we keep information</h2>
+<p>We keep quote requests and messages for as long as we need them to respond to you, run your campaign and keep business records, and then delete them.</p>
+<h2>Your choices</h2>
+<p>You can ask us to tell you what information we hold about you, to correct it or to delete it. Email or call us using the details below and we'll respond as quickly as we can.</p>
+<h2>Children</h2>
+<p>This website is intended for businesses and is not directed at children under 13. We do not knowingly collect information from children.</p>
+<h2>Links to other websites</h2>
+<p>Our site links to other websites, such as Google Maps, Facebook and Instagram. Their own privacy policies apply when you visit them.</p>
+<h2>Changes to this policy</h2>
+<p>We may update this policy from time to time. The date at the top of the page shows when it last changed.</p>
+<h2>Contact us</h2>
+<p>MOD Media Ads, LLC<br>181 County Line Road, Rockwall, TX 75032<br>Phone: <a href="tel:+14692792511">(469) 279-2511</a><br>Email: <a href="mailto:info@modmediaads.com">info@modmediaads.com</a></p>"""),
+]
+
+TERMS = [
+    simple_hero("Terms", "Terms of Use", "The terms that apply when you use the MOD Media website."),
+    prose("""<p><em>Last updated: December 2026</em></p>
+<p>These Terms of Use apply to this website, operated by MOD Media Ads, LLC (&ldquo;MOD Media&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;). By using the site, you agree to these terms. If you don't agree, please don't use the site.</p>
+<h2>Using the site</h2>
+<p>You may use this website to learn about our services and to contact us. Please don't misuse the site, for example by trying to break its security, sending spam through its forms or copying large parts of it.</p>
+<h2>Quotes and campaigns</h2>
+<p>Information on this website, including campaign descriptions, is general information and not an offer. Prices are not listed because every campaign is quoted individually. A quote is an estimate until we confirm the campaign details, dates and price with you in writing. Each booked campaign is governed by the agreement we make with you for that campaign.</p>
+<h2>Results</h2>
+<p>Campaign results, such as impressions and responses, vary with the area, the dates, the time of day and the events a truck drives past. Any examples on this site describe past campaigns and are not a promise of future results.</p>
+<h2>Content and trademarks</h2>
+<p>The text, photos, videos and design of this website belong to MOD Media or are used with permission. You may not copy or reuse them without our permission. Brand names and logos shown on this site belong to their owners and are shown to reflect campaigns MOD Media has run; their use does not imply endorsement.</p>
+<h2>Links to other websites</h2>
+<p>This site links to other websites. We are not responsible for their content or practices.</p>
+<h2>No warranty</h2>
+<p>We work to keep this website accurate and available, but we provide it &ldquo;as is&rdquo; and can't guarantee that it will always be complete, current or free of errors.</p>
+<h2>Limitation of liability</h2>
+<p>To the extent the law allows, MOD Media is not liable for any loss or damage arising from your use of this website or your reliance on its content.</p>
+<h2>Governing law</h2>
+<p>These terms are governed by the laws of the State of Texas.</p>
+<h2>Changes to these terms</h2>
+<p>We may update these terms from time to time. The date at the top of the page shows when they last changed.</p>
+<h2>Contact us</h2>
+<p>MOD Media Ads, LLC<br>181 County Line Road, Rockwall, TX 75032<br>Phone: <a href="tel:+14692792511">(469) 279-2511</a><br>Email: <a href="mailto:info@modmediaads.com">info@modmediaads.com</a></p>"""),
 ]
 
 PAGES = {
@@ -821,6 +912,14 @@ PAGES = {
                 seo=("Mobile Billboard Truck FAQ | MOD Media",
                      "Answers about mobile billboard trucks: cost, screens, hours, your ad, where the truck drives, permits and impressions reports.",
                      "mobile billboard questions")),
+    "blog": dict(title="Blog", slug="blog", parent=None, data=BLOG,
+                 seo=("Mobile Billboard Advertising Blog | MOD Media",
+                      "Tips and guides on mobile billboard and LED truck advertising: planning campaigns, designing ads and getting results in Dallas–Fort Worth.",
+                      "mobile billboard advertising")),
+    "privacy": dict(title="Privacy Policy", slug="privacy-policy", parent=None, data=PRIVACY,
+                    seo=("Privacy Policy | MOD Media", "How MOD Media collects, uses and protects the information you share through this website.", "")),
+    "terms": dict(title="Terms of Use", slug="terms", parent=None, data=TERMS,
+                  seo=("Terms of Use | MOD Media", "The terms that apply when you use the MOD Media website.", "")),
 }
 from templates import fix_spacing
 for p in PAGES.values(): fix_spacing(p["data"]); mark(p["data"])
