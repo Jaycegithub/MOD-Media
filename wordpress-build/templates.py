@@ -29,6 +29,9 @@ def hero(eb, title, sub, image_key, style="led"):
     ], css_classes="mm-htext")
     pic = Wd("image", image=img(image_key), image_size="large", css_classes="mm-hphoto", align="center",
              _title="Hero photo (whole photo, never cropped)")
+    _m = B.M[image_key]
+    if _m.get("w") and _m.get("h"):   # reserve the photo's space before it loads (no layout shift)
+        pic["settings"]["custom_css"] = "selector{--r:%.4f}" % (_m["w"] / _m["h"])
     kids = [left]
     if style == "led":
         kids.append(con([pic], css_classes="mm-ledframe", _title="LED screen frame"))
@@ -106,13 +109,13 @@ def link_chips(items):
               icon_size=px(11), text_indent=px(8), icon_color="#2EE6F0", text_color="#EEF2FB", space_between=px(0),
               **custom_type('Inter', 600, 15, 1.65, pre='icon_typography'))
 
-COMPARE = ("<table><thead><tr><th></th><th><a href='/campaigns/daily/'>Daily</a></th><th><a href='/campaigns/weekly/'>Weekly</a></th>"
-           "<th><a href='/campaigns/monthly/'>Monthly</a></th></tr></thead><tbody>"
-           "<tr><td>Best for</td><td>Launches, grand openings, events, game days</td><td>Promotions, sales, openings, recruiting</td><td>Brand awareness, political campaigns, market entry</td></tr>"
-           "<tr><td>Length</td><td>One day</td><td>A full week</td><td>A month or longer</td></tr>"
-           "<tr><td>What it delivers</td><td>One high-impact day, timed to your event</td><td>Repeat exposure, so the message sticks</td><td>A steady presence that builds recognition</td></tr>"
-           "<tr><td>Cost per day</td><td>Highest</td><td>Lower</td><td>Lowest</td></tr>"
-           "<tr><td>Dedicated truck, your ads only</td><td>Yes</td><td>Yes</td><td>Yes</td></tr></tbody></table>")
+COMPARE = ("<table><thead><tr><td></td><th scope='col'><a href='/campaigns/daily/'>Daily</a></th><th scope='col'><a href='/campaigns/weekly/'>Weekly</a></th>"
+           "<th scope='col'><a href='/campaigns/monthly/'>Monthly</a></th></tr></thead><tbody>"
+           "<tr><th scope='row'>Best for</th><td>Launches, grand openings, events, game days</td><td>Promotions, sales, openings, recruiting</td><td>Brand awareness, political campaigns, market entry</td></tr>"
+           "<tr><th scope='row'>Length</th><td>One day</td><td>A full week</td><td>A month or longer</td></tr>"
+           "<tr><th scope='row'>What it delivers</th><td>One high-impact day, timed to your event</td><td>Repeat exposure, so the message sticks</td><td>A steady presence that builds recognition</td></tr>"
+           "<tr><th scope='row'>Cost per day</th><td>Highest</td><td>Lower</td><td>Lowest</td></tr>"
+           "<tr><th scope='row'>Dedicated truck, your ads only</th><td>Yes</td><td>Yes</td><td>Yes</td></tr></tbody></table>")
 
 BENEFITS = [
     ("100% share of voice", "Your truck shows only your ads. No rotating slot with other advertisers, unlike most digital billboards."),

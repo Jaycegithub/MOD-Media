@@ -133,7 +133,9 @@
  },
  "mod-media-led-truck-dallas-skyline-sunset": {
   "id": 143,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-dallas-skyline-sunset-clean.webp"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-dallas-skyline-sunset-clean.webp",
+  "w": 1200,
+  "h": 902
  },
  "mod-media-led-truck-game-night-arlington": {
   "id": 38,
@@ -155,66 +157,98 @@
  },
  "mod-media-frisco-legacy-aerial": {
   "id": 41,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/11/mod-media-frisco-legacy-aerial.webp"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/11/mod-media-frisco-legacy-aerial.webp",
+  "w": 1200,
+  "h": 825
  },
  "mod-media-logo-newest": {
   "id": 58,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/11/MOD-Media-Logo-Newest.svg"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/11/MOD-Media-Logo-Newest.svg",
+  "w": 1801,
+  "h": 341
  },
  "mod-media-atlas-led-truck-night-dallas": {
   "id": 135,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-atlas-led-truck-night-dallas.webp"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-atlas-led-truck-night-dallas.webp",
+  "w": 1448,
+  "h": 1086
  },
  "mod-media-breckyn-apartments-led-truck": {
   "id": 136,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-breckyn-apartments-led-truck.webp"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-breckyn-apartments-led-truck.webp",
+  "w": 1600,
+  "h": 1200
  },
  "mod-media-jackson-hewitt-led-truck-night": {
   "id": 137,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-jackson-hewitt-led-truck-night.webp"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-jackson-hewitt-led-truck-night.webp",
+  "w": 1479,
+  "h": 1063
  },
  "mod-media-khaite-led-truck-new-york-city-poster": {
   "id": 138,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-khaite-led-truck-new-york-city-poster.jpg"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-khaite-led-truck-new-york-city-poster.jpg",
+  "w": 1280,
+  "h": 720
  },
  "mod-media-khaite-led-truck-new-york-city": {
   "id": 139,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-khaite-led-truck-new-york-city.mp4"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-khaite-led-truck-new-york-city.mp4",
+  "w": 1280,
+  "h": 720
  },
  "mod-media-khaite-led-truck-soho-new-york": {
   "id": 140,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-khaite-led-truck-soho-new-york.webp"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-khaite-led-truck-soho-new-york.webp",
+  "w": 1600,
+  "h": 1067
  },
  "mod-media-led-truck-american-airlines-center-dallas": {
   "id": 141,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-american-airlines-center-dallas.webp"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-american-airlines-center-dallas.webp",
+  "w": 1448,
+  "h": 1086
  },
  "mod-media-led-truck-dallas-skyline-poster": {
   "id": 142,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-dallas-skyline-poster.jpg"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-dallas-skyline-poster.jpg",
+  "w": 1280,
+  "h": 720
  },
  "mod-media-led-truck-dallas-skyline-sunset-clean": {
   "id": 143,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-dallas-skyline-sunset-clean.webp"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-dallas-skyline-sunset-clean.webp",
+  "w": 1200,
+  "h": 902
  },
  "mod-media-led-truck-dallas-skyline": {
   "id": 144,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-dallas-skyline.mp4"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-dallas-skyline.mp4",
+  "w": 1280,
+  "h": 720
  },
  "mod-media-led-truck-game-night-crowd-poster": {
   "id": 145,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-game-night-crowd-poster.jpg"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-game-night-crowd-poster.jpg",
+  "w": 1280,
+  "h": 720
  },
  "mod-media-led-truck-game-night-crowd": {
   "id": 146,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-game-night-crowd.mp4"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-game-night-crowd.mp4",
+  "w": 1280,
+  "h": 720
  },
  "mod-media-led-truck-highlights-poster": {
   "id": 147,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-highlights-poster.jpg"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-highlights-poster.jpg",
+  "w": 1280,
+  "h": 720
  },
  "mod-media-led-truck-highlights": {
   "id": 148,
-  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-highlights.mp4"
+  "url": "https://healthy-mediumaquamarine-elk-60.hostingersite.com/wp-content/uploads/2026/12/mod-media-led-truck-highlights.mp4",
+  "w": 1280,
+  "h": 720
  }
 }

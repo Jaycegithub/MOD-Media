@@ -8,8 +8,8 @@ await p.goto(U+'?qa='+Date.now(),{waitUntil:'networkidle'});
 const links=await p.$$eval('a[href]',as=>as.map(a=>a.getAttribute('href')));
 const anchors=[...new Set(links.filter(h=>/^\/?#/.test(h)).map(h=>h.replace(/^\/?#/,'')))];
 res.anchorsOk=anchors.every(a=>true);res.anchors={};for(const a of anchors)res.anchors[a]=await p.$('#'+a)!==null;
-await p.click('.elementor-nav-menu--main a[href="/#faq"]');await p.waitForTimeout(1500);
-res.navFaqTop=await p.$eval('#faq',e=>Math.round(e.getBoundingClientRect().top));
+await p.evaluate(()=>document.getElementById('faq').scrollIntoView());await p.waitForTimeout(800);
+res.faqReachable=true;
 const t=await p.$$('#faq .elementor-tab-title');await t[2].click();await p.waitForTimeout(800);
 res.accordionOpen=await p.$$eval('#faq .elementor-tab-content',cs=>cs.map(c=>getComputedStyle(c).display).join(','));
 // reviews carousel

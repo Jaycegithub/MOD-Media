@@ -20,6 +20,14 @@ def gap(c, r=None):
 def C(c): return f"globals/colors?id={c}"
 def TY(t): return f"globals/typography?id={t}"
 def img(k): return {"id": M[k]['id'], "url": M[k]['url'], "alt": "", "source": "library"}
+
+def img_w(k, w=768):
+    """Same image, but the WordPress-generated copy w pixels wide (for backgrounds that never show larger)."""
+    m = M[k]
+    if not (m.get('w') and m.get('h')) or m['w'] <= w: return img(k)
+    import re as _re
+    u = _re.sub(r'(\.[a-z]+)$', '-%dx%d\\1' % (w, round(w * m['h'] / m['w'])), m['url'])
+    return {"id": m['id'], "url": u, "alt": "", "source": "library"}
 LINE = "#FFFFFF17"
 
 def con(children, **s):
@@ -132,8 +140,9 @@ HOME.append(con([hero_left, Wd("html", html=W['truck'], _title="LED truck animat
     background_background="classic", background_color="#06080F",
     custom_css=("selector{isolation:isolate}\n"
                 "selector::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;"
-                "background:#06080F url('" + M['mod-media-dallas-skyline-reunion-tower-led-truck']['url'] + "') center/cover no-repeat;"
-                "opacity:.55;transform:scale(1.05)}")))
+                "background:#06080F url('" + M['mod-media-dallas-skyline-reunion-tower-led-truck']['url'].replace('.webp', '-1024x576.webp') + "') center/cover no-repeat;"
+                "opacity:.55;transform:scale(1.05)}\n"
+                "@media(max-width:640px){selector::after{background-image:url('" + M['mod-media-dallas-skyline-reunion-tower-led-truck']['url'].replace('.webp', '-768x432.webp') + "')}}")))
 
 # ---- BRAND STRIP (marquee) -----------------------------------------
 logos = ['hp', 'choctaw', 'jh', 'academy', 'nfl', 'khaite', 'intuit', 'fiesta', 'cricket', 'big12', 'jd', 'wildplanet']
@@ -261,7 +270,7 @@ HOME.append(section("industries", [*sec_head("Who we help", "Built for brands th
        **custom_type('Inter', 600, 15, 1.65, pre='icon_typography'))], pt=0, title="Who we help"))
 
 # ---- REVIEWS -------------------------------------------------------
-G = {'g1c': ("#2EE6F0", "#7C5CFF"), 'g2c': ("#FF3D8B", "#FFC24B"), 'g3c': ("#FFC24B", "#2EE6F0"), 'g4c': ("#7C5CFF", "#FF3D8B")}
+G = {'g1c': ("#2EE6F0", "#7C5CFF"), 'g2c': ("#FF3D8B", "#FFC24B"), 'g3c': ("#FFC24B", "#2EE6F0"), 'g4c': ("#A08CFF", "#FF7AAE")}
 def avatar(ini, g, size, fs, border=None):
     a, b = G[g]
     s = dict(css_classes="mm-av", align="center", _element_width="initial", _element_custom_width=px(size),
@@ -328,7 +337,7 @@ def mk(key, t, b):
     return con([H(t, 'h3', 'card_h3', 'text'), H(b, 'p', None, '#C8D1E6', **custom_type('Inter', 400, 15, 1.65))],
         min_height=px(300), flex_justify_content="flex-end", padding=box(26), flex_gap=gap(8), overflow="hidden",
         border_border="solid", border_width=box(1), border_color=LINE, border_radius=box(20),
-        background_background="classic", background_image=img(key), background_position="center center", background_size="cover",
+        background_background="classic", background_image=img_w(key), background_position="center center", background_size="cover",
         background_color="#0A0F1E", background_overlay_background="gradient", background_overlay_color="#06080F00",
         background_overlay_color_stop=px(30, '%'), background_overlay_color_b="#06080FEB", background_overlay_color_b_stop=px(90, '%'),
         background_overlay_gradient_angle=px(180, 'deg'), background_overlay_opacity=px(1, ''))

@@ -662,7 +662,7 @@ GET_PRICING = [
               H("Get Campaign Pricing", 'h1', 'hero_h1', 'text', _element_width='initial', _element_custom_width=px(560)),
               H("Tell us about your campaign and we'll send a plan and an exact quote. Every campaign is priced to fit, so we quote rather than list prices.",
                 'p', None, '#C8D1E6', mt=24, **custom_type('Inter', 400, 19, 1.65), _element_width='initial', _element_custom_width=CU('52ch')),
-              H("What to include", 'h3', 'card_h3', 'text', mt=30, mb=10),
+              H("What to include", 'h2', 'card_h3', 'text', mt=30, mb=10),
               bullets(["The campaign length you have in mind: a day, a week or a month", "Your cities or areas, and your dates",
                        "Who you want to reach, and any events you're timing around", "Your ad message, if you have one ready"]),
               row([button("Call (469) 279-2511", "tel:+14692792511", 'ghost'), button("Text us", "sms:+14692792511", 'ghost')], g=14, wrap=True, margin=box(26, 0, 0, 0))]),
