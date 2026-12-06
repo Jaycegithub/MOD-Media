@@ -123,7 +123,7 @@ HOME = []
 hero_left = con([
     eyebrow("Based in Dallas–Fort Worth · Campaigns nationwide", mb=22),
     H('Mobile LED billboard truck advertising.<br><span class="mm-glow">Light up your brand.</span>', 'h1', 'hero_h1', 'text'),
-    H("High-impact out-of-home (OOH) campaigns on dedicated digital billboard trucks. We run daily, weekly and monthly campaigns for national brands, agencies and growing businesses, in Dallas–Fort Worth and wherever your audience is.",
+    H("High-impact digital out-of-home (DOOH) campaigns on dedicated digital billboard trucks. We run daily, weekly and monthly campaigns for national brands, agencies and growing businesses, in Dallas–Fort Worth, across Texas and wherever your audience is.",
       'p', None, '#C8D1E6', mt=24, **custom_type('Inter', 400, 19, 1.65), _element_width='initial', _element_custom_width=CU('60ch')),
     row([button("Request Campaign Pricing →", "#quote"), button("Call or Text (469) 279-2511", "tel:+14692792511", 'ghost')],
         g=14, wrap=True, margin=box(34, 0, 0, 0)),

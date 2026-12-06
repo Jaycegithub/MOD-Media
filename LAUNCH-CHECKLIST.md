@@ -27,7 +27,7 @@ DNS is at GoDaddy.
 12. Install SSL and turn on Force HTTPS.
 13. Run Elementor → Tools → Replace URL, from the staging address to `https://modmediadfw.com`. Also update the 3 Custom Code snippets (font preload, hero preload, accessibility).
 14. Untick "Discourage search engines". The Thank You page stays noindex.
-15. Add the 21 redirects from the Redirects tab in Rank Math → Redirections (301), and test each one.
+15. Add the 22 redirects from the Redirects tab (including the old analytics PDF) in Rank Math → Redirections (301), and test each one.
 16. Check that www and http both redirect (301) to `https://modmediadfw.com/`.
 17. Purge LiteSpeed Cache, and run Elementor → Regenerate CSS & Data.
 18. Submit `https://modmediadfw.com/sitemap_index.xml` in Search Console, and request indexing for the key pages.
@@ -41,7 +41,7 @@ DNS is at GoDaddy.
 24. Tell Jamie the site is live.
 
 ## After launch
-25. **Dec 15–21:** daily checks of Search Console, form emails, leads and links.
+25. **Dec 15–21:** daily checks of Search Console, form emails, leads and links. In Search Console → Pages, check that www.modmediadfw.com/ drops out and only https://modmediadfw.com/ stays indexed.
 26. **After the first leads:** star generate_lead, call_click and text_click as key events in GA4.
 27. **Dec 15–21:** rotate the WordPress application password used for the build.
 28. **After 30 days:** delete the old site, keeping the downloaded backup.

@@ -140,6 +140,7 @@ DAILY = dict(
           ("What kind of ad can I show?", f"Static images, animation or video. The screens are {SCREENS}. Send us your artwork, or send your message and we'll format it for the LED screens."),
           ("Can I show more than one ad in a day?", "Yes. You can rotate several ads or switch versions during the day, for example a teaser in the morning and your main offer at the busiest time."),
           ("Is there a minimum booking?", "No. You can book a single day. If you'd like more exposure, adding days lowers the price per day."),
+          ("Can I use the truck at a trade show or convention?", "Yes. A trade show, expo or convention is one of the best uses of a one-day campaign. The truck can drive the streets around the venue as visitors arrive, or park nearby with the organizer's or property owner's permission, and point people to your booth."),
           ("How do I know my campaign ran?", "You'll get campaign photos of your ad on the road. On request, we can also provide a report with impressions, impressions by hour and a GPS map of where the truck drove.")],
     related=["weekly", "monthly", "dallas"])
 
@@ -251,7 +252,7 @@ DALLAS = dict(
 HUB = [
     (lambda h: (h["elements"][0]["elements"].insert(0, crumbs()), h)[1])(hero(
         "Mobile LED billboard trucks · DFW, Texas &amp; nationwide", "Mobile Billboard Truck Campaigns",
-        "Book a dedicated LED billboard truck by the day, week or month. Every campaign shows only your ads, with a plan for where and when the truck drives.",
+        "Rent a dedicated LED billboard truck by the day, week or month. Every campaign shows only your ads, with a plan for where and when the truck drives.",
         'mod-media-led-billboard-truck-fleet')),
     fresh(STRIP),
     section("types", [*sec_head("Campaign types", "Choose how long your brand stays on the road",
@@ -377,17 +378,17 @@ ARLINGTON = dict(
 
 OUT_FAQ_MIN = ("Is there a minimum campaign length outside Dallas–Fort Worth?", "No. There's no minimum campaign length. More days and more trucks lower the price per day, and travel fees can apply depending on distance.")
 def price_faq(city):
-    return (f"How much does a mobile billboard cost in {city}?", f"We don't list prices because every campaign is quoted to fit. The cost depends on the campaign length, the dates, how many trucks you need and, outside Dallas–Fort Worth, the travel distance. More days and more trucks lower the price per day. {QUOTE_LINK} and we'll send exact pricing.")
+    return (f"How much does mobile billboard advertising cost in {city}?", f"We don't list prices because every campaign is quoted to fit. The cost depends on the campaign length, the dates, how many trucks you need and, outside Dallas–Fort Worth, the travel distance. More days and more trucks lower the price per day. {QUOTE_LINK} and we'll send exact pricing.")
 SCREEN_FAQ = ("What size are the screens?", f"The screens are {SCREENS}. You can show static images, animation or video, and change your ad during the campaign.")
 GLANCE_OUT = lambda areas, events, drive: [("Served from:", f"MOD Media's base in Dallas–Fort Worth ({drive})"), ("Campaigns:", "daily, weekly and monthly"),
                                            ("Busiest areas:", areas), ("Big events:", events), ("Booking:", "no minimum length; travel fees can apply depending on distance")]
 
 FRISCO = dict(
-    name="Frisco & Plano", eb="Mobile billboards · Frisco &amp; Plano, TX", h1="Mobile Billboards in Frisco and Plano",
+    name="Frisco & Plano", eb="Mobile billboards · Frisco &amp; Plano, TX", h1="Frisco and Plano Billboard Advertising on LED Trucks",
     hero_img='mod-media-frisco-legacy-aerial', why_img='mod-media-led-truck-dallas-skyline-sunset',
-    intro="Reach one of the fastest-moving parts of Dallas–Fort Worth with a dedicated LED billboard truck. From Legacy West and The Star to Stonebriar and Toyota Stadium, MOD Media plans where and when your truck drives in Frisco and Plano.",
-    why_h2="Why mobile billboards work in Frisco and Plano",
-    why=["Frisco and Plano combine corporate campuses, busy shopping districts, new neighborhoods and major sports venues in one corridor along the Dallas North Tollway and SH 121. Professionals fill Legacy West at lunch, families shop at Stonebriar and The Shops at Legacy on weekends, and fans head to The Star, Toyota Stadium and Riders Field on game days. A mobile billboard truck can reach each of those audiences in a single campaign.",
+    intro="Billboard advertising in Frisco and Plano that goes where your customers are. A dedicated LED billboard truck takes your ad through one of the fastest-moving parts of Dallas–Fort Worth. From Legacy West and The Star to Stonebriar and Toyota Stadium, MOD Media plans where and when your truck drives in Frisco and Plano.",
+    why_h2="Why mobile billboards work for outdoor advertising in Frisco and Plano",
+    why=["Frisco and Plano combine corporate campuses, busy shopping districts, new neighborhoods and major sports venues in one corridor along the Dallas North Tollway and SH 121. Professionals fill Legacy West at lunch, families shop at Stonebriar and The Shops at Legacy on weekends, and fans head to The Star, Toyota Stadium and Riders Field on game days. A fixed billboard reaches whoever passes one spot; a mobile billboard truck can reach each of those audiences in a single campaign.",
          "The area keeps growing, with new homes, offices, restaurants and stores opening all the time, which is exactly when a business needs to get noticed. A truck that drives the neighborhoods and shopping districts around a new location tells people you've arrived, in a way a static sign down the road never could. Weekends, evenings and event days are when Collin County is busiest, and we plan your truck's hours around them.",
          "Frisco and Plano businesses can book a <a href='/campaigns/daily/'>daily campaign</a> for an opening or event, a <a href='/campaigns/weekly/'>weekly campaign</a> for a promotion, or a <a href='/campaigns/monthly/'>monthly campaign</a> for long-term awareness. Both cities are part of our Dallas–Fort Worth home market, and one campaign can combine them with <a href='/mobile-billboards-dallas/'>Dallas</a> or McKinney and Allen."],
     glance=[("Served from:", "MOD Media's base in Rockwall, Dallas–Fort Worth"), ("Campaigns:", "daily, weekly and monthly"),
@@ -416,6 +417,7 @@ FRISCO = dict(
           ("Can the truck run around Legacy West?", "Yes. We can plan the truck's time on the streets around Legacy West and the nearby corporate campuses, for example at lunchtime and in the evening. Parking on private property needs the owner's permission."),
           ("Can I advertise on game days at Toyota Stadium or The Star?", "Yes. We plan the truck around the event schedule, so it's on the streets near the venue in the hours before and after the game, when fans are arriving and leaving."),
           ("Can I target new neighborhoods?", "Yes. Home builders, apartment communities and new businesses often target specific neighborhoods. Tell us the areas and we'll plan where and when the truck drives."),
+          ("How is a mobile billboard different from a fixed billboard in Frisco?", "A fixed billboard stays in one place and reaches whoever passes that spot. A mobile billboard truck goes to your audience: Legacy West at lunch, Stonebriar on the weekend, Toyota Stadium on game day. It shows only your ads, and you choose the dates, so it suits launches, openings and events as well as ongoing outdoor advertising."),
           ("Is Frisco part of your home market?", "Yes. Frisco and Plano are part of Dallas–Fort Worth, our home market. MOD Media is based in Rockwall, east of Dallas."),
           SCREEN_FAQ,
           ("Can I run one campaign across Frisco, Plano and Dallas?", "Yes. One truck can split its time between several cities, or we can run trucks in each on the same dates. See <a href='/campaigns/multi-city-agency/'>multi-city campaigns</a>.")])
@@ -459,9 +461,9 @@ ROCKWALL = dict(
           ("Can a local campaign include Dallas too?", "Yes. One campaign can cover Rockwall County and add <a href='/mobile-billboards-dallas/'>Dallas</a> or other DFW cities on chosen days.")])
 
 HOUSTON = dict(
-    name="Houston", eb="Billboard truck · Houston, TX", h1="Mobile Billboard Truck Advertising in Houston",
+    name="Houston", eb="Billboard truck · Houston, TX", h1="Billboard Truck Advertising and Rental in Houston",
     hero_img='mod-media-jackson-hewitt-led-truck-sunset', why_img='mod-media-led-truck-night-campaign-texas',
-    intro="Bring a dedicated LED billboard truck to Houston. From the Galleria and Downtown to NRG Park and Daikin Park, MOD Media plans where and when your truck drives, and handles the trip from Dallas–Fort Worth for you.",
+    intro="Rent a dedicated LED billboard truck for your Houston campaign: mobile billboard advertising that moves with your audience. From the Galleria and Downtown to NRG Park and Daikin Park, MOD Media plans where and when your truck drives, and handles the trip from Dallas–Fort Worth for you.",
     why_h2="Why mobile billboards work in Houston",
     why=["Houston is huge and spread out, with several business centers rather than one: Downtown, Uptown and the Galleria, the Energy Corridor, the Texas Medical Center and more. Each has its own audience and its own busy hours. A mobile billboard truck can move between them in a single campaign, reaching office workers, shoppers, conference visitors and fans that one fixed billboard would never cover.",
          "Houston also has one of the busiest event calendars in Texas. The Houston Livestock Show and Rodeo fills NRG Park every spring, the Texans, Astros and Rockets play at three different venues, and the George R. Brown Convention Center hosts conferences all year. We time your campaign around the dates and districts that matter to your audience.",
@@ -529,9 +531,9 @@ AUSTIN = dict(
           ("Can I run Austin together with Dallas, Houston or San Antonio?", "Yes. We can move a truck between cities or run trucks in several cities at once. See <a href='/campaigns/multi-city-agency/'>multi-city campaigns</a>.")])
 
 SANANTONIO = dict(
-    name="San Antonio", eb="Mobile billboards · San Antonio, TX", h1="Mobile Billboard Advertising in San Antonio",
+    name="San Antonio", eb="Mobile billboards · San Antonio, TX", h1="San Antonio Billboard Advertising on LED Trucks",
     hero_img='mod-media-led-truck-night-campaign-texas', why_img='mod-media-jackson-hewitt-led-truck-sunset',
-    intro="Reach San Antonio's crowds with a dedicated LED billboard truck. Around the River Walk, the Pearl, the Alamodome and Spurs game nights, MOD Media plans where and when your truck drives, and brings it from Dallas–Fort Worth.",
+    intro="Billboard advertising in San Antonio, on a dedicated LED billboard truck that goes to the crowds. Around the River Walk, the Pearl, the Alamodome and Spurs game nights, MOD Media plans where and when your truck drives, and brings it from Dallas–Fort Worth.",
     why_h2="Why mobile billboards work in San Antonio",
     why=["San Antonio draws millions of visitors a year, and most of them pass through a compact Downtown: the River Walk, the Alamo, the Henry B. González Convention Center and the Alamodome. Locals fill the Pearl, the shopping districts of the north side and the city's sports venues. A mobile billboard truck can reach visitors and locals in a single campaign.",
          "The city's calendar gives campaigns clear dates to aim for. Fiesta San Antonio fills April with parades and events, the San Antonio Stock Show &amp; Rodeo runs in February, the Spurs play through the winter, and the Alamodome hosts bowl games, concerts and conventions. We time your truck around the events and districts your audience uses.",
@@ -706,6 +708,7 @@ THANK_YOU = [
 FAQ_GROUPS = [
     ("cost", "Cost and booking", [
         ("How much does it cost to rent a mobile billboard truck in Dallas?", "We don't list prices because every campaign is quoted to fit. The price depends on the campaign length, the dates, how many trucks you need and, outside Dallas–Fort Worth, the travel distance. <a href='/get-pricing/'>Request a quote</a> and we'll send exact pricing."),
+        ("Can I rent a billboard truck?", "Yes. You can rent a dedicated LED billboard truck by the <a href='/campaigns/daily/'>day</a>, <a href='/campaigns/weekly/'>week</a> or <a href='/campaigns/monthly/'>month</a>. The rental includes the truck, a driver, 8 hours of activation per day and a plan for where and when the truck drives. The truck shows only your ads."),
         ("Is a longer campaign cheaper per day?", "Yes. More days lower the price per day, so a <a href='/campaigns/weekly/'>weekly</a> or <a href='/campaigns/monthly/'>monthly</a> campaign costs less per day than booking single days. More trucks lower it too."),
         ("Is there a minimum campaign length?", "No. You can book a single day, in Dallas–Fort Worth or anywhere else we travel."),
         ("How far ahead should I book?", "As early as you can, especially for game days, holidays, festivals and big conventions, when trucks are in demand. For short-notice campaigns, call or text (469) 279-2511 and we'll check availability.")]),
@@ -843,8 +846,8 @@ TERMS = [
 
 PAGES = {
     "campaigns": dict(title="Campaigns", slug="campaigns", parent=None, data=HUB,
-                      seo=("Mobile Billboard Truck Campaigns: Daily, Weekly, Monthly | MOD Media",
-                           "Book a dedicated LED billboard truck by the day, week or month in Dallas–Fort Worth, Texas and nationwide. Your ads only, planned around your audience.",
+                      seo=("Mobile Billboard Truck Rental: Daily, Weekly, Monthly | MOD Media",
+                           "Rent a dedicated LED billboard truck by the day, week or month in Dallas–Fort Worth, Texas and nationwide. Your ads only, planned around your audience.",
                            "mobile billboard truck")),
     "daily": dict(title="Daily Campaigns", slug="daily", parent="campaigns", data=campaign(DAILY),
                   seo=("LED Billboard Truck Rental for a Day | MOD Media",
@@ -875,25 +878,25 @@ PAGES = {
                            "LED billboard trucks for game days in Arlington: AT&T Stadium, Globe Life Field and Texas Live!. Daily, weekly or monthly campaigns.",
                            "LED truck advertising Arlington")),
     "frisco": dict(title="Mobile Billboards Frisco & Plano", slug="mobile-billboards-frisco-plano", parent=None, data=city(FRISCO),
-                   seo=("Mobile Billboard Advertising Frisco & Plano | MOD Media",
-                        "LED billboard trucks in Frisco and Plano: Legacy West, The Star, Stonebriar and Toyota Stadium. Daily, weekly or monthly campaigns.",
-                        "mobile billboard Frisco")),
+                   seo=("Frisco & Plano Billboard Advertising on LED Trucks | MOD Media",
+                        "Billboard advertising in Frisco and Plano on a dedicated LED truck: Legacy West, The Star, Stonebriar and Toyota Stadium. Daily, weekly or monthly campaigns.",
+                        "billboard advertising Frisco")),
     "rockwall": dict(title="Mobile Billboards Rockwall & Rowlett", slug="mobile-billboards-rockwall-rowlett", parent=None, data=city(ROCKWALL),
-                     seo=("Mobile Billboard Advertising Rockwall, TX | MOD Media",
+                     seo=("Billboard Advertising Rockwall, Rowlett & Royse City | MOD Media",
                           "Mobile billboard trucks based in Rockwall, TX. Local LED truck campaigns in Rockwall, Rowlett, Royse City, Fate and Heath.",
                           "mobile billboard Rockwall TX")),
     "houston": dict(title="Mobile Billboards Houston", slug="mobile-billboards-houston", parent=None, data=city(HOUSTON),
-                    seo=("Mobile Billboard Truck Houston, TX | MOD Media",
-                         "Mobile billboard truck advertising in Houston: the Galleria, Downtown, the Energy Corridor, NRG Park and Daikin Park. No minimum length.",
-                         "mobile billboard truck Houston")),
+                    seo=("Houston Billboard Truck Rental & Advertising | MOD Media",
+                         "Rent a mobile LED billboard truck in Houston: the Galleria, Downtown, the Energy Corridor, NRG Park and Daikin Park. No minimum length.",
+                         "billboard truck rental Houston")),
     "austin": dict(title="Mobile Billboards Austin", slug="mobile-billboards-austin", parent=None, data=city(AUSTIN),
                    seo=("Mobile Billboard Advertising Austin, TX | MOD Media",
                         "LED billboard trucks in Austin for SXSW, ACL, the F1 weekend and UT game days. Daily, weekly or monthly campaigns.",
                         "mobile billboard Austin")),
     "sanantonio": dict(title="Mobile Billboards San Antonio", slug="mobile-billboards-san-antonio", parent=None, data=city(SANANTONIO),
-                       seo=("Mobile Billboard Advertising San Antonio | MOD Media",
-                            "LED billboard trucks in San Antonio: the River Walk, the Pearl, the Alamodome and Spurs game nights. No minimum length.",
-                            "mobile billboard San Antonio")),
+                       seo=("San Antonio Billboard Advertising on LED Trucks | MOD Media",
+                            "Billboard advertising in San Antonio on LED trucks: the River Walk, the Pearl, the Alamodome and Spurs game nights. No minimum length.",
+                            "billboard advertising San Antonio")),
     "ourwork": dict(title="Our Work", slug="our-work", parent=None, data=OUR_WORK,
                     seo=("LED Truck Advertising Examples | MOD Media",
                          "Real MOD Media LED truck campaigns: KHAITE in New York, game nights in Arlington, Jackson Hewitt and more. See our mobile billboard work.",
