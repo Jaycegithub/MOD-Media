@@ -50,3 +50,15 @@ Instructions from Jamie Kempf (MOD Media). Every page, template, email and sprea
 ## 5. Brands and competitor
 - **Brands to feature:** HP, Choctaw Casinos, Jackson Hewitt Tax Service, Academy Sports + Outdoors, NFL, KHAITE, Intuit, Fiesta Food Marts, Cricket Wireless, Big 12 Conference, JD Sports, Wild Planet.
 - **Competitor:** LuxMedia (theluxtruck.com) is the biggest competitor in DFW. Jamie is fine with copying its keywords and approach.
+
+## 6. Quote email setup (Dec 6, 2026)
+- **What happens to a quote request:**
+  - Every quote form sends it to **info@modmediaads.com**, with a BCC to Jayce.
+  - It comes from **website@modmediadfw.com**, and its Reply-To is the visitor's email.
+  - It's also saved in WordPress (Elementor → Submissions).
+- **How it's sent:** the **FluentSMTP** plugin sends through **Brevo** (smtp-relay.brevo.com:587). The Brevo account is Jayce's (toijayce@gmail.com).
+- **Domain authentication:** modmediadfw.com is verified in Brevo (`brevo-code` TXT, `brevo1`/`brevo2` DKIM CNAMEs). Keep the single `_dmarc` record (`p=reject`): never add a second one.
+- **Tested Dec 6:** delivered in 3 seconds, with SPF, DKIM and DMARC all PASS.
+- **If emails stop:**
+  - check WordPress → Settings → FluentSMTP → Email Logs, and the Brevo SMTP key
+  - leads are never lost: they're always saved in Elementor → Submissions
