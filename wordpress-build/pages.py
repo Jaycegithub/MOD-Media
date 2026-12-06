@@ -762,7 +762,7 @@ def simple_hero(eb, h1, intro):
 def prose(html):
     return section("content", [Wd("text-editor", editor=html, text_color="#C8D1E6", css_classes="mm-prose mm-legal",
                                   **custom_type('Inter', 400, 17, 1.75), _element_width="initial", _element_custom_width=px(780))],
-                   pt=20, title="Content")
+                   pt=64, title="Content")
 
 BLOG = [
     simple_hero("MOD Media blog", "MOD Media Blog: Mobile Billboard Advertising Tips",
@@ -775,7 +775,7 @@ BLOG = [
                          _title="Blog posts"),
                       Wd("text-editor", editor="<p><strong>New articles are on the way.</strong> Our first guides, on what changes the price of a mobile billboard campaign and how to plan an LED truck campaign for an event, are coming soon. In the meantime, the <a href='/faq/'>FAQ</a> answers the most common questions.</p>",
                          css_classes="mm-empty", text_color="#C8D1E6", **custom_type('Inter', 400, 18, 1.6), _title="Shown until the first post is published")],
-                     pt=20, title="Posts"),
+                     pt=64, title="Posts"),
     section("start-here", [*sec_head("Start here", "Popular guides on the site"),
         grid([link_card("Questions", "Mobile billboard FAQ", "Cost, screens, hours, your ad, permits and reports, answered.", "/faq/", "Read the FAQ →"),
               link_card("Campaign types", "Daily, weekly or monthly?", "How each campaign length works and who it suits.", "/campaigns/", "Compare campaigns →"),
