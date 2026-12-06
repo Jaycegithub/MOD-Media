@@ -274,6 +274,9 @@ body.mm-menu-open{overflow:hidden}
 /* accessibility: links inside text are underlined, comparison table row headers */
 .elementor-tab-content a,.mm-prose a,.mm-legal a,.mm-empty a,.mm-fnote a,.elementor-widget-text-editor p a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .mm-table tbody th{font:700 15px/1.6 Inter,system-ui,sans-serif;color:#EEF2FB;width:22%}.mm-table thead td{background:#111830}.mm-table tbody tr:last-child th{border-bottom:0}
+/* gallery tiles: photo fills the whole tile (Elementor image CSS loads later when CSS is embedded) */
+.elementor .mm-gfig figure,.elementor .mm-gfig a,.elementor .mm-gfig .elementor-widget-container{display:block!important;width:100%!important;height:100%}
+.elementor .mm-gfig img{display:block!important;width:100%!important}
 /* end hero */
 .mm-crumbs .rank-math-breadcrumb p{margin:0;font:500 13px/1.4 Inter,system-ui,sans-serif;color:#9AA6C2}
 .mm-crumbs .rank-math-breadcrumb a{color:#9AA6C2;text-decoration:none}
