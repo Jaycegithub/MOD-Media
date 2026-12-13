@@ -45,6 +45,7 @@ Instructions from Jamie Kempf (MOD Media). Every page, template, email and sprea
 - **Reply time:** Jamie replies to quote requests within the day.
 - **Sound:** the trucks can play sound with the ads.
 - **Social media:** Facebook (facebook.com/profile.php?id=100088542497714) and Instagram (@modmediaadsllc).
+- **Rentals (Dec 13):** a driver is always included. Jamie is OK with the words "rent" and "rental" on the site, for SEO.
 - **Approved (Dec 3):** the page list, the Dec 14 launch date, and the permit and stadium answers on the Dallas, Fort Worth and Arlington pages.
 
 ## 5. Brands and competitor
