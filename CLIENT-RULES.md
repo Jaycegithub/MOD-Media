@@ -60,6 +60,7 @@ Instructions from Jamie Kempf (MOD Media). Every page, template, email and sprea
 - **How it's sent:** the **FluentSMTP** plugin sends through **Brevo** (smtp-relay.brevo.com:587). The Brevo account is Jayce's (toijayce@gmail.com).
 - **Domain authentication:** modmediadfw.com is verified in Brevo (`brevo-code` TXT, `brevo1`/`brevo2` DKIM CNAMEs). Keep the single `_dmarc` record (`p=reject`): never add a second one.
 - **Tested Dec 6:** delivered in 3 seconds, with SPF, DKIM and DMARC all PASS.
+- **Spam protection (Dec 14):** every quote form (19 pages and the 2 page templates) has a hidden honeypot field (`mm_hp`). Bots that fill it in are rejected, nothing is saved and no email is sent. If spam still gets through, the next step is reCAPTCHA v3 in Elementor → Settings → Integrations, which needs free keys from Google.
 - **If emails stop:**
   - check WordPress → Settings → FluentSMTP → Email Logs, and the Brevo SMTP key
   - leads are never lost: they're always saved in Elementor → Submissions

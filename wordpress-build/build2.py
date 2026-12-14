@@ -398,6 +398,7 @@ fields = [
     F("email", "email", "Email", "you@business.com", "true", "50"),
     F("message", "text", "Your ad message (optional)", "What should your ad say?"),
     F("privacy", "html", "", field_html='<p class="mm-fnote">We only use your details to reply to your request. See our <a href="/privacy-policy/">Privacy Policy</a>.</p>'),
+    F("mm_hp", "honeypot", "Leave this field empty"),  # anti-spam, added on the live site Dec 14
 ]
 form = Wd("form", form_name="Campaign Pricing Request", form_fields=fields, css_classes="mm-qform",
           show_labels="true", input_size="md", mark_required="", button_text="Request pricing", button_size="md",
