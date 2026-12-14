@@ -59,3 +59,7 @@ DNS is at GoDaddy.
     1. The live domain is served straight from the origin, while staging went through Hostinger's CDN (`free.cdn.hstgr.net`).
     2. Images on the homepage have no `loading="lazy"`, so all 34 load at once.
   - Confirm with pagespeed.web.dev before changing anything.
+- **Social sharing (Dec 14):**
+  - Share image: `wordpress-build/og/mod-media-og-dallas-led-billboard-truck.jpg`, 1200×630, media ID 165. It's cropped from the clean Dallas skyline photo (no MOD web address or phone).
+  - It's set as the Rank Math Facebook/Open Graph image on all 22 pages, and X (Twitter) uses the same image. Blog posts use their featured image.
+  - The homepage has its own social title and description.
