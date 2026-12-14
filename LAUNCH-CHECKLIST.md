@@ -48,3 +48,14 @@ DNS is at GoDaddy.
 
 ## Rollback
 29. If needed: connect modmediadfw.com back to the old site in Hostinger, and restore the old IP in GoDaddy if it changed. The old site is untouched.
+
+## Launch-day notes (Dec 14)
+- **Google visibility:** "Discourage search engines" unticked and LiteSpeed purged. All 21 public pages are `index, follow`; Thank You stays `noindex, follow`.
+- **Fonts:** Elementor's local Google Fonts CSS files (`uploads/elementor/google-fonts/css/`) still pointed to the staging address, so the heading font failed to load. Clearing the Elementor cache did not regenerate them. Fixed by adding the same `@font-face` rules with live paths to Custom Code snippet 154 ("Speed: preload fonts"), inside `<style id="mm-font-fix">`. The rules are saved in `wordpress-build/font-fix.css`. Verified: headings render in Plus Jakarta Sans and body text in Inter, with no console errors.
+- **Lab scores on the live domain:**
+  - Accessibility, Best Practices, SEO and Agentic Browsing: 100 on all pages tested.
+  - Performance on desktop: 94–97.
+  - Performance on mobile: 82–91, lower than on staging. Two likely causes:
+    1. The live domain is served straight from the origin, while staging went through Hostinger's CDN (`free.cdn.hstgr.net`).
+    2. Images on the homepage have no `loading="lazy"`, so all 34 load at once.
+  - Confirm with pagespeed.web.dev before changing anything.
