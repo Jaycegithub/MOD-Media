@@ -87,7 +87,7 @@ about = card([
             H("MOD Media runs mobile LED billboard truck campaigns from Rockwall, Texas, across Dallas–Fort Worth, Texas and nationwide. "
               "Every campaign includes the truck and a professional driver.", 'p', None, MUTED, mt=6, **custom_type(SANS, 400, 15, 1.6)),
             H('<a href="/about/">More about us →</a>', 'div', None, CYAN, mt=10, **custom_type(SANS, 700, 14, 1.4)),
-        ], _element_width="initial", flex_grow=1, _flex_size="grow"),
+        ], css_classes="mm-pabout-text", _title="About text"),
     ], g=18, align="flex-start"),
 ], margin=box(36, 0, 0, 0), _title="About MOD Media")
 
@@ -164,7 +164,11 @@ selector .mm-prose h2{scroll-margin-top:110px}
 selector .mm-prose table{width:100%;border-collapse:collapse;margin:8px 0 24px;font-size:15px}
 selector .mm-prose th,selector .mm-prose td{border:1px solid rgba(255,255,255,.12);padding:10px 12px;text-align:left;vertical-align:top}
 selector .mm-prose th{background:#0F1529;color:#EEF2FB}
-selector .mm-pabout-logo img{border-radius:12px}
+selector .mm-pabout-logo{width:52px!important;flex:0 0 52px}
+selector .mm-pabout-text{flex:1 1 0;min-width:0}
+selector .mm-pabout-logo img{width:52px!important;height:auto;border-radius:12px}
+selector .mm-pnav .post-navigation__prev--title,selector .mm-pnav .post-navigation__next--title{color:#EEF2FB}
+selector .mm-pnav a:hover .post-navigation__prev--title,selector .mm-pnav a:hover .post-navigation__next--title{color:#2EE6F0}
 selector .mm-pquote .elementor-button{white-space:nowrap;padding-left:12px;padding-right:12px}
 selector .mm-pquote .mm-ghost .elementor-button{font-size:14px}"""
 
@@ -186,7 +190,7 @@ RELATED = con([
 ], content_width="boxed", _title="Keep reading (shows once other posts are published)", css_classes="mm-related",
    padding=box(90, 20, 90, 20), padding_mobile=box(64, 20, 64, 20),
    background_background="classic", background_color="#0B1020", border_border="solid", border_width=box(1, 0, 0, 0), border_color=LINE,
-   custom_css="selector:not(:has(.elementor-post)){display:none}")
+   custom_css="selector:not(:has(.elementor-post)){display:none}\nselector .elementor-post__title,selector .elementor-post__title a{font:800 21px/1.3 'Plus Jakarta Sans',Inter,system-ui,sans-serif!important;letter-spacing:-.01em}\nselector .elementor-post__text{padding-top:6px}")
 
 # ---------- 4. Call to action ----------
 CTA = con([
