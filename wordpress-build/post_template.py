@@ -41,7 +41,7 @@ small = custom_type(SANS, 500, 14, 1.4)
 crumbs = row([
     H('<a href="/">Home</a>', 'div', None, MUTED, **small), H('/', 'div', None, "#5B6787", **small),
     H('<a href="/blog/">Blog</a>', 'div', None, MUTED, **small), H('/', 'div', None, "#5B6787", **small),
-    Wd("post-info", view="inline", icon_list=[{"_id": nid(), "type": "terms", "taxonomy": "category", "link": "yes",
+    Wd("post-info", view="inline", icon_list=[{"_id": nid(), "type": "terms", "taxonomy": "category", "link": "",
                                                "selected_icon": {"value": "", "library": ""}}],
        text_color=CYAN, **custom_type(SANS, 600, 14, 1.4, pre='icon_typography')),
 ], g=10, wrap=True, margin=box(0, 0, 26, 0), css_classes="mm-crumbs")
@@ -55,9 +55,9 @@ HEADER = con([
     Wd("theme-post-excerpt", text_color=BODY, __dynamic__={"excerpt": '[elementor-tag id="mmex003" name="post-excerpt" settings="%7B%7D"]'},
        _margin=box(20, 0, 0, 0), _element_width="initial", _element_custom_width=px(760), **custom_type(SANS, 400, 19, 1.6)),
     Wd("post-info", view="inline", icon_list=[
-        {"_id": nid(), "type": "custom", "custom_text": "By MOD Media", "selected_icon": {"value": "far fa-user", "library": "fa-regular"}},
-        {"_id": nid(), "type": "date", "selected_icon": {"value": "far fa-calendar", "library": "fa-regular"}},
-        {"_id": nid(), "type": "custom", "custom_text": "Reading time", "selected_icon": {"value": "far fa-clock", "library": "fa-regular"}}],
+        {"_id": nid(), "type": "custom", "custom_text": "By MOD Media", "show_icon": "custom", "selected_icon": {"value": "far fa-user", "library": "fa-regular"}},
+        {"_id": nid(), "type": "date", "link": "", "show_icon": "custom", "selected_icon": {"value": "far fa-calendar", "library": "fa-regular"}},
+        {"_id": nid(), "type": "custom", "custom_text": "Reading time", "show_icon": "custom", "selected_icon": {"value": "far fa-clock", "library": "fa-regular"}}],
        icon_color=CYAN, text_color=MUTED, space_between=px(26), _margin=box(28, 0, 0, 0), css_classes="mm-pmeta mm-readtime",
        **custom_type(SANS, 500, 14, 1.6, pre='icon_typography')),
 ], content_width="boxed", boxed_width=px(1320), _title="Post header", css_classes="mm-hero",
@@ -108,10 +108,10 @@ MAIN = con([
 about_article = card([
     dot_label("About this article"),
     Wd("post-info", view="traditional", icon_list=[
-        {"_id": nid(), "type": "custom", "custom_text": "Reading time", "selected_icon": {"value": "far fa-clock", "library": "fa-regular"}},
-        {"_id": nid(), "type": "date", "text_prefix": "Published ", "selected_icon": {"value": "far fa-calendar", "library": "fa-regular"}},
-        {"_id": nid(), "type": "terms", "taxonomy": "category", "text_prefix": "Topic: ", "link": "yes",
-         "selected_icon": {"value": "far fa-folder-open", "library": "fa-regular"}}],
+        {"_id": nid(), "type": "custom", "custom_text": "Reading time", "show_icon": "custom", "selected_icon": {"value": "far fa-clock", "library": "fa-regular"}},
+        {"_id": nid(), "type": "date", "link": "", "text_prefix": "Published ", "show_icon": "custom", "selected_icon": {"value": "far fa-calendar", "library": "fa-regular"}},
+        {"_id": nid(), "type": "terms", "taxonomy": "category", "text_prefix": "Topic: ", "link": "",
+         "show_icon": "custom", "selected_icon": {"value": "far fa-folder-open", "library": "fa-regular"}}],
        icon_color=CYAN, text_color=BODY, space_between=px(12), css_classes="mm-readtime mm-pfacts",
        **custom_type(SANS, 500, 14, 1.5, pre='icon_typography')),
     con([], margin=box(20, 0, 20, 0), border_border="solid", border_width=box(1, 0, 0, 0), border_color=LINE, _title="Divider"),
@@ -144,10 +144,11 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',rt)
 </script>""")
 
 CSS = """selector .mm-pmain,selector .mm-pside,selector .mm-pleft{min-width:0}
-selector .mm-psticky{position:sticky;top:104px}
+selector .mm-psticky{position:sticky;top:116px}
+body.admin-bar selector .mm-psticky{top:148px}
 selector .mm-pfeat img{width:100%!important;height:auto!important;aspect-ratio:16/9;object-fit:cover;border-radius:18px;border:1px solid rgba(255,255,255,.09);display:block}
 selector .mm-ptoc .elementor-toc__header{padding:0 0 14px!important;border:0!important}
-selector .mm-ptoc .elementor-toc__body{padding:0!important;max-height:calc(100vh - 180px);overflow:auto}
+selector .mm-ptoc .elementor-toc__body{padding:0!important;max-height:calc(100vh - 220px);overflow:auto;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.18) transparent}
 selector .mm-ptoc .elementor-toc__list-wrapper{margin:0;padding:0;border-left:1px solid rgba(255,255,255,.12)}
 selector .mm-ptoc .elementor-toc__list-item{margin:0}
 selector .mm-ptoc .elementor-toc__list-item-text-wrapper{padding:7px 0 7px 14px;margin-left:-1px;border-left:2px solid transparent}
@@ -163,7 +164,9 @@ selector .mm-prose h2{scroll-margin-top:110px}
 selector .mm-prose table{width:100%;border-collapse:collapse;margin:8px 0 24px;font-size:15px}
 selector .mm-prose th,selector .mm-prose td{border:1px solid rgba(255,255,255,.12);padding:10px 12px;text-align:left;vertical-align:top}
 selector .mm-prose th{background:#0F1529;color:#EEF2FB}
-selector .mm-pabout-logo img{border-radius:12px}"""
+selector .mm-pabout-logo img{border-radius:12px}
+selector .mm-pquote .elementor-button{white-space:nowrap;padding-left:12px;padding-right:12px}
+selector .mm-pquote .mm-ghost .elementor-button{font-size:14px}"""
 
 BODY_SEC = con([
     grid([LEFT, MAIN, RIGHT], "210px minmax(0,1fr) 300px", "1fr", "1fr", g=48, _title="3 columns"),
