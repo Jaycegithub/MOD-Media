@@ -424,6 +424,7 @@ FRISCO = dict(
 
 ROCKWALL = dict(
     name="Rockwall & Rowlett", eb="Mobile billboards · Rockwall &amp; Rowlett, TX", h1="Mobile Billboard Advertising in Rockwall and Rowlett",
+    video=('mod-media-led-truck-the-den-poker-rowlett', 'A Rowlett business on the road', 'The Den Poker Lounge in Rowlett ran its ads on a dedicated MOD Media truck: both side screens and the back screen, all showing The Den.', 'The Den Poker Lounge ads on a MOD Media LED truck in Rowlett, Texas'),
     hero_img='mod-media-buckley-apartments-led-truck', why_img='mod-media-atlas-led-truck-night',
     intro="Rockwall is home. MOD Media is based at 181 County Line Road, so local businesses in Rockwall, Rowlett, Royse City and the rest of Rockwall County get a dedicated LED billboard truck that's already right around the corner.",
     why_h2="Why mobile billboards work in Rockwall and Rowlett",
@@ -581,7 +582,7 @@ def wfig(key, cap):
 WORK = [("mod-media-khaite-led-truck-new-york", "KHAITE · New York City"), ("mod-media-led-truck-game-night-arlington", "Game night · Arlington"),
         ("mod-media-jackson-hewitt-led-truck-sunset", "Jackson Hewitt"), ("mod-media-khaite-led-billboard-truck-campaign", "KHAITE campaign"),
         ("mod-media-grimaldis-led-truck-game-day", "Grimaldi's · Game day"), ("mod-media-led-truck-dallas-skyline-sunset", "Dallas at sunset"),
-        ("mod-media-buckley-apartments-led-truck", "The Buckley"), ("mod-media-khaite-led-screen-closeup", "KHAITE · On the LED screen"),
+        ("mod-media-buckley-apartments-led-truck", "The Buckley"), ("mod-media-led-truck-the-den-poker-rowlett-still", "The Den Poker Lounge · Rowlett"), ("mod-media-khaite-led-screen-closeup", "KHAITE · On the LED screen"),
         ("mod-media-atlas-led-truck-night", "Night campaign"), ("mod-media-dallas-skyline-reunion-tower-led-truck", "Reunion Tower · Dallas"),
         ("mod-media-frisco-legacy-aerial", "Frisco"), ("mod-media-led-truck-night-campaign-texas", "Night campaign · Texas"),
         ("mod-media-led-truck-american-airlines-center-dallas", "American Airlines Center · Dallas"), ("mod-media-breckyn-apartments-led-truck", "Breckyn apartments"),
