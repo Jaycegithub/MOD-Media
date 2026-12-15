@@ -1,0 +1,4 @@
+__pycache__/
+wordpress-build/built.json
+wordpress-build/post_template.json
+wordpress-build/templates.json
