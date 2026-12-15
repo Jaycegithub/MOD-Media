@@ -259,10 +259,24 @@ body.mm-menu-open{overflow:hidden}
 .mm-legal p,.mm-legal li{color:#C8D1E6}.mm-legal a,.mm-legal-links a,.mm-fnote a{color:#2EE6F0;text-decoration:none}
 .mm-legal a:hover,.mm-legal-links a:hover,.mm-fnote a:hover{text-decoration:underline}
 .mm-fnote{margin:0;font:400 13px/1.5 Inter,system-ui,sans-serif;color:#9AA6C2}
-.mm-posts .elementor-post__card{background:#0F1529!important;border:1px solid rgba(255,255,255,.09)!important;border-radius:18px!important;overflow:hidden}
-.mm-posts .elementor-post__title a{color:#EEF2FB!important;font-family:'Plus Jakarta Sans',Inter,sans-serif!important}
-.mm-posts .elementor-post__excerpt p,.mm-posts .elementor-post__meta-data{color:#9AA6C2!important}
-.mm-posts .elementor-post__read-more{color:#2EE6F0!important}
+/* blog cards (Blog page + Keep reading): date on top, no footer line, hover lift */
+.mm-posts .elementor-post{height:100%}
+.mm-posts .elementor-post__card{background:#0F1529!important;border:1px solid rgba(255,255,255,.09)!important;border-radius:18px!important;overflow:hidden;height:100%;display:flex!important;flex-direction:column;box-shadow:none!important;transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+.mm-posts .elementor-post__card:hover{transform:translateY(-6px);border-color:rgba(46,230,240,.45)!important;box-shadow:0 22px 50px rgba(0,0,0,.45),0 0 32px rgba(46,230,240,.12)!important}
+.mm-posts .elementor-post__thumbnail__link{order:0;margin-bottom:0!important}
+.mm-posts .elementor-post__thumbnail img{transition:transform .6s ease}
+.mm-posts .elementor-post__card:hover .elementor-post__thumbnail img{transform:translate(-50%,-50%) scale(1.06)!important}
+.mm-posts .elementor-post__meta-data{order:1;border-top:0!important;padding:22px 26px 0!important;margin:0!important;font:600 12px/1.4 Inter,system-ui,sans-serif!important;letter-spacing:.08em;text-transform:uppercase;color:#2EE6F0!important}
+.mm-posts .elementor-post__text{order:2;display:flex!important;flex-direction:column;flex-grow:1;padding:10px 26px 26px!important;margin:0!important}
+.mm-posts .elementor-post__title{margin:0 0 12px!important}
+.mm-posts .elementor-post__title,.mm-posts .elementor-post__title a{font:800 21px/1.3 'Plus Jakarta Sans',Inter,system-ui,sans-serif!important;letter-spacing:-.01em!important;color:#EEF2FB!important;text-decoration:none!important;transition:color .2s}
+.mm-posts .elementor-post__card:hover .elementor-post__title a{color:#2EE6F0!important}
+.mm-posts .elementor-post__excerpt{margin:0 0 22px!important}
+.mm-posts .elementor-post__excerpt p{font:400 15px/1.6 Inter,system-ui,sans-serif!important;color:#9AA6C2!important;margin:0}
+.mm-posts .elementor-post__read-more{margin-top:auto;align-self:flex-start;font:700 14px/1 Inter,system-ui,sans-serif!important;letter-spacing:0!important;text-transform:none!important;color:#2EE6F0!important;text-decoration:none!important}
+.mm-posts .elementor-post__card:hover .elementor-post__read-more{text-decoration:underline!important;text-underline-offset:4px}
+.mm-posts .elementor-post__badge{display:none}
+@media (prefers-reduced-motion:reduce){.mm-posts .elementor-post__card,.mm-posts .elementor-post__thumbnail img{transition:none}.mm-posts .elementor-post__card:hover{transform:none}}
 .mm-posts .elementor-posts-nothing-found{color:#C8D1E6;font:400 18px/1.6 Inter,system-ui,sans-serif;padding:34px;border:1px dashed rgba(46,230,240,.35);border-radius:18px;background:rgba(46,230,240,.04);max-width:780px}
 .mm-empty{max-width:780px;padding:30px 32px;border:1px dashed rgba(46,230,240,.35);border-radius:18px;background:rgba(46,230,240,.04)}
 .mm-empty p{margin:0}.mm-empty a{color:#2EE6F0;text-decoration:none}

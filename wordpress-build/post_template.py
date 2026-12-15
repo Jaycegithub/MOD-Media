@@ -80,16 +80,14 @@ share_mobile = con([
 
 about = card([
     row([
-        Wd("image", image={"id": 31, "url": f"{LIVE}/wp-content/uploads/2026/11/mod-media-icon.png", "alt": "MOD Media", "source": "library"},
-           image_size="full", width=px(52), _element_width="initial", css_classes="mm-pabout-logo"),
-        con([
-            H("About MOD Media", 'div', None, TEXT, **custom_type(HEAD, 800, 18, 1.3)),
-            H("MOD Media runs mobile LED billboard truck campaigns from Rockwall, Texas, across Dallas–Fort Worth, Texas and nationwide. "
-              "Every campaign includes the truck and a professional driver.", 'p', None, MUTED, mt=6, **custom_type(SANS, 400, 15, 1.6)),
-            H('<a href="/about/">More about us →</a>', 'div', None, CYAN, mt=10, **custom_type(SANS, 700, 14, 1.4)),
-        ], css_classes="mm-pabout-text", _title="About text"),
-    ], g=18, align="flex-start"),
-], margin=box(36, 0, 0, 0), _title="About MOD Media")
+        Wd("image", image={"id": 58, "url": f"{LIVE}/wp-content/uploads/2026/11/MOD-Media-Logo-Newest.svg", "alt": "MOD Media", "source": "library"},
+           image_size="full", css_classes="mm-pabout-logo", _title="MOD Media logo"),
+        H('<a href="/about/">More about us →</a>', 'div', None, CYAN, **custom_type(SANS, 700, 14, 1.4)),
+    ], g=16, justify="space-between", wrap=True, margin=box(0, 0, 16, 0), padding=box(0, 0, 16, 0),
+       border_border="solid", border_width=box(0, 0, 1, 0), border_color=LINE),
+    H("MOD Media runs mobile LED billboard truck campaigns from Rockwall, Texas, across Dallas–Fort Worth, Texas and nationwide. "
+      "Every campaign includes the truck and a professional driver.", 'p', None, MUTED, **custom_type(SANS, 400, 15, 1.6)),
+], margin=box(36, 0, 0, 0), padding=box(26), _title="About MOD Media")
 
 nav = Wd("post-navigation", show_label="yes", prev_label="Previous article", next_label="Next article", show_arrow="yes",
          arrow="fa fa-angle-left", show_title="yes", show_borders="", label_color=MUTED, title_color=TEXT, title_hover_color=CYAN,
@@ -164,9 +162,7 @@ selector .mm-prose h2{scroll-margin-top:110px}
 selector .mm-prose table{width:100%;border-collapse:collapse;margin:8px 0 24px;font-size:15px}
 selector .mm-prose th,selector .mm-prose td{border:1px solid rgba(255,255,255,.12);padding:10px 12px;text-align:left;vertical-align:top}
 selector .mm-prose th{background:#0F1529;color:#EEF2FB}
-selector .mm-pabout-logo{width:52px!important;flex:0 0 52px}
-selector .mm-pabout-text{flex:1 1 0;min-width:0}
-selector .mm-pabout-logo img{width:52px!important;height:auto;border-radius:12px}
+selector .mm-pabout-logo img{width:170px!important;height:auto;display:block}
 selector .mm-pnav .post-navigation__prev--title,selector .mm-pnav .post-navigation__next--title{color:#EEF2FB}
 selector .mm-pnav a:hover .post-navigation__prev--title,selector .mm-pnav a:hover .post-navigation__next--title{color:#2EE6F0}
 selector .mm-pquote .elementor-button{white-space:nowrap;padding-left:12px;padding-right:12px}
@@ -182,15 +178,15 @@ BODY_SEC = con([
 RELATED = con([
     eyebrow("Keep reading"),
     h2("More mobile billboard guides", 36, 760),
-    Wd("posts", _skin="cards", posts_post_type="post", posts_per_page=3, posts_exclude=["current_post"],
-       cards_columns="3", cards_columns_tablet="2", cards_columns_mobile="1",
+    Wd("posts", _skin="cards", posts_post_type="post", posts_per_page=4, posts_exclude=["current_post"],
+       cards_columns="2", cards_columns_tablet="1", cards_columns_mobile="1",
        cards_thumbnail_size_size="medium_large", cards_item_ratio={"unit": "px", "size": 0.62, "sizes": []}, cards_show_excerpt="yes",
        cards_excerpt_length=18, cards_meta_data=["date"], cards_read_more_text="Read the article →", cards_show_badge="",
        cards_show_avatar="", css_classes="mm-posts", nothing_found_message="", _title="Related articles"),
 ], content_width="boxed", _title="Keep reading (shows once other posts are published)", css_classes="mm-related",
    padding=box(90, 20, 90, 20), padding_mobile=box(64, 20, 64, 20),
    background_background="classic", background_color="#0B1020", border_border="solid", border_width=box(1, 0, 0, 0), border_color=LINE,
-   custom_css="selector:not(:has(.elementor-post)){display:none}\nselector .elementor-post__title,selector .elementor-post__title a{font:800 21px/1.3 'Plus Jakarta Sans',Inter,system-ui,sans-serif!important;letter-spacing:-.01em}\nselector .elementor-post__text{padding-top:6px}")
+   custom_css="selector:not(:has(.elementor-post)){display:none}\n@media(min-width:768px){selector .elementor-post__card{display:grid!important;grid-template-columns:42% 1fr;grid-template-rows:auto 1fr}selector .elementor-post__thumbnail__link{grid-column:1;grid-row:1 / span 2;height:100%;width:100%!important}selector .elementor-post__thumbnail{padding-bottom:0!important;height:100%;min-height:230px}selector .elementor-post__meta-data{grid-column:2;grid-row:1}selector .elementor-post__text{grid-column:2;grid-row:2}}")
 
 # ---------- 4. Call to action ----------
 CTA = con([
