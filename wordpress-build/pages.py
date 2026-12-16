@@ -385,7 +385,7 @@ GLANCE_OUT = lambda areas, events, drive: [("Served from:", f"MOD Media's base i
 
 FRISCO = dict(
     name="Frisco & Plano", eb="Mobile billboards · Frisco &amp; Plano, TX", h1="Frisco and Plano Billboard Advertising on LED Trucks",
-    hero_img='mod-media-frisco-legacy-aerial', why_img='mod-media-led-truck-dallas-skyline-sunset',
+    hero_img='mod-media-frisco-legacy-aerial', why_img='mod-media-buckley-led-truck-legacy-west-plano',
     intro="Billboard advertising in Frisco and Plano that goes where your customers are. A dedicated LED billboard truck takes your ad through one of the fastest-moving parts of Dallas–Fort Worth. From Legacy West and The Star to Stonebriar and Toyota Stadium, MOD Media plans where and when your truck drives in Frisco and Plano.",
     why_h2="Why mobile billboards work for outdoor advertising in Frisco and Plano",
     why=["Frisco and Plano combine corporate campuses, busy shopping districts, new neighborhoods and major sports venues in one corridor along the Dallas North Tollway and SH 121. Professionals fill Legacy West at lunch, families shop at Stonebriar and The Shops at Legacy on weekends, and fans head to The Star, Toyota Stadium and Riders Field on game days. A fixed billboard reaches whoever passes one spot; a mobile billboard truck can reach each of those audiences in a single campaign.",
@@ -580,14 +580,14 @@ def wfig(key, cap):
               css_classes="mm-wfig", _title=cap)
 
 WORK = [("mod-media-khaite-led-truck-new-york", "KHAITE · New York City"), ("mod-media-led-truck-game-night-arlington", "Game night · Arlington"),
-        ("mod-media-jackson-hewitt-led-truck-sunset", "Jackson Hewitt"), ("mod-media-khaite-led-billboard-truck-campaign", "KHAITE campaign"),
+        ("mod-media-jackson-hewitt-led-truck-sunset", "Jackson Hewitt"), ("mod-media-khaite-led-billboard-truck-campaign", "KHAITE campaign"), ("mod-media-khaite-led-truck-new-york-street", "KHAITE · New York City street"),
         ("mod-media-grimaldis-led-truck-game-day", "Grimaldi's · Game day"), ("mod-media-led-truck-dallas-skyline-sunset", "Dallas at sunset"),
         ("mod-media-buckley-apartments-led-truck", "The Buckley"), ("mod-media-led-truck-the-den-poker-rowlett-still", "The Den Poker Lounge · Rowlett"), ("mod-media-khaite-led-screen-closeup", "KHAITE · On the LED screen"),
         ("mod-media-atlas-led-truck-night", "Night campaign"), ("mod-media-dallas-skyline-reunion-tower-led-truck", "Reunion Tower · Dallas"),
         ("mod-media-frisco-legacy-aerial", "Frisco"), ("mod-media-led-truck-night-campaign-texas", "Night campaign · Texas"),
         ("mod-media-led-truck-american-airlines-center-dallas", "American Airlines Center · Dallas"), ("mod-media-breckyn-apartments-led-truck", "Breckyn apartments"),
-        ("mod-media-jackson-hewitt-led-truck-night", "Jackson Hewitt · Night"), ("mod-media-atlas-led-truck-night-dallas", "Atlas · Night"),
-        ("mod-media-khaite-led-truck-soho-new-york", "KHAITE · SoHo, New York"), ("mod-media-led-billboard-truck-fleet", "Our fleet")]
+        ("mod-media-led-truck-reunion-tower-dallas-sunset", "Reunion Tower · Dallas at sunset"), ("mod-media-buckley-led-truck-legacy-west-plano", "The Buckley · Plano"),
+        ("mod-media-khaite-led-trucks-soho-new-york", "KHAITE · Two trucks in SoHo"), ("mod-media-led-billboard-truck-fleet", "Our fleet")]
 BRAND_NAMES = ["HP", "Choctaw Casinos &amp; Resorts", "Jackson Hewitt Tax Service", "Academy Sports + Outdoors", "NFL", "KHAITE", "Intuit",
                "Fiesta Food Marts", "Cricket Wireless", "Big 12 Conference", "JD Sports", "Wild Planet"]
 
