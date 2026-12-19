@@ -25,7 +25,9 @@ Checked against CLIENT-RULES.md:
 
 These add a "short answer" box at the top and FAQPage structured data (JSON-LD built from the FAQ section when publishing). Outside facts link to their sources (OAAA 2025 figures, OAAA media formats). Industry revenue is written in words, not as a $ figure, so the no-prices check stays clean.
 | 179 | Billboard Design for LED Trucks: Sizes, Rules and 15 Examples That Work | /billboard-design/ | billboard design | 34 (KHAITE screen close-up) |
-| 180 | Political Campaign Advertising in Texas: How Candidates Use Mobile Billboards | /political-campaign-advertising-texas/ | political campaign advertising | 141 (American Airlines Center) |
+| 180 | Political Campaign Advertising in Texas: How Candidates Use Mobile Billboards (DRAFT since Dec 19, waiting for Jamie) | /political-campaign-advertising-texas/ | political campaign advertising | 141 (American Airlines Center) |
 | 181 | SXSW 2027 Marketing Guide: Dates, Hotspots and How Brands Get Seen in Austin | /sxsw-2027-marketing/ | sxsw 2027 | 39 (truck at night) |
 
 Published Dec 19. Sources: Lamar design tips (seven words or less), Texas Election Code ch. 255 and the Texas Ethics Commission advertising guide, Texas Secretary of State election dates (March 7, 2028 primary), sxsw.com and sxswedu.com (March 13–21, 2027). Political ads are already allowed on the live FAQ and Monthly pages; the post adds a not-legal-advice note.
+
+**Dec 19:** post 180 (political) moved back to draft. Jamie has not confirmed that MOD Media takes political campaigns; the political lines on the FAQ, Monthly and Multi-City pages and in the pricing guide were our own copy, not a confirmed fact. Republish only after Jamie says yes; if no, delete it and remove those lines.
