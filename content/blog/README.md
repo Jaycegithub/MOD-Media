@@ -24,3 +24,8 @@ Checked against CLIENT-RULES.md:
 | 177 | Guerrilla Marketing Examples: 12 Ideas Using an LED Billboard Truck | /guerrilla-marketing-examples/ | guerrilla marketing examples | 172 (KHAITE trucks, SoHo) |
 
 These add a "short answer" box at the top and FAQPage structured data (JSON-LD built from the FAQ section when publishing). Outside facts link to their sources (OAAA 2025 figures, OAAA media formats). Industry revenue is written in words, not as a $ figure, so the no-prices check stays clean.
+| 179 | Billboard Design for LED Trucks: Sizes, Rules and 15 Examples That Work | /billboard-design/ | billboard design | 34 (KHAITE screen close-up) |
+| 180 | Political Campaign Advertising in Texas: How Candidates Use Mobile Billboards | /political-campaign-advertising-texas/ | political campaign advertising | 141 (American Airlines Center) |
+| 181 | SXSW 2027 Marketing Guide: Dates, Hotspots and How Brands Get Seen in Austin | /sxsw-2027-marketing/ | sxsw 2027 | 39 (truck at night) |
+
+Published Dec 19. Sources: Lamar design tips (seven words or less), Texas Election Code ch. 255 and the Texas Ethics Commission advertising guide, Texas Secretary of State election dates (March 7, 2028 primary), sxsw.com and sxswedu.com (March 13–21, 2027). Political ads are already allowed on the live FAQ and Monthly pages; the post adds a not-legal-advice note.
