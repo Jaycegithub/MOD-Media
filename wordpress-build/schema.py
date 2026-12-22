@@ -9,7 +9,7 @@ Run:  python3 schema.py build      -> writes schema_out.json (review it)
       python3 schema.py publish    -> patches pages and posts (backs up first)
 Facts used are only those confirmed in CLIENT-RULES.md and shown on the site (footer NAP).
 """
-import sys, json, re, html, os, urllib.request, ssl, datetime
+import sys, json, re, html, os, urllib.request, ssl, datetime, random
 
 sys.path.insert(0, os.environ.get("MM_SCRATCH", "/tmp/claude-0/s/531577770503/scratchpad"))
 from wp import req  # credential is injected by the proxy, never stored here
@@ -89,7 +89,7 @@ PAGES = {
 }
 
 def fetch(url):
-    r = urllib.request.Request(url + ("&" if "?" in url else "?") + "nc=schema", headers={"User-Agent": "Mozilla/5.0"})
+    r = urllib.request.Request(url + ("&" if "?" in url else "?") + "nc=schema%d" % random.randint(1, 10**9), headers={"User-Agent": "Mozilla/5.0"})
     return urllib.request.urlopen(r, context=ctx, timeout=40).read().decode("utf-8", "replace")
 
 def head_info(h):
