@@ -41,7 +41,7 @@ Status: **drafts, not published.** Article sources: `09-lawyer-billboards.html`,
 | Meta description (150) | Dallas trade shows in 2027: key dates at Dallas Market Center and the convention center, booth ideas, and how exhibitors get noticed outside the hall. |
 | Slug | /dallas-trade-shows/ (no year, so the page can be updated each year) |
 | Length | about 1,780 words, 7 H2s, 10 H3s, 7 FAQs, a 16-row date table |
-| Featured image | Media 145: game-night crowd walking past a MOD Media LED truck (shows event foot traffic) |
+| Featured image | Media 143: Dallas skyline at sunset with a MOD Media truck (MOD's own photo, 1200×902) |
 | In-article images | `mod-media-dallas-trade-shows-2027-calendar.webp` (1200×800). Alt: "2027 Dallas trade show calendar by month, with January and June as the busiest market months" |
 | | `mod-media-trade-show-marketing-plan.webp` (1200×675). Alt: "Trade show marketing plan: before the show, during the show with a mobile LED billboard, and after the show" |
 | Internal links (all 200) | /billboard-design/, /campaigns/daily/, /campaigns/weekly/, /campaigns/multi-city-agency/, /plan-led-truck-campaign-event-grand-opening/, /mobile-billboards-fort-worth/, /get-pricing/ |
