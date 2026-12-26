@@ -32,3 +32,7 @@ Published Dec 19. Sources: Lamar design tips (seven words or less), Texas Electi
 
 **Dec 19:** post 180 (political) moved back to draft. Jamie has not confirmed that MOD Media takes political campaigns; the political lines on the FAQ, Monthly and Multi-City pages and in the pricing guide were our own copy, not a confirmed fact. Republish only after Jamie says yes; if no, delete it and remove those lines.
 **Dec 19 (later):** Jamie confirmed political campaigns ("that's the busiest time of year for us"; only rule: no foul language or gestures). Post 180 republished with both facts and a new FAQ question.
+| 218 | Lawyer Billboards: What Works, Texas Rules and Examples for Law Firms | /lawyer-billboards/ | lawyer billboard | 137 (Jackson Hewitt, night) |
+| 219 | Dallas Trade Shows 2027: Venues, Key Dates and How Exhibitors Stand Out | /dallas-trade-shows/ | dallas trade shows | 143 (Dallas skyline, sunset) |
+
+Published Dec 26. In-article graphics are original (media 214–217, files in `images/`). Sources: Texas Disciplinary Rules 7.02–7.04 (legalethicstexas.com), State Bar of Texas Advertising Review page, Dallas Market Center calendar, dallasconventioncenter.com, buildexpousa.com, swvs.org, wesatradeshow.com. Full SEO brief and QA in `09-10-SEO-BRIEF.md`. **Open item:** Jamie hasn't yet confirmed that MOD Media takes law firm ads; the user chose to publish anyway (Dec 26). If Jamie says no, set post 218 to draft.

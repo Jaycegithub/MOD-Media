@@ -1,6 +1,6 @@
 # Two new articles: SEO brief and QA (Dec 26, 2026)
 
-Status: **drafts, not published.** Article sources: `09-lawyer-billboards.html`, `10-dallas-trade-shows.html`. Graphics: `images/`.
+Status: **published Dec 26, 2026** (posts 218 and 219, media 214–217). Article sources: `09-lawyer-billboards.html`, `10-dallas-trade-shows.html`. Graphics: `images/`.
 
 ## Research summary
 
