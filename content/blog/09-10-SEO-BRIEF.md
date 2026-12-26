@@ -1,6 +1,6 @@
 # Two new articles: SEO brief and QA (Dec 26, 2026)
 
-Status: **published Dec 26, 2026** (posts 218 and 219, media 214–217). Article sources: `09-lawyer-billboards.html`, `10-dallas-trade-shows.html`. Graphics: `images/`.
+Status: **published Dec 26, 2026** (posts 218 and 219, media 230–233, redesigned Dec 26). Article sources: `09-lawyer-billboards.html`, `10-dallas-trade-shows.html`. Graphics: `images/`.
 
 ## Research summary
 
@@ -24,8 +24,8 @@ Status: **published Dec 26, 2026** (posts 218 and 219, media 214–217). Article
 | Slug | /lawyer-billboards/ |
 | Length | about 2,080 words, 7 H2s, 14 H3s, 7 FAQs |
 | Featured image | Media 137: Jackson Hewitt Tax Service ad on a MOD Media truck at night (a professional-services client, MOD's own photo) |
-| In-article images | `mod-media-lawyer-billboard-checklist.webp` (1200×800). Alt: "Texas lawyer billboard checklist: what the ad should show and what State Bar rules require" |
-| | `mod-media-lawyer-billboard-led-truck-layout.webp` (1200×675, fictional firm). Alt: "Sample attorney billboard layout on an LED truck side screen and rear screen, for a fictional law firm" |
+| In-article images | `mod-media-lawyer-billboard-checklist-texas.webp` (1200×800). Alt: "Texas lawyer billboard checklist: what the ad should show and what State Bar rules require" |
+| | `mod-media-law-firm-billboard-led-truck-mockup.webp` (1200×675, fictional firm). Alt: "Sample attorney billboard layout on an LED truck side screen and rear screen, for a fictional law firm" |
 | Internal links (all 200) | /billboard-design/, /mobile-billboard-vs-static-billboard-dallas/, /mobile-billboard-truck-cost/, /campaigns/monthly/, city pages (Dallas, Arlington, Fort Worth, Houston, San Antonio), /get-pricing/ |
 | External (all 200) | Lamar design tips; Texas Disciplinary Rules 7.02 and 7.04 (legalethicstexas.com); State Bar of Texas Advertising Review page |
 
@@ -42,8 +42,8 @@ Status: **published Dec 26, 2026** (posts 218 and 219, media 214–217). Article
 | Slug | /dallas-trade-shows/ (no year, so the page can be updated each year) |
 | Length | about 1,780 words, 7 H2s, 10 H3s, 7 FAQs, a 16-row date table |
 | Featured image | Media 143: Dallas skyline at sunset (MOD's own photo, 1200×902) |
-| In-article images | `mod-media-dallas-trade-shows-2027-calendar.webp` (1200×800). Alt: "2027 Dallas trade show calendar by month, with January and June as the busiest market months" |
-| | `mod-media-trade-show-marketing-plan.webp` (1200×675). Alt: "Trade show marketing plan: before the show, during the show with a mobile LED billboard, and after the show" |
+| In-article images | `mod-media-dallas-trade-show-calendar-2027.webp` (1200×800). Alt: "2027 Dallas trade show calendar by month, with January and June as the busiest market months" |
+| | `mod-media-trade-show-marketing-plan-led-billboard.webp` (1200×675). Alt: "Trade show marketing plan: before the show, during the show with a mobile LED billboard, and after the show" |
 | Internal links (all 200) | /billboard-design/, /campaigns/daily/, /campaigns/weekly/, /campaigns/multi-city-agency/, /plan-led-truck-campaign-event-grand-opening/, /mobile-billboards-fort-worth/, /get-pricing/ |
 | External | Dallas Market Center calendar, dallasconventioncenter.com and its expansion page, wesatradeshow.com, swvs.org (all 200); buildexpousa.com (blocks automated checks with 403, but the page was read and the date confirmed) |
 
