@@ -167,7 +167,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-12-03T04:29:40+00:00",
-      "dateModified": "2026-12-22T06:14:55+00:00",
+      "dateModified": "2026-12-26T11:35:11+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/terms/#primaryimage"
       },
@@ -370,7 +370,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-12-03T04:29:37+00:00",
-      "dateModified": "2026-12-22T06:14:56+00:00",
+      "dateModified": "2026-12-26T11:35:13+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/privacy-policy/#primaryimage"
       },
@@ -573,7 +573,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-12-03T04:29:36+00:00",
-      "dateModified": "2026-12-22T06:14:57+00:00",
+      "dateModified": "2026-12-26T11:35:14+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/blog/#primaryimage"
       },
@@ -776,7 +776,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T03:27:22+00:00",
-      "dateModified": "2026-12-22T06:14:58+00:00",
+      "dateModified": "2026-12-26T11:35:15+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/faq/#primaryimage"
       },
@@ -979,7 +979,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T03:27:20+00:00",
-      "dateModified": "2026-12-22T06:14:59+00:00",
+      "dateModified": "2026-12-26T11:35:16+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/thank-you/#primaryimage"
       },
@@ -1182,7 +1182,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T03:27:18+00:00",
-      "dateModified": "2026-12-22T06:15:00+00:00",
+      "dateModified": "2026-12-26T11:35:17+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/get-pricing/#primaryimage"
       },
@@ -1385,7 +1385,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T03:27:15+00:00",
-      "dateModified": "2026-12-22T06:15:01+00:00",
+      "dateModified": "2026-12-26T11:35:18+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/about/#primaryimage"
       },
@@ -1591,7 +1591,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T03:27:12+00:00",
-      "dateModified": "2026-12-22T06:15:04+00:00",
+      "dateModified": "2026-12-26T11:35:19+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/our-work/#primaryimage"
       },
@@ -1803,8 +1803,8 @@
       "@type": "WebPage",
       "@id": "https://modmediadfw.com/mobile-billboards-san-antonio/#webpage",
       "url": "https://modmediadfw.com/mobile-billboards-san-antonio/",
-      "name": "San Antonio Billboard Advertising on LED Trucks | MOD Media",
-      "description": "Billboard advertising in San Antonio on LED trucks: the River Walk, the Pearl, the Alamodome and Spurs game nights. No minimum length.",
+      "name": "San Antonio Billboards on Mobile LED Trucks | MOD Media",
+      "description": "San Antonio billboards that go where your customers are: LED billboard trucks downtown, at events and across the city. Driver included. Quote within the day.",
       "isPartOf": {
        "@id": "https://modmediadfw.com/#website"
       },
@@ -1813,7 +1813,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T02:59:23+00:00",
-      "dateModified": "2026-12-22T06:15:06+00:00",
+      "dateModified": "2026-12-26T11:35:20+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/mobile-billboards-san-antonio/#primaryimage"
       },
@@ -1857,7 +1857,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "url": "https://modmediadfw.com/mobile-billboards-san-antonio/",
-      "description": "Billboard advertising in San Antonio on LED trucks: the River Walk, the Pearl, the Alamodome and Spurs game nights. No minimum length.",
+      "description": "San Antonio billboards that go where your customers are: LED billboard trucks downtown, at events and across the city. Driver included. Quote within the day.",
       "name": "Mobile LED billboard trucks in San Antonio, Texas",
       "areaServed": [
        {
@@ -2030,8 +2030,8 @@
       "@type": "WebPage",
       "@id": "https://modmediadfw.com/mobile-billboards-austin/#webpage",
       "url": "https://modmediadfw.com/mobile-billboards-austin/",
-      "name": "Mobile Billboard Advertising Austin, TX | MOD Media",
-      "description": "LED billboard trucks in Austin for SXSW, ACL, the F1 weekend and UT game days. Daily, weekly or monthly campaigns.",
+      "name": "Austin Billboards on Mobile LED Trucks | MOD Media",
+      "description": "Austin billboards that move: LED billboard trucks downtown, at festivals like SXSW and across the city. Book a day, week or month, with the driver included.",
       "isPartOf": {
        "@id": "https://modmediadfw.com/#website"
       },
@@ -2040,7 +2040,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T02:59:20+00:00",
-      "dateModified": "2026-12-22T06:15:08+00:00",
+      "dateModified": "2026-12-26T11:35:22+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/mobile-billboards-austin/#primaryimage"
       },
@@ -2084,7 +2084,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "url": "https://modmediadfw.com/mobile-billboards-austin/",
-      "description": "LED billboard trucks in Austin for SXSW, ACL, the F1 weekend and UT game days. Daily, weekly or monthly campaigns.",
+      "description": "Austin billboards that move: LED billboard trucks downtown, at festivals like SXSW and across the city. Book a day, week or month, with the driver included.",
       "name": "Mobile LED billboard trucks in Austin, Texas",
       "areaServed": [
        {
@@ -2257,8 +2257,8 @@
       "@type": "WebPage",
       "@id": "https://modmediadfw.com/mobile-billboards-houston/#webpage",
       "url": "https://modmediadfw.com/mobile-billboards-houston/",
-      "name": "Houston Billboard Truck Rental & Advertising | MOD Media",
-      "description": "Rent a mobile LED billboard truck in Houston: the Galleria, Downtown, the Energy Corridor, NRG Park and Daikin Park. No minimum length.",
+      "name": "Houston Billboards: LED Billboard Truck Rental | MOD Media",
+      "description": "Houston billboards on the move: rent an LED billboard truck for a day, week or month, downtown, at events and across the city. Driver included. Fast quotes.",
       "isPartOf": {
        "@id": "https://modmediadfw.com/#website"
       },
@@ -2267,7 +2267,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T02:59:17+00:00",
-      "dateModified": "2026-12-22T06:15:09+00:00",
+      "dateModified": "2026-12-26T11:35:23+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/mobile-billboards-houston/#primaryimage"
       },
@@ -2311,7 +2311,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "url": "https://modmediadfw.com/mobile-billboards-houston/",
-      "description": "Rent a mobile LED billboard truck in Houston: the Galleria, Downtown, the Energy Corridor, NRG Park and Daikin Park. No minimum length.",
+      "description": "Houston billboards on the move: rent an LED billboard truck for a day, week or month, downtown, at events and across the city. Driver included. Fast quotes.",
       "name": "Mobile LED billboard trucks in Houston, Texas",
       "areaServed": [
        {
@@ -2485,7 +2485,7 @@
       "@id": "https://modmediadfw.com/mobile-billboards-rockwall-rowlett/#webpage",
       "url": "https://modmediadfw.com/mobile-billboards-rockwall-rowlett/",
       "name": "Billboard Advertising Rockwall, Rowlett & Royse City | MOD Media",
-      "description": "Mobile billboard trucks based in Rockwall, TX. Local LED truck campaigns in Rockwall, Rowlett, Royse City, Fate and Heath.",
+      "description": "Mobile billboard advertising in Rockwall, Rowlett and Royse City: LED billboard trucks near your store, at local events and along I-30. Driver included.",
       "isPartOf": {
        "@id": "https://modmediadfw.com/#website"
       },
@@ -2494,7 +2494,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T02:59:12+00:00",
-      "dateModified": "2026-12-22T06:15:11+00:00",
+      "dateModified": "2026-12-26T11:35:25+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/mobile-billboards-rockwall-rowlett/#primaryimage"
       },
@@ -2543,7 +2543,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "url": "https://modmediadfw.com/mobile-billboards-rockwall-rowlett/",
-      "description": "Mobile billboard trucks based in Rockwall, TX. Local LED truck campaigns in Rockwall, Rowlett, Royse City, Fate and Heath.",
+      "description": "Mobile billboard advertising in Rockwall, Rowlett and Royse City: LED billboard trucks near your store, at local events and along I-30. Driver included.",
       "name": "Mobile LED billboard trucks in Rockwall and Rowlett, Texas",
       "areaServed": [
        {
@@ -2738,8 +2738,8 @@
       "@type": "WebPage",
       "@id": "https://modmediadfw.com/mobile-billboards-frisco-plano/#webpage",
       "url": "https://modmediadfw.com/mobile-billboards-frisco-plano/",
-      "name": "Frisco & Plano Billboard Advertising on LED Trucks | MOD Media",
-      "description": "Billboard advertising in Frisco and Plano on a dedicated LED truck: Legacy West, The Star, Stonebriar and Toyota Stadium. Daily, weekly or monthly campaigns.",
+      "name": "Frisco & Plano Billboards on Mobile LED Trucks | MOD Media",
+      "description": "Frisco and Plano billboards that move: LED billboard trucks at Legacy West, The Star, Stonebriar and more. Driver included. Get a custom quote within the day.",
       "isPartOf": {
        "@id": "https://modmediadfw.com/#website"
       },
@@ -2748,7 +2748,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T02:59:09+00:00",
-      "dateModified": "2026-12-22T06:15:12+00:00",
+      "dateModified": "2026-12-26T11:35:26+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/mobile-billboards-frisco-plano/#primaryimage"
       },
@@ -2792,7 +2792,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "url": "https://modmediadfw.com/mobile-billboards-frisco-plano/",
-      "description": "Billboard advertising in Frisco and Plano on a dedicated LED truck: Legacy West, The Star, Stonebriar and Toyota Stadium. Daily, weekly or monthly campaigns.",
+      "description": "Frisco and Plano billboards that move: LED billboard trucks at Legacy West, The Star, Stonebriar and more. Driver included. Get a custom quote within the day.",
       "name": "Mobile LED billboard trucks in Frisco and Plano, Texas",
       "areaServed": [
        {
@@ -2983,7 +2983,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T02:22:26+00:00",
-      "dateModified": "2026-12-22T06:15:13+00:00",
+      "dateModified": "2026-12-26T11:35:27+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/mobile-billboards-arlington/#primaryimage"
       },
@@ -3219,8 +3219,8 @@
       "@type": "WebPage",
       "@id": "https://modmediadfw.com/mobile-billboards-fort-worth/#webpage",
       "url": "https://modmediadfw.com/mobile-billboards-fort-worth/",
-      "name": "Mobile Billboard Advertising Fort Worth, TX | MOD Media",
-      "description": "Mobile billboard trucks in Fort Worth: Sundance Square, the Stockyards, Dickies Arena, West 7th and TCU. Daily, weekly or monthly campaigns.",
+      "name": "Fort Worth Billboards on Mobile LED Trucks | MOD Media",
+      "description": "Fort Worth billboards on the move: LED billboard trucks downtown, in the Stockyards, Sundance Square and at events. Driver included. Quote within the day.",
       "isPartOf": {
        "@id": "https://modmediadfw.com/#website"
       },
@@ -3229,7 +3229,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T02:22:23+00:00",
-      "dateModified": "2026-12-22T06:15:15+00:00",
+      "dateModified": "2026-12-26T11:35:28+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/mobile-billboards-fort-worth/#primaryimage"
       },
@@ -3273,7 +3273,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "url": "https://modmediadfw.com/mobile-billboards-fort-worth/",
-      "description": "Mobile billboard trucks in Fort Worth: Sundance Square, the Stockyards, Dickies Arena, West 7th and TCU. Daily, weekly or monthly campaigns.",
+      "description": "Fort Worth billboards on the move: LED billboard trucks downtown, in the Stockyards, Sundance Square and at events. Driver included. Quote within the day.",
       "name": "Mobile LED billboard trucks in Fort Worth, Texas",
       "areaServed": [
        {
@@ -3456,7 +3456,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T02:22:20+00:00",
-      "dateModified": "2026-12-22T06:15:16+00:00",
+      "dateModified": "2026-12-26T11:35:29+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/campaigns/multi-city-agency/#primaryimage"
       },
@@ -3788,7 +3788,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T02:10:28+00:00",
-      "dateModified": "2026-12-22T06:15:17+00:00",
+      "dateModified": "2026-12-26T11:35:30+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/mobile-billboards-dallas/#primaryimage"
       },
@@ -4034,7 +4034,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T02:10:25+00:00",
-      "dateModified": "2026-12-22T06:15:18+00:00",
+      "dateModified": "2026-12-26T11:35:32+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/campaigns/monthly/#primaryimage"
       },
@@ -4366,7 +4366,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T02:10:22+00:00",
-      "dateModified": "2026-12-22T06:15:20+00:00",
+      "dateModified": "2026-12-26T11:35:33+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/campaigns/weekly/#primaryimage"
       },
@@ -4698,7 +4698,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T02:10:19+00:00",
-      "dateModified": "2026-12-22T06:15:21+00:00",
+      "dateModified": "2026-12-26T11:35:34+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/campaigns/daily/#primaryimage"
       },
@@ -5030,7 +5030,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-30T02:10:16+00:00",
-      "dateModified": "2026-12-22T06:15:22+00:00",
+      "dateModified": "2026-12-26T11:35:35+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/campaigns/#primaryimage"
       },
@@ -5248,8 +5248,8 @@
       "@type": "WebPage",
       "@id": "https://modmediadfw.com/#webpage",
       "url": "https://modmediadfw.com/",
-      "name": "Mobile LED & Digital Billboard Trucks in Dallas, TX | MOD Media",
-      "description": "Digital billboard trucks for daily, weekly and monthly DOOH campaigns in Dallas–Fort Worth and across Texas. Trusted by HP, Intuit and the NFL.",
+      "name": "Mobile Billboard Truck Advertising in Dallas, TX | MOD Media",
+      "description": "Billboard trucks with bright LED screens that take your ad where your customers are. Truck advertising in Dallas–Fort Worth, across Texas and nationwide.",
       "isPartOf": {
        "@id": "https://modmediadfw.com/#website"
       },
@@ -5258,7 +5258,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-11-26T00:36:27+00:00",
-      "dateModified": "2026-12-22T06:15:23+00:00",
+      "dateModified": "2026-12-28T02:17:09+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/#primaryimage"
       },
@@ -5461,7 +5461,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-12-26T11:34:46+00:00",
-      "dateModified": "2026-12-26T11:34:46+00:00",
+      "dateModified": "2026-12-26T12:03:35+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/dallas-trade-shows/#primaryimage"
       }
@@ -5481,7 +5481,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "datePublished": "2026-12-26T11:34:46+00:00",
-      "dateModified": "2026-12-26T11:34:46+00:00",
+      "dateModified": "2026-12-26T12:03:35+00:00",
       "mainEntityOfPage": {
        "@id": "https://modmediadfw.com/dallas-trade-shows/#webpage"
       },
@@ -5696,7 +5696,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-12-26T11:34:45+00:00",
-      "dateModified": "2026-12-26T11:34:45+00:00",
+      "dateModified": "2026-12-26T12:03:34+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/lawyer-billboards/#primaryimage"
       }
@@ -5716,7 +5716,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "datePublished": "2026-12-26T11:34:45+00:00",
-      "dateModified": "2026-12-26T11:34:45+00:00",
+      "dateModified": "2026-12-26T12:03:34+00:00",
       "mainEntityOfPage": {
        "@id": "https://modmediadfw.com/lawyer-billboards/#webpage"
       },
@@ -5724,7 +5724,7 @@
        "@id": "https://modmediadfw.com/blog/#webpage"
       },
       "articleSection": "Mobile Billboard Guides",
-      "wordCount": 2079,
+      "wordCount": 2087,
       "inLanguage": "en-US",
       "image": {
        "@id": "https://modmediadfw.com/lawyer-billboards/#primaryimage"
@@ -5931,7 +5931,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-12-19T00:41:25+00:00",
-      "dateModified": "2026-12-22T06:15:24+00:00",
+      "dateModified": "2026-12-26T11:35:40+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/sxsw-2027-marketing/#primaryimage"
       }
@@ -5951,7 +5951,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "datePublished": "2026-12-19T00:41:25+00:00",
-      "dateModified": "2026-12-22T06:15:24+00:00",
+      "dateModified": "2026-12-26T11:35:40+00:00",
       "mainEntityOfPage": {
        "@id": "https://modmediadfw.com/sxsw-2027-marketing/#webpage"
       },
@@ -6166,7 +6166,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-12-19T00:41:23+00:00",
-      "dateModified": "2026-12-22T06:15:26+00:00",
+      "dateModified": "2026-12-26T11:35:41+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/political-campaign-advertising-texas/#primaryimage"
       }
@@ -6186,7 +6186,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "datePublished": "2026-12-19T00:41:23+00:00",
-      "dateModified": "2026-12-22T06:15:26+00:00",
+      "dateModified": "2026-12-26T11:35:41+00:00",
       "mainEntityOfPage": {
        "@id": "https://modmediadfw.com/political-campaign-advertising-texas/#webpage"
       },
@@ -6401,7 +6401,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-12-19T00:41:21+00:00",
-      "dateModified": "2026-12-22T06:15:27+00:00",
+      "dateModified": "2026-12-26T11:35:42+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/billboard-design/#primaryimage"
       }
@@ -6421,7 +6421,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "datePublished": "2026-12-19T00:41:21+00:00",
-      "dateModified": "2026-12-22T06:15:27+00:00",
+      "dateModified": "2026-12-26T11:35:42+00:00",
       "mainEntityOfPage": {
        "@id": "https://modmediadfw.com/billboard-design/#webpage"
       },
@@ -6636,7 +6636,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-12-18T06:07:39+00:00",
-      "dateModified": "2026-12-22T06:15:28+00:00",
+      "dateModified": "2026-12-26T11:35:43+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/guerrilla-marketing-examples/#primaryimage"
       }
@@ -6656,7 +6656,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "datePublished": "2026-12-18T06:07:39+00:00",
-      "dateModified": "2026-12-22T06:15:28+00:00",
+      "dateModified": "2026-12-26T11:35:43+00:00",
       "mainEntityOfPage": {
        "@id": "https://modmediadfw.com/guerrilla-marketing-examples/#webpage"
       },
@@ -6871,7 +6871,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-12-18T06:07:38+00:00",
-      "dateModified": "2026-12-22T06:15:29+00:00",
+      "dateModified": "2026-12-26T11:35:44+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/what-is-dooh-advertising/#primaryimage"
       }
@@ -6891,7 +6891,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "datePublished": "2026-12-18T06:07:38+00:00",
-      "dateModified": "2026-12-22T06:15:29+00:00",
+      "dateModified": "2026-12-26T11:35:44+00:00",
       "mainEntityOfPage": {
        "@id": "https://modmediadfw.com/what-is-dooh-advertising/#webpage"
       },
@@ -7106,7 +7106,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-12-15T06:19:24+00:00",
-      "dateModified": "2026-12-22T06:15:30+00:00",
+      "dateModified": "2026-12-28T02:20:29+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/plan-led-truck-campaign-event-grand-opening/#primaryimage"
       }
@@ -7126,7 +7126,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "datePublished": "2026-12-15T06:19:24+00:00",
-      "dateModified": "2026-12-22T06:15:30+00:00",
+      "dateModified": "2026-12-28T02:20:29+00:00",
       "mainEntityOfPage": {
        "@id": "https://modmediadfw.com/plan-led-truck-campaign-event-grand-opening/#webpage"
       },
@@ -7134,7 +7134,7 @@
        "@id": "https://modmediadfw.com/blog/#webpage"
       },
       "articleSection": "Mobile Billboard Guides",
-      "wordCount": 1176,
+      "wordCount": 1302,
       "inLanguage": "en-US",
       "image": {
        "@id": "https://modmediadfw.com/plan-led-truck-campaign-event-grand-opening/#primaryimage"
@@ -7341,7 +7341,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-12-15T06:19:23+00:00",
-      "dateModified": "2026-12-22T06:15:31+00:00",
+      "dateModified": "2026-12-28T02:20:28+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/mobile-billboard-vs-static-billboard-dallas/#primaryimage"
       }
@@ -7361,7 +7361,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "datePublished": "2026-12-15T06:19:23+00:00",
-      "dateModified": "2026-12-22T06:15:31+00:00",
+      "dateModified": "2026-12-28T02:20:28+00:00",
       "mainEntityOfPage": {
        "@id": "https://modmediadfw.com/mobile-billboard-vs-static-billboard-dallas/#webpage"
       },
@@ -7369,7 +7369,7 @@
        "@id": "https://modmediadfw.com/blog/#webpage"
       },
       "articleSection": "Mobile Billboard Guides",
-      "wordCount": 1239,
+      "wordCount": 1361,
       "inLanguage": "en-US",
       "image": {
        "@id": "https://modmediadfw.com/mobile-billboard-vs-static-billboard-dallas/#primaryimage"
@@ -7566,8 +7566,8 @@
       "@type": "WebPage",
       "@id": "https://modmediadfw.com/mobile-billboard-truck-cost/#webpage",
       "url": "https://modmediadfw.com/mobile-billboard-truck-cost/",
-      "name": "Mobile Billboard Truck Cost: What Changes the Price | MOD Media",
-      "description": "What does a mobile billboard truck cost? The factors that change the price (length, trucks, dates, location) and how to get an exact quote fast.",
+      "name": "Mobile Billboard Cost: What Drives Truck Pricing | MOD Media",
+      "description": "What does a mobile billboard cost? What changes billboard truck pricing: campaign length, hours, city and creative, and how to get an accurate quote.",
       "isPartOf": {
        "@id": "https://modmediadfw.com/#website"
       },
@@ -7576,7 +7576,7 @@
       },
       "inLanguage": "en-US",
       "datePublished": "2026-12-15T06:19:22+00:00",
-      "dateModified": "2026-12-22T06:15:32+00:00",
+      "dateModified": "2026-12-28T02:20:27+00:00",
       "primaryImageOfPage": {
        "@id": "https://modmediadfw.com/mobile-billboard-truck-cost/#primaryimage"
       }
@@ -7596,7 +7596,7 @@
        "@id": "https://modmediadfw.com/#organization"
       },
       "datePublished": "2026-12-15T06:19:22+00:00",
-      "dateModified": "2026-12-22T06:15:32+00:00",
+      "dateModified": "2026-12-28T02:20:27+00:00",
       "mainEntityOfPage": {
        "@id": "https://modmediadfw.com/mobile-billboard-truck-cost/#webpage"
       },
@@ -7604,7 +7604,7 @@
        "@id": "https://modmediadfw.com/blog/#webpage"
       },
       "articleSection": "Mobile Billboard Guides",
-      "wordCount": 2013,
+      "wordCount": 2104,
       "inLanguage": "en-US",
       "image": {
        "@id": "https://modmediadfw.com/mobile-billboard-truck-cost/#primaryimage"
