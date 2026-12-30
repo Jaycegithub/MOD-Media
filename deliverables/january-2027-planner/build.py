@@ -48,14 +48,16 @@ RULES = ('- No prices or price ranges anywhere (pages, posts, images, meta).\n'
          '- Only use business facts in CLIENT-RULES.md (MOD-Media repository) or confirmed by Jamie. Confirmed facts: 1920×1080 screens on both sides and 1200×1080 on the rear; 8-hour campaign day; driver always included; Mobilytics impressions reports on request; sound available; no minimum campaign length; travel fees can apply outside DFW; quote replies within the day; political campaigns OK. Law firm ads NOT yet confirmed.\n'
          '- No MOD web address or phone number inside images/media.\n'
          '- Standard Elementor widgets only; check for Elementor edits made by others before overwriting; do not enable Elementor experiments.\n'
-         '- Back up anything before changing it. Never publish, deploy, send emails to the client or delete content without Jayce\'s explicit approval.\n'
+         '- Back up anything before changing it. Never publish, deploy, send emails to the client or delete content without Jayce\'s approval. The 34 approval-gated January tasks were pre-approved on Dec 30, 2026 (see each task\'s APPROVAL section); anything outside them still needs approval.\n'
          '- Never ask for passwords or API keys in chat. Never create temporary public posts or pages on the live site.\n'
          '- Do not invent data, rankings, traffic or results; mark anything unavailable "To Be Confirmed".')
 
 def prompt(t):
     steps = '\n'.join(f'{i}. {s}' for i, s in enumerate(t['steps'], 1))
     kw = f"\n- Target keyword(s): {t['kw']} (volumes: Keywords Everywhere, US searches/month, Dec 2026). Search intent: {t['intent']}." if t['kw'] else ''
-    appr = ('This task REQUIRES APPROVAL. Deliver the result for review and stop. Set the status to "Waiting for Approval". Do not implement, publish or deploy until Jayce approves in writing.'
+    appr = ('PRE-APPROVED by Jayce on Dec 30, 2026: you may implement, publish or deploy this task without waiting, once the work meets every quality requirement and restriction above. '
+            'Still stop and report to the Parent session if: (1) the work needs a business fact Jamie has not confirmed; (2) a test fails (roll back first); (3) the change would go beyond this task\'s scope; '
+            '(4) you are about to send an email to Jamie or any third party: show Jayce the final text first. Record what was done in the report so Jayce can review it afterwards.'
             if t['appr'] else 'No approval is needed for this task, but do not make any production change that is not described above.')
     return (f"Act as a {t['role']} for MOD Media.\n\n"
             f"TASK: {t['id']} – {t['name']}\n"
@@ -126,7 +128,7 @@ stats = [('Total tasks', f'=COUNTA({rng("A")})'),
          ('Blocked', f'=COUNTIF({rng("H")},"Blocked")'),
          ('Overdue (deadline passed, not done)', f'=COUNTIFS({rng("G")},"<"&TODAY(),{rng("H")},"<>Completed",{rng("H")},"<>Cancelled",{rng("A")},"<>")'),
          ('Cancelled', f'=COUNTIF({rng("H")},"Cancelled")'),
-         ('Tasks that need approval (total)', f'=COUNTIF({rng("P")},"Yes")')]
+         ('Approval-gated tasks (all pre-approved Dec 30)', f'=COUNTIF({rng("P")},"Yes")')]
 for i, (k, f) in enumerate(stats, 8):
     db.cell(i, 1, k).font = F(); db.cell(i, 2, f).font = F(bold=True, size=11)
     db.cell(i, 1).fill = fill(GRAY if i % 2 else 'FFFFFF'); db.cell(i, 2).fill = fill(GRAY if i % 2 else 'FFFFFF')
@@ -213,7 +215,7 @@ header(dev, 3, dcols, [9, 32, 22, 20, 40, 48, 10, 13, 13, 9, 18, 14, 15, 32, 32,
 r = 4
 for t in [x for x in T if x['ws'] == WD]:
     vals = [t['id'], t['name'], t['page'], t['cat'], t['desc'], '\n'.join(f'{i}. {s}' for i, s in enumerate(t['steps'], 1)), t['pri'], t['start'].date(), t['start'].date(),
-            t['h'], t['deps'], None, 'Planned', t['deliv'], t['test'], t['crit'], 'Required – Jayce' if t['appr'] else 'Not required', t['ses'], t['prompt'], '']
+            t['h'], t['deps'], None, 'Planned', t['deliv'], t['test'], t['crit'], 'Pre-approved – Jayce (Dec 30)' if t['appr'] else 'Not required', t['ses'], t['prompt'], '']
     for c, v in enumerate(vals, 1): dev.cell(r, c, v)
     dev.cell(r, 12, lookup('H', r)); dev.cell(r, 8).number_format = dev.cell(r, 9).number_format = 'ddd, mmm d'
     r += 1
@@ -233,7 +235,7 @@ header(seo, 3, scols, [9, 16, 34, 24, 26, 16, 10, 13, 13, 14, 14, 30, 32, 16, 16
 r = 4
 for t in [x for x in T if x['ws'] == WS]:
     vals = [t['id'], t['cat'], t['name'], t['page'], t['kw'] or '—', t['intent'] or '—', t['pri'], t['start'].date(), t['start'].date(), None, 'Planned',
-            t['crit'], t['deliv'], 'Required – Jayce' if t['appr'] else 'Not required', t['ses'], t['deps'], t['prompt'], '']
+            t['crit'], t['deliv'], 'Pre-approved – Jayce (Dec 30)' if t['appr'] else 'Not required', t['ses'], t['deps'], t['prompt'], '']
     for c, v in enumerate(vals, 1): seo.cell(r, c, v)
     seo.cell(r, 10, lookup('H', r)); seo.cell(r, 8).number_format = seo.cell(r, 9).number_format = 'ddd, mmm d'
     r += 1
@@ -265,7 +267,11 @@ KW = [('houston billboards', 'Houston city page', 'Commercial (local)', 'City pa
       ('billboard truck', 'Home', 'Commercial', 'Core service', 'Not shown', 720, 'Baseline: Keywords Everywhere SERP check, Dec 22.'),
       ('mobile billboard', 'Home', 'Commercial', 'Core service', 'Not shown', 720, 'Baseline: Keywords Everywhere SERP check, Dec 22.'),
       ('truck billboard advertising', 'Home', 'Commercial', 'Core service', 'Not shown', 720, 'Old site was #81 (Nov 30).'),
-      ('advertising truck', 'Home', 'Commercial', 'Core service', 'To Be Confirmed', 'Not checked', 'Volume not in KE data yet; check before reporting.'),
+      ('advertising truck', 'Home', 'Commercial', 'Core service', 'To Be Confirmed', 720, 'Volume: KE check Dec 30. Position to be confirmed in RP-01.'),
+      ('truck billboard', 'Home', 'Commercial', 'Core service', 'To Be Confirmed', 720, 'Added Dec 30 (KE). Position to be confirmed in RP-01.'),
+      ('billboard trucks', 'Home', 'Commercial', 'Core service', 'To Be Confirmed', 720, 'Added Dec 30 (KE). Position to be confirmed in RP-01.'),
+      ('mobile billboard trucks', 'Home', 'Commercial', 'Core service', 'To Be Confirmed', 480, 'Added Dec 30 (KE). Position to be confirmed in RP-01.'),
+      ('mobile advertising truck', 'Home / Campaigns', 'Commercial', 'Core service', 'To Be Confirmed', 140, 'Added Dec 30 (KE). Position to be confirmed in RP-01.'),
       ('mobile billboard truck', 'Home', 'Commercial', 'Core service', 'Not shown', 480, 'Baseline: KE SERP check, Dec 22.'),
       ('truck advertising', 'Home', 'Commercial', 'Core service', 'Not shown', 480, 'Baseline: KE SERP check, Dec 22.'),
       ('led billboard truck', 'Home', 'Commercial', 'Core service', 'Not shown', 390, 'Baseline: KE SERP check, Dec 22.'),
@@ -427,7 +433,7 @@ K = [(WD, 'Development tasks completed', 0, sum(1 for t in T if t['ws'] == WD), 
      (WS, 'Technical SEO issues identified', 8, 'Full crawl done', f'=COUNTA({AUD}!B4:B200)', 'Technical SEO Audit tab', '8 known at Dec 28; SEO-01 adds more.'),
      (WS, 'Technical SEO issues resolved', 0, 'All Critical/High', f'=COUNTIF({AUD}!I4:I200,"Completed")', 'Technical SEO Audit tab', ''),
      (WS, 'Pages optimized (city pages + CTR pages)', 0, 6, None, 'SEO-06, SEO-22', ''),
-     (WS, 'Keywords researched (Keywords Everywhere)', 1141, 'As needed', None, 'KE data files', 'Keywords checked through Dec 2026.'),
+     (WS, 'Keywords researched (Keywords Everywhere)', 1154, 'As needed', None, 'KE data files', 'Keywords checked through Dec 30, 2026 (KE credits left: 81,637).'),
      (WS, 'Keywords mapped to pages and tracked', f"=COUNTA('SEO Keyword Tracker'!A4:A200)", 'All mapped', None, 'SEO Keyword Tracker', ''),
      (WS, 'Blog posts published (total)', 10, 20, None, 'WordPress', '10 live on Dec 28.'),
      (WS, 'Tracked keywords in Google top 10', 0, 3, f"=COUNTIFS('SEO Keyword Tracker'!H4:H200,\"<=10\",'SEO Keyword Tracker'!H4:H200,\">0\")", 'SEO Keyword Tracker', 'Best at baseline: frisco billboards #11.8.'),
@@ -465,7 +471,7 @@ header(tt, 1, tcols, [9, 40, 18, 22, 10, 14, 14, 18, 20, 36, 16, 14, 30, 30, 30,
 r = 2
 for t in T:
     vals = [t['id'], t['name'], t['ws'], t['ses'], t['pri'], t['start'].date(), t['start'].date(), 'Not Started', t['deps'], t['deliv'],
-            'Pending Approval' if t['appr'] else 'Not Required', None, '', t['tpe'], t['tx'], 'Yes' if t['appr'] else 'No',
+            'Approved' if t['appr'] else 'Not Required', None, 'Pre-approved by Jayce, Dec 30' if t['appr'] else '', t['tpe'], t['tx'], 'Yes' if t['appr'] else 'No',
             f'=IF(AND(G{r}<TODAY(),H{r}<>"Completed",H{r}<>"Cancelled"),"OVERDUE","")']
     for c, v in enumerate(vals, 1): tt.cell(r, c, v)
     for c in (6, 7, 12): tt.cell(r, c).number_format = 'ddd, mmm d, yyyy'
@@ -590,6 +596,7 @@ G = [('HOW TO USE IT EVERY DAY', None),
      ('APPROVAL WORKFLOW', None),
      ('Needs approval', 'Redesigns, major layout changes, production deployments, plugin changes or updates, functionality changes, technical SEO implementations, URL and redirect changes, major content changes, publishing, schema changes, emails to Jamie or outreach.'),
      ('Steps', '1 Task created → 2 Research/development done → 3 Deliverable submitted (status: Waiting for Approval) → 4 Reviewed by Jayce → 5 Approved or Changes Requested → 6 Implemented/deployed → 7 Tested and verified → 8 Completed.'),
+     ('Pre-approval (Dec 30, 2026)', 'Jayce pre-approved all 34 approval-gated tasks. Sessions go ahead without waiting, except: a fact Jamie has not confirmed, a failed test (roll back), work beyond the task\'s scope, or an email to Jamie or a third party (Jayce sees the final text first). Every change is still backed up, tested and reported.'),
      ('Rule', 'A draft or recommendation is never "Completed". Completed = implemented, tested and verified (or, for reports, delivered and approved).'),
      ('STATUS DEFINITIONS', None),
      ('Task status', 'Not Started · In Progress · Pending Review · Waiting for Approval · Blocked · Completed · Overdue · Cancelled. (The Overdue? column flags late tasks automatically.)'),

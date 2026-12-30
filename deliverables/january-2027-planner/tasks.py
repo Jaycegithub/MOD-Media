@@ -89,7 +89,7 @@ t(id='SEO-05', d=4, t='13:30', h=3, ws=WS, cat='D. Content SEO', ses=SEO, pri='H
   deliv='Article saved as a WordPress draft + preview link for Jayce.',
   deps='None', appr=True, test='Client article format; FAQ section; internal links; images with alt text; no prices.', crit='Draft approved.',
   role='SEO Content Strategist and Writer',
-  steps=['Check the top 5 Google results for "rent a billboard" for intent and gaps.', 'Write 1,500–2,000 words in the client format: key takeaways box, H2 sections, FAQ (H3/P pairs), CTA to /get-pricing/ ("we\'ll reply within the day").', 'Explain static vs mobile options and what to ask for in a quote, without any prices.', 'Link to /campaigns/daily/, /mobile-billboards-dallas/, /get-pricing/ and 1 related post.', 'Save as a WordPress draft (never published) and send Jayce the preview.'])
+  steps=['Run Keywords Everywhere (Jayce\'s account, US data) on the main keyword plus 20–30 related searches to confirm volumes and choose supporting keywords; note the credits used.', 'Check the top 5 Google results for "rent a billboard" for intent and gaps.', 'Write 1,500–2,000 words in the client format: key takeaways box, H2 sections, FAQ (H3/P pairs), CTA to /get-pricing/ ("we\'ll reply within the day").', 'Explain static vs mobile options and what to ask for in a quote, without any prices.', 'Link to /campaigns/daily/, /mobile-billboards-dallas/, /get-pricing/ and 1 related post.', 'Save as a WordPress draft (never published) and send Jayce the preview.'])
 t(id='RP-02', d=8, t='16:00', h=1, ws=WM, cat='Weekly report', ses=RPT, pri='Medium', page='—',
   name='Weekly report – Week 1 (Jan 1–10)',
   desc='Fill the Weekly Reports row for Week 1 from the Task Tracker and real data.',
@@ -118,7 +118,7 @@ t(id='SEO-07', d=11, t='13:30', h=3, ws=WS, cat='D. Content SEO', ses=SEO, pri='
   desc='Supporting: creative marketing ideas (110), creative advertising ideas (90), local advertising ideas (20). Links: Daily, Weekly, city pages.',
   deliv='WordPress draft + preview for Jayce.', deps='None', appr=True, test='Client article format; no prices; facts confirmed.', crit='Draft approved.',
   role='SEO Content Strategist and Writer',
-  steps=['Check the top results for intent.', 'Write 1,500–2,000 words with practical ideas where a mobile billboard is one option, not every idea.', 'FAQ section, CTA, 3+ internal links.', 'Save as draft; send preview.'])
+  steps=['Run Keywords Everywhere (Jayce\'s account, US data) on the main keyword plus 20–30 related searches to confirm volumes and choose supporting keywords; note the credits used.', 'Check the top results for intent.', 'Write 1,500–2,000 words with practical ideas where a mobile billboard is one option, not every idea.', 'FAQ section, CTA, 3+ internal links.', 'Save as draft; send preview.'])
 t(id='SEO-08', d=12, t='09:00', h=1.5, ws=WS, cat='D. Content SEO', ses=SEO, pri='High', page='Article 1', kw='rent a billboard',
   intent='Commercial', name='Publish Article 1 + internal links + indexing',
   desc='Publish the approved article, add links to it from 3+ related pages, submit to IndexNow and request indexing.',
@@ -131,7 +131,7 @@ t(id='SEO-09', d=12, t='11:00', h=3, ws=WS, cat='D. Content SEO', ses=SEO, pri='
   desc='Supporting: out of home advertising companies (3,600), advertising agencies dallas (1,000), mobile billboard companies. Fair to other companies; no prices.',
   deliv='WordPress draft + preview.', deps='None', appr=True, test='No claims about competitors that cannot be sourced.', crit='Draft approved.',
   role='SEO Content Strategist and Writer',
-  steps=['Research the SERP and what buyers compare.', 'Write a buyer\'s checklist (types of companies, questions to ask, red flags) without naming competitors negatively.', 'Link to campaign pages, city pages and Get Pricing.', 'Save as draft; send preview.'])
+  steps=['Run Keywords Everywhere (Jayce\'s account, US data) on the main keyword plus 20–30 related searches to confirm volumes and choose supporting keywords; note the credits used.', 'Research the SERP and what buyers compare.', 'Write a buyer\'s checklist (types of companies, questions to ask, red flags) without naming competitors negatively.', 'Link to campaign pages, city pages and Get Pricing.', 'Save as draft; send preview.'])
 t(id='DEV-05', d=12, t='15:00', h=2, ws=WD, cat='D. User Experience', ses=DEV, pri='Medium', page='Blog posts template',
   name='Fix approved audit items: blog "Read more" labels and agent accessibility',
   desc='Fix Lighthouse findings on posts: "Read more" aria-labels that don\'t start with the visible text, and the Agentic Browsing accessibility-tree warning (score 67), plus approved items from SEO-01.',
@@ -144,7 +144,7 @@ t(id='SEO-10', d=13, t='09:00', h=3, ws=WS, cat='D. Content SEO', ses=SEO, pri='
   desc='Supporting: types of billboards (210), types of outdoor advertising (90), traveling billboard (70), rolling billboard (50). Links: DOOH article, Home, Multi-City.',
   deliv='WordPress draft + preview.', deps='None', appr=True, test='Client format; sources cited for any statistic.', crit='Draft approved.',
   role='SEO Content Strategist and Writer',
-  steps=['SERP review.', 'Write the guide with a types table and examples.', 'Link to /what-is-dooh-advertising/, Home and /campaigns/multi-city-agency/.', 'Save as draft; send preview.'])
+  steps=['Run Keywords Everywhere (Jayce\'s account, US data) on the main keyword plus 20–30 related searches to confirm volumes and choose supporting keywords; note the credits used.', 'SERP review.', 'Write the guide with a types table and examples.', 'Link to /what-is-dooh-advertising/, Home and /campaigns/multi-city-agency/.', 'Save as draft; send preview.'])
 t(id='DEV-06', d=13, t='22:00', h=2, ws=WD, cat='F. Deployment & Documentation', ses=DEV, pri='Critical', page='Old site URLs / redirects',
   name='Old site removal check (with Jamie, Texas morning)',
   desc='When the old site is removed (planned around Jan 13), confirm every old address still redirects correctly, the 404 log is clean and Search Console shows no new errors.',
@@ -202,7 +202,7 @@ t(id='DEV-07', d=18, t='14:00', h=3, ws=WD, cat='A. Website Maintenance', ses=DE
   deliv='Update log (version before → after, test result); rollback notes.', deps='DEV-01 approved', appr=True,
   test='Key pages and features checked after each update.', crit='All approved updates applied with no breakage.',
   role='Senior WordPress Developer and Website Maintenance Lead',
-  steps=['Confirm a backup from today.', 'Use Hostinger staging if available; otherwise update production one item at a time.', 'After each update: load Home, Dallas, Get Pricing, one post; check console and the quote form page.', 'Stop and roll back if anything breaks.', 'Review application passwords and admin users; list any to remove for Jayce.'])
+  steps=['Run Keywords Everywhere (Jayce\'s account, US data) on the main keyword plus 20–30 related searches to confirm volumes and choose supporting keywords; note the credits used.', 'Confirm a backup from today.', 'Use Hostinger staging if available; otherwise update production one item at a time.', 'After each update: load Home, Dallas, Get Pricing, one post; check console and the quote form page.', 'Stop and roll back if anything breaks.', 'Review application passwords and admin users; list any to remove for Jayce.'])
 t(id='DEV-08', d=19, t='09:00', h=3, ws=WD, cat='E. Quality Assurance', ses=DEV, pri='High', page='Whole site', name='Post-update full QA',
   desc='Same checks as DEV-04 after the updates.', deliv='QA checklist.', deps='DEV-07', appr=False, test='3 engines × 3 widths.', crit='All pass.',
   role='Website Quality Assurance Manager', steps=['Re-run the DEV-04 Playwright checks.', 'Compare screenshots with DEV-04.', 'Log any issue.'])
@@ -210,7 +210,7 @@ t(id='SEO-16', d=19, t='13:00', h=3, ws=WS, cat='D. Content SEO', ses=SEO, pri='
   name='Article 6 draft: Do Billboards Work? How Effective Billboard Advertising Is',
   desc='Supporting: how effective are billboards (170), advantages/benefits of billboards. Sourced figures only.', deliv='WordPress draft + preview.', deps='None', appr=True,
   test='Every statistic linked to its source.', crit='Draft approved.', role='SEO Content Strategist and Writer',
-  steps=['SERP review.', 'Write with sourced data only.', 'Links: mobile vs static, DOOH, cost guide, Monthly.', 'Save draft; preview.'])
+  steps=['Run Keywords Everywhere (Jayce\'s account, US data) on the main keyword plus 20–30 related searches to confirm volumes and choose supporting keywords; note the credits used.', 'SERP review.', 'Write with sourced data only.', 'Links: mobile vs static, DOOH, cost guide, Monthly.', 'Save draft; preview.'])
 t(id='DEV-09', d=20, t='09:00', h=3, ws=WD, cat='D. User Experience', ses=DEV, pri='Medium', page='Top landing pages + Get Pricing',
   name='Conversion review: CTA placement and quote form usability',
   desc='Use GA4 quote_click/call_click by page to find where visitors act; review CTA placement and form usability on the top 5 landing pages; mockups for approval.',
@@ -221,7 +221,7 @@ t(id='SEO-17', d=20, t='13:30', h=3, ws=WS, cat='D. Content SEO', ses=SEO, pri='
   name='Article 7 draft: Real Estate Billboard Ideas for Agents and Builders',
   desc='Supporting: real estate marketing ideas (390), billboard ideas for realtors (50). Link the Texas real estate advertising rules.', deliv='WordPress draft + preview.', deps='None', appr=True,
   test='Rules cited from official sources.', crit='Draft approved.', role='SEO Content Strategist and Writer',
-  steps=['SERP review.', 'Write the article.', 'Links: Monthly, city pages.', 'Save draft; preview.'])
+  steps=['Run Keywords Everywhere (Jayce\'s account, US data) on the main keyword plus 20–30 related searches to confirm volumes and choose supporting keywords; note the credits used.', 'SERP review.', 'Write the article.', 'Links: Monthly, city pages.', 'Save draft; preview.'])
 t(id='DEV-10', d=21, t='09:00', h=4, ws=WD, cat='B. Website Development', ses=DEV, pri='Medium', page='New page: case study 1',
   name='Case study page 1 (draft, built in Elementor)',
   desc='Only if Jamie has supplied the facts (PM-02): client, goal, cities, dates, photos/video, outcome, quote. Built with standard Elementor widgets in the site style; linked from Our Work after approval.',
@@ -258,11 +258,11 @@ t(id='DEV-11', d=25, t='13:30', h=2, ws=WD, cat='C. Speed Optimization', ses=DEV
   name='Speed re-test after January changes + Core Web Vitals',
   desc='Repeat DEV-02 (median of 3) and check the Search Console Core Web Vitals report.', deliv='Before/after table in KPI Tracker.', deps='DEV-03, DEV-07', appr=False,
   test='Same method as DEV-02.', crit='Results recorded.', role='Website Performance Optimization Specialist',
-  steps=['Re-run Lighthouse 3× per page.', 'Record medians next to the DEV-02 baseline.', 'Read Search Console Core Web Vitals (mobile/desktop).', 'List remaining bottlenecks for February.'])
+  steps=['Run Keywords Everywhere (Jayce\'s account, US data) on the main keyword plus 20–30 related searches to confirm volumes and choose supporting keywords; note the credits used.', 'Re-run Lighthouse 3× per page.', 'Record medians next to the DEV-02 baseline.', 'Read Search Console Core Web Vitals (mobile/desktop).', 'List remaining bottlenecks for February.'])
 t(id='SEO-21', d=26, t='09:00', h=3, ws=WS, cat='D. Content SEO', ses=SEO, pri='Medium', page='New post', kw='brand activation (1,900/mo)', intent='Informational',
   name='Article 9 draft: Brand Activation Ideas and Examples', desc='Supporting: activation marketing (480), event activations (320), brand activation examples (170). Real MOD campaigns as examples only where confirmed.',
   deliv='WordPress draft + preview.', deps='None', appr=True, test='Confirmed examples only.', crit='Draft approved.', role='SEO Content Strategist and Writer',
-  steps=['SERP review.', 'Write.', 'Links: guerrilla article, event guide, Multi-City, Our Work.', 'Save draft; preview.'])
+  steps=['Run Keywords Everywhere (Jayce\'s account, US data) on the main keyword plus 20–30 related searches to confirm volumes and choose supporting keywords; note the credits used.', 'SERP review.', 'Write.', 'Links: guerrilla article, event guide, Multi-City, Our Work.', 'Save draft; preview.'])
 t(id='SEO-22', d=26, t='13:30', h=2, ws=WS, cat='B. On-Page SEO', ses=SEO, pri='Medium', page='Pages with low CTR',
   name='CTR review: titles and descriptions for pages with impressions but few clicks',
   desc='Use 28-day Search Console data to find pages with high impressions and low CTR; propose new titles/descriptions (the Dec 28 changes are the comparison point).',
@@ -275,7 +275,7 @@ t(id='SEO-23', d=27, t='09:00', h=3, ws=WS, cat='D. Content SEO', ses=SEO, pri='
 t(id='DEV-12', d=27, t='13:30', h=2, ws=WD, cat='D. User Experience', ses=DEV, pri='Medium', page='All pages',
   name='Accessibility and mobile usability pass', desc='Lighthouse accessibility on all pages and posts; tap targets, contrast, headings, alt text; fix approved items.', deliv='Accessibility table; fixes applied after approval.', deps='DEV-08', appr=True,
   test='Accessibility 100 target on all templates.', crit='Verified.', role='Website UX and Accessibility Specialist',
-  steps=['Run Lighthouse accessibility on every URL.', 'List failures with element and fix.', 'Apply approved fixes; re-test.'])
+  steps=['Run Keywords Everywhere (Jayce\'s account, US data) on the main keyword plus 20–30 related searches to confirm volumes and choose supporting keywords; note the credits used.', 'Run Lighthouse accessibility on every URL.', 'List failures with element and fix.', 'Apply approved fixes; re-test.'])
 t(id='SEO-24', d=28, t='09:00', h=3, ws=WS, cat='A. Technical SEO', ses=SEO, pri='High', page='Whole site',
   name='Verification re-crawl and schema validation', desc='Re-crawl to confirm January fixes; validate structured data on every template (Rich Results Test / Schema validator).', deliv='Technical SEO Audit tab: verification date + status per issue.', deps='SEO-01, DEV-05, DEV-06', appr=False,
   test='Every fixed issue re-tested.', crit='Audit tab statuses updated.', role='Senior Technical SEO Specialist',
